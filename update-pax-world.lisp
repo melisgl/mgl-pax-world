@@ -1,6 +1,7 @@
 (eval-when (:compile-toplevel :load-toplevel :execute)
   ;; For more precise source locations (see DREF::@BACKENDS).
-  (asdf:load-system :swank)
+  (unless (member :swank *features*)
+    (asdf:load-system :swank))
   (ql:quickload "mgl-pax/full"))
 
 (defvar *this-dir*
@@ -29,9 +30,11 @@
       (load-system :journal)
       (load-system :trivial-utf-8)
       (load-system :try)
-      (load-system :lmdb))
-    #+sbcl
-    (require :sb-manual)))
+      (load-system :lmdb)))
+  #+sbcl
+  (progn
+    (require :sb-manual)
+    (eval (read-from-string "(sb-manual::load-all-contribs)"))))
 
 ;;; Load systems that use PAX and generate PAX World in
 ;;; <mgl-pax-asdf-system-dir>/world/ by default. To update
