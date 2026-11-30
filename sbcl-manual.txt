@@ -8,7 +8,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version 2.6.11.47-a591e0a, generated 2026-11-30 16:18:10. See
+The output is for SBCL version 2.6.11.49-1c20535, generated 2026-11-30 22:07:39. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -479,6 +479,18 @@ parentheses.
     assembly code for a port to a new CPU). However, experience shows
     that sooner or later everyone lose()s, in which case sb-ldb can
     at least provide an informative backtrace.
+
+- :sb-linkable-runtime (off)
+
+    In addition to the runtime executable (see Parts of SBCL),
+    compile the runtime to an object file, static archive or shared
+    library depending on the platform. The possible output files are
+    lib/sbcl/sbcl.o, lib/sbcl/libsbcl.a, lib/libsbcl.so under
+    INSTALL_ROOT (see Installing SBCL). The
+    lib/sbcl/sbcl.mk file contains the linker settings.
+
+    Supported on ARM, ARM64, x86, x86-64, ppc, ppc64 with the Darwin,
+    FreeBSD, Linux, and win32 operating systems.
 
 - :sb-package-locks (on, in *features*)
 
