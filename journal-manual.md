@@ -1878,7 +1878,7 @@ there is nowhere to return values from replay-triggered functions.
     Like [`define-invoked`][3153], but with [`flet`][091c] instead of [`defun`][f472]. The event
     name and the function are associated in the dynamic extent of `body`.
     [`with-journaling`][6131] does not change the bindings. The example in
-    `define-invoked` can be rewritten as:
+    `define-invoked` can be rewritten as
 
     ```
     (let ((state nil))

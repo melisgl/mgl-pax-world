@@ -342,7 +342,7 @@ PAX is built on top of the [DRef library][5225]. See <https://github.com/melisgl
     small. To install only the bare minimum, with no intention of
     using [Navigating Sources in Emacs][3386], [Generating Documentation][2c93],
     [Browsing Live Documentation][a595] or using [Transcripts][6300], under
-    Quicklisp for example, PAX could be installed as:
+    Quicklisp for example, PAX could be installed with
 
         (ql:quickload "mgl-pax")
 
@@ -3548,11 +3548,11 @@ Also, see [concept subkey][5920] on how to order concepts in the output.
     provided, see [`pages`][9c7d]), and the symbol becomes a self-link for your
     permalinking pleasure.
 
-    For example, a reference is rendered in Markdown roughly as:
+    For example, a reference is rendered in Markdown roughly as
 
         - [function] foo x y
 
-    With this option on, the above becomes:
+    With this option on, the above becomes
 
         - [function] **foo** *x y*
 
@@ -4386,7 +4386,7 @@ If `lang` is `nil`, then no language is specified in the output:
     ```
 
 Else, `lang` is written (as if by [`princ`][676d] with [`*print-case*`][443b] `:downcase`)
-to the output. For example, if `lang` is the symbol SOME-PKG::ELISP,
+to the output. For example, if `lang` is the symbol `some-pkg::elisp`,
 the output is
 
     ```elisp

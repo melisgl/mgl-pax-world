@@ -469,7 +469,7 @@ literal lists.
 - \[macro\] **operator** *(name \&rest arg-types) result-type \&key (weight 1)*
 
     Syntactic sugar for instantiating operators. The example given for
-    [`operator`][b75b] could be written as:
+    [`operator`][b75b] could be written as
 
         (operator (+ float float) float)
 
@@ -506,7 +506,7 @@ literal lists.
 - \[macro\] **literal** *(result-type \&key (weight 1)) \&body body*
 
     Syntactic sugar for defining literal classes. The example given for
-    [`literal`][32b7] could be written as:
+    [`literal`][32b7] could be written as
 
         (literal ((unsigned-byte 8))
           (random 256))

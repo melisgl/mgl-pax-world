@@ -88,7 +88,7 @@
 ## 1 Links
 
 The official repository is <https://github.com/melisgl/lmdb>, and
-this document in available in various formats on
+this document is available in various formats on
 <https://fixnum.com> for the latest version.
 
 <a id="x-28LMDB-3A-40LMDB-2FINTRODUCTION-20MGL-PAX-3ASECTION-29"></a>

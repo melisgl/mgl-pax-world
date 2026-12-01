@@ -240,7 +240,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
 
 - \[class\] **xref**
 
-    An `xref` (cross-reference) is a [reference][43bd]. It may
+    An [`xref`][1538] (cross-reference) is a [reference][43bd]. It may
     represent some kind of [definition][2143] of its [name][5fc4] in the context given
     by its [locative][7ac8]. The definition may not exist and the locative may
     even be [invalid][7ac8]. The subclass [`dref`][d930] represents
@@ -274,7 +274,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
 
     `dref`s can be thought of as [definition][2143]s that
     actually exist, although changes in the system can invalidate
-    them (for example, a `dref` to a function definition can be
+    them (for example, a [`dref`][d930] to a function definition can be
     invalidated by [`fmakunbound`][609c]). `dref`s must be created with [`locate`][8f19] or
     the [`dref`][7e92] function.
 
@@ -288,8 +288,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
 
     Return a [`dref`][d930] representing the [definition][2143] of `object`.
 
-    `object` must be a supported first-class object, a `dref`, or an
-    [`xref`][1538]:
+    `object` must be a supported first-class object, a [`dref`][d930], or an [`xref`][1538]:
 
     ```common-lisp
     (locate #'print)
@@ -306,9 +305,9 @@ deal with references (discussed in the [Extending DRef][68fb]).
     ==> #<DREF PRINT FUNCTION>
     ```
 
-    When `object` is a `dref`, it is simply returned.
+    When `object` is a [`dref`][d930], it is simply returned.
 
-    Else, a `locate-error`([`0`][6334] [`1`][6932]) is signalled if `object` is an `xref` with an
+    Else, a [`locate-error`][6334] is signalled if `object` is an [`xref`][1538] with an
     invalid [locative][7ac8], or if no corresponding definition is found. If
     `errorp` is `nil`, then `nil` is returned instead.
 
@@ -332,7 +331,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
     ..   Could not locate "xxx".
     ```
 
-    Use the [`xref`][cda7] function to construct an `xref` without error checking.
+    Use the [`xref`][cda7] function to construct an [`xref`][1538] without error checking.
 
     See [Extending `locate`][4c16].
 
@@ -348,10 +347,10 @@ deal with references (discussed in the [Extending DRef][68fb]).
 
 - \[function\] **resolve** *object \&optional (errorp t)*
 
-    If `object` is an [`xref`][1538], then return the first-class object
-    associated with its definition if any. Return `object` if it's not an
-    `xref`. Thus, the value returned is never an `xref`. The second return
-    value is whether resolving succeeded.
+    If `object` is an [`xref`][1538], return the first-class object associated with
+    its definition if any. Return `object` if it's not an [`xref`][1538]. Thus, the
+    value returned is never an [`xref`][1538]. The second return value is whether
+    resolving succeeded.
 
     ```common-lisp
     (resolve (dref 'print 'function))
@@ -365,8 +364,8 @@ deal with references (discussed in the [Extending DRef][68fb]).
     => T
     ```
 
-    If `object` is an `xref`, and the definition for it cannot be [`locate`][8f19]d,
-    then `locate-error`([`0`][6334] [`1`][6932]) is signalled.
+    If `object` is an [`xref`][1538], and the definition for it cannot be [`locate`][8f19]d, a
+    [`locate-error`][6334] is signalled.
 
     ```common-lisp
     (resolve (xref 'undefined 'variable))
@@ -375,7 +374,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
     ```
 
     If there is a definition, but there is no first-class object
-    corresponding to it, then `resolve-error`([`0`][58ba] [`1`][7825]) is signalled or `nil` is
+    corresponding to it, then a [`resolve-error`][58ba] is signalled or `nil` is
     returned depending on `errorp`:
 
     ```common-lisp
@@ -390,10 +389,9 @@ deal with references (discussed in the [Extending DRef][68fb]).
     => NIL
     ```
 
-    `resolve` is a partial inverse of `locate`: if a [`dref`][d930] is
-    `resolve`able, then `locate`ing the object it resolves to recovers the
-    `dref` equivalent to the original ([`xref=`][0617] and of the same type but not
-    [`eq`][5a82]).
+    `resolve` is a partial inverse of `locate`: if a [`dref`][d930] is `resolve`able,
+    then `locate`ing the object it resolves to recovers the `dref`
+    equivalent to the original ([`xref=`][0617] and of the same type but not [`eq`][5a82]).
 
     Can be extended via [`resolve*`][d3b3].
 
@@ -450,7 +448,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
 
 - \[reader\] **dref-name** *[dref][d930]*
 
-    The same as [`xref-name`][5447], but only works on
+    The same as [`xref-name`][5447] but works only on
     [`dref`][d930]s. Use it as a statement of intent.
 
 <a id="x-28DREF-3ADREF-LOCATIVE-20-28MGL-PAX-3AREADER-20DREF-3ADREF-29-29"></a>
@@ -458,7 +456,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
 
 - \[reader\] **dref-locative** *[dref][d930]*
 
-    The same as [`xref-locative`][a70d], but only works on
+    The same as [`xref-locative`][a70d] but works only on
     [`dref`][d930]s. Use it as a statement of intent.
 
 <a id="x-28DREF-3ADREF-ORIGIN-20-28MGL-PAX-3AREADER-20DREF-3ADREF-29-29"></a>
@@ -467,7 +465,7 @@ deal with references (discussed in the [Extending DRef][68fb]).
 - \[reader\] **dref-origin** *[dref][d930]*
 
     The object from which [`locate`][8f19] constructed this
-    [`dref`][d930]. `dref-origin` may have [presentation][ade6] arguments, which
+    [`dref`][d930]. `dref-origin` may have [presentation argument][7071]s, which
     are not included in [`locative-args`][2444] as is the case with the `initform`
     argument of the [`variable`][6c83] locative:
 
@@ -496,17 +494,17 @@ deal with references (discussed in the [Extending DRef][68fb]).
 
 - \[function\] **locative-type** *locative*
 
-    Return [locative type][a11d] of the [locative][7ac8] `locative`. This is the first
-    element of `locative` if it's a list. If it's a symbol, it's that
-    symbol itself.
+    Return the [locative type][a11d] of the [locative][7ac8] `locative`.
+    This is the first element of `locative` if it's a list. If it's a
+    symbol, it's that symbol itself.
 
 <a id="x-28DREF-EXT-3ALOCATIVE-ARGS-20FUNCTION-29"></a>
 <a id="DREF-EXT:LOCATIVE-ARGS%20FUNCTION"></a>
 
 - \[function\] **locative-args** *locative*
 
-    Return the [`rest`][fe9f] of [locative][7ac8] `locative` if it's a list. If it's a symbol,
-    then return `nil`. See [locative][7ac8].
+    Return the [`rest`][fe9f] of [locative][7ac8] `locative` if it's a list.
+    If it's a symbol, then return `nil`. See [locative][7ac8].
 
 The following convenience functions are compositions of
 {[`locative-type`][97ba], [`locative-args`][2444]} and {[`xref-locative`][a70d],
@@ -616,10 +614,10 @@ The following convenience functions are compositions of
     Also, see [`locative-type`][97ba], [`xref-locative-type`][840e], [`dref-locative-type`][a22e],
     [Defining Locative Types][f494].
 
-<a id="x-28DREF-3A-40PRESENTATION-20MGL-PAX-3AGLOSSARY-TERM-29"></a>
-<a id="DREF:@PRESENTATION%20MGL-PAX:GLOSSARY-TERM"></a>
+<a id="x-28DREF-3A-40PRESENTATION-ARGUMENT-20MGL-PAX-3AGLOSSARY-TERM-29"></a>
+<a id="DREF:@PRESENTATION-ARGUMENT%20MGL-PAX:GLOSSARY-TERM"></a>
 
-- \[glossary-term\] **presentation**
+- \[glossary-term\] **presentation argument**
 
     [reference][43bd]s may have arguments (see
     [Defining Locative Types][f494]) that do not affect the behaviour
@@ -641,10 +639,10 @@ generalize [`class`][1f37]es. A `dtype` is either
 - a [locative type][a11d] such as [`function`][ba62], [`type`][926d]
   and [`clhs`][ed5f], or
 
-- a full [locative][7ac8] such as `(method (number))` and `(clhs section)`,
-  or
+- a compound [locative][7ac8] such as `(method (number))` and `(clhs
+  section)`, or
 
-- `nil` (the empty `dtype`) and `t` (that encompasses all
+- `nil` (the empty `dtype`) and `t` (which encompasses all
   [`lisp-locative-types`][30ad]), or
 
 - named with [`define-dtype`][c635] (such as [`pseudo`][943a] and [`top`][3301]), or
@@ -717,7 +715,7 @@ definitions as in
 
     See if `dref` is of `dtype`.
 
-    - *[Atomic locatives][7ac8]:* If `dtype` is a [locative type][a11d],
+    - *[Atomic locatives][7ac8]*: If `dtype` is a [locative type][a11d],
       then it matches definitions with that locative type and its
       locative subtypes.
 
@@ -734,12 +732,12 @@ definitions as in
         => T
         ```
 
-        It is an error if `dtype` is an [`atom`][0a7c] but not a [locative type][a11d]. On
+        It is an error if `dtype` is an [`atom`][a657] but not a [locative type][a11d]. On
         the other hand, (the empty) argument list of atomic locatives is
         not checked even if having no arguments makes them
         [invalid][7ac8].
 
-    - *[Compound locatives][7ac8]:* Locatives in their compound
+    - *[Compound locatives][7ac8]*: Locatives in their compound
       form are validated and must match exactly (under [`equal`][3fb5], as in
       [`xref=`][0617]).
 
@@ -757,9 +755,16 @@ definitions as in
         => NIL
         ```
 
+    - *Named `dtype`s*: `dtype` may be defined by [`define-dtype`][c635]:
+
+        ```common-lisp
+        (dtypep (locate #'car) 'top)
+        => T
+        ```
+
     - `dtype` may be constructed with [`and`][dd55], [`or`][e2d1] and
-      [`not`][954a] from Lisp types, locative types, full locatives and
-      named `dtype`s:
+      [`not`][954a] from locative types, compound locatives and named
+      `dtype`s:
 
         ```common-lisp
         (dtypep (dref 'locate-error 'condition) '(or condition class))
@@ -777,13 +782,6 @@ definitions as in
         ```
 
     - For `(satisfies pred)`, the predicate `pred` is funcalled with `dref`.
-
-    - `dtype` may be named by [`define-dtype`][c635]:
-
-        ```common-lisp
-        (dtypep (locate #'car) 'top)
-        => T
-        ```
 
 <a id="x-28DREF-3A-40LISTING-DEFINITIONS-20MGL-PAX-3ASECTION-29"></a>
 <a id="DREF:@LISTING-DEFINITIONS%20MGL-PAX:SECTION"></a>
@@ -842,7 +840,7 @@ definitions as in
 
     PAX has a live browsing [frontend][b7fc].
 
-    Roughly speaking, when `name` or `package` is a `symbol`, it must match
+    Roughly speaking, when `name` or `package` is a [`symbol`][e5af], it must match
     the whole [name][5fc4] of the definition:
 
     ```common-lisp
@@ -850,7 +848,7 @@ definitions as in
     ==> (#<DREF METHOD CLASS> #<DREF METHOD LOCATIVE>)
     ```
 
-    On the other hand, when `name` or `package` is a [`string`][68cc], they are
+    On the other hand, when `name` or `package` is a [`string`][b93c], they are
     matched as substrings to the definition's name [`princ-to-string`][a541]ed:
 
     ```common-lisp
@@ -887,24 +885,24 @@ definitions as in
     `case-sensitive` is true and they are [`equal`][3fb5]. `case-sensitive` affects
     *substring* comparisons too.
 
-    - If `name` is a `symbol`, then its [`symbol-name`][0d07] must *match* `p`.
+    - If `name` is a [`symbol`][e5af], then its [`symbol-name`][0d07] must *match* `p`.
 
-    - If `name` is a `string`, then it must be a *substring* of `p`.
+    - If `name` is a [`string`][b93c], then it must be a *substring* of `p`.
 
-    - If `package` is `:any`, then `c` must be a `symbol`.
+    - If `package` is `:any`, then `c` must be a [`symbol`][e5af].
 
-    - If `package` is `:none`, then `c` must *not* be a `symbol`.
+    - If `package` is `:none`, then `c` must *not* be a [`symbol`][e5af].
 
     - If `package` is not `nil`, `:any` or `:none`, then `c` must be a symbol.
 
     - If `package` is a [`package`][1d5a], it must be [`eq`][5a82] to the
       [`symbol-package`][e5ab] of `c`.
 
-    - If `package` is a `symbol` other than `nil`, `:any` and `:none`, then its
+    - If `package` is a [`symbol`][e5af] other than `nil`, `:any` and `:none`, then its
       `symbol-name` must *match* the [`package-name`][db68] or one of the
       [`package-nicknames`][4b93] of `symbol-package` of `c`.
 
-    - If `package` is a `string`, then it must be a *substring* of the
+    - If `package` is a [`string`][b93c], then it must be a *substring* of the
       `package-name` of `symbol-package` of `c`.
 
     - If `external-only` and `c` is a symbol, then `c` must be external in
@@ -914,7 +912,7 @@ definitions as in
 
     If `sort`, the returned list is ordered according to [`sort-references`][1db8].
 
-    Can be extended via MAP-REFERENCES-OF-TYPE and
+    Can be extended via [`map-definitions-of-type`][951a] and
     [`map-definitions-of-name`][97b4].
 
 <a id="x-28DREF-3AWITH-DEFINITIONS-CACHED-20MGL-PAX-3AMACRO-29"></a>
@@ -926,7 +924,7 @@ definitions as in
     This can provide a speedup when multiple calls are made to
     [`definitions`][e196] or [`dref-apropos`][65b4] within `body`.
 
-    Using this macro makes the promise that, during the [dynamic
+    The correctness of the caching requires that, during the [dynamic
     extent][36e9] of `body`, the following are unchanged:
 
     - the set of [definition][2143]s of `dtype`,
@@ -946,13 +944,13 @@ definitions as in
     Order `references` in an implementation independent way.
 
     - Non-symbol named references go first and are
-    [sorted by the locative type][cf03] first, then by name and
-    locative args.
+    [sorted by the locative type][cf03] first, then by their
+    stringified [`xref-name`][5447] and [`xref-locative-args`][1490].
 
     - Symbol-based references go after and are
-    sorted by name first, then [by the
-    locative-type][cf03], finally
-    by the locative args.
+    sorted by [`xref-name`][5447] first, then [by the
+    locative type][cf03], finally
+    by [`xref-locative-args`][1490].
 
 <a id="x-28DREF-EXT-3ASORT-LOCATIVE-TYPES-20FUNCTION-29"></a>
 <a id="DREF-EXT:SORT-LOCATIVE-TYPES%20FUNCTION"></a>
@@ -1025,8 +1023,7 @@ definitions as in
 ## 6 Basic Operations
 
 The following functions take a single argument, which may be a
-[`dref`][d930], or an object denoting its own definition (see
-[`locate`][8f19]).
+[`dref`][d930] or an object denoting its own definition (see [`locate`][8f19]).
 
 <a id="x-28DREF-3AARGLIST-20FUNCTION-29"></a>
 <a id="DREF:ARGLIST%20FUNCTION"></a>
@@ -1036,11 +1033,19 @@ The following functions take a single argument, which may be a
     Return the arglist of the definition of `object` or `nil` if the
     arglist cannot be determined.
 
-    The second return value indicates whether the arglist has been
-    found. As the second return value, `:ordinary` indicates an [ordinary
-    lambda list][059c], `:macro` a [macro lambda list][cc32], `:deftype` a
-    [deftype lambda list][817d], and `:destructuring` a [destructuring
-    lambda list][6067]. Other non-`nil` values are also allowed.
+    The second return value indicates whether the arglist has been found
+    and its kind:
+
+    - `:ordinary` indicates an [ordinary lambda list][059c],
+
+    - `:macro` a [macro lambda list][cc32],
+
+    - `:deftype` a [deftype lambda list][817d], and
+
+    - `:destructuring` a [destructuring lambda list][6067].
+
+    Extensions via [`arglist*`][0a96] are allowed to use other non-`nil` values for
+    the second return value.
 
     ```common-lisp
     (arglist #'arglist)
@@ -1081,7 +1086,7 @@ The following functions take a single argument, which may be a
 
     - various edge cases involving traced functions.
 
-    Can be extended via [`arglist*`][0a96].
+    Can be extended via `arglist*`.
 
 <a id="x-28DREF-3AARGLIST-PARAMETERS-20FUNCTION-29"></a>
 <a id="DREF:ARGLIST-PARAMETERS%20FUNCTION"></a>
@@ -1113,10 +1118,10 @@ The following functions take a single argument, which may be a
 
 - \[function\] **docstring** *object*
 
-    Return the docstring from the definition of `object`.
+    Return the docstring of the definition of `object`.
     As the second value, return the [`*package*`][5ed1] that was in effect when
     the docstring was installed or `nil` if it cannot be determined (this
-    is used by [`pax:document`][432c] when determinining the
+    is used by [`pax:document`][432c] when determining the
     [Package and Readtable][ab7e] of docstrings). This function is similar
     in purpose to [`cl:documentation`][68f1].
 
@@ -1197,8 +1202,8 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
     - Direct locative subtypes: [concept][56b9], [glossary-term][5119], [section][672f], [constant][c819]
 
     Refers to a global special variable.
-    `initform`, or if not specified, the global value of the variable is
-    to be used for [presentation][ade6].
+    `initform` is a [presentation argument][7071] to override the global value of
+    the variable.
 
     ```common-lisp
     (dref '*print-length* 'variable)
@@ -1250,8 +1255,8 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
     [special operator][9a71].
 
     `macro` references [`resolve`][63b4] to the [`macro-function`][e924] of their `name` or
-    signal `resolve-error`([`0`][58ba] [`1`][7825]) if it's `nil` or the definition cannot be [`locate`][8f19]d
-    from it.
+    signal a [`resolve-error`][58ba] if it's `nil` or the definition cannot be
+    [`locate`][8f19]d from it.
 
 <a id="x-28MGL-PAX-3ASYMBOL-MACRO-20MGL-PAX-3ALOCATIVE-29"></a>
 <a id="MGL-PAX:SYMBOL-MACRO%20MGL-PAX:LOCATIVE"></a>
@@ -1307,12 +1312,16 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
     - Direct locative subtypes: [structure-accessor][090c], [setf-function][19f6], [generic-function][5875]
 
     Refers to a global function, typically defined with [`defun`][f472]. The
-    [name][5fc4] must be a [function name][5191]. It is also allowed to
-    reference [`generic-function`][efe2]s as `function`s:
+    [name][5fc4] must be a [function name][5191].
 
     ```common-lisp
-    (dref 'docstring 'function)
-    ==> #<DREF DOCSTRING FUNCTION>
+    (dref 'print 'function)
+    ==> #<DREF PRINT FUNCTION>
+    ```
+
+    ```common-lisp
+    (dref 'docstring* 'function)
+    ==> #<DREF DOCSTRING* GENERIC-FUNCTION>
     ```
 
 <a id="x-28DREF-3ASETF-FUNCTION-20MGL-PAX-3ALOCATIVE-29"></a>
@@ -1374,7 +1383,7 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
 
     - Direct locative subtypes: [writer][e548], [reader][cc04f], [setf-method][1a03]
 
-    Refers to a `method`. [name][5fc4] must be a [function name][5191].
+    Refers to a [`method`][51c3]. [name][5fc4] must be a [function name][5191].
     `method-qualifiers-and-specializers` has the form
 
         (<QUALIFIER>* <SPECIALIZERS>)
@@ -1476,8 +1485,8 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
 
 - \[function\] **accessor-slot-definition** *dref*
 
-    Return the SLOT-DEFINITION object corresponding to `dref`, which may
-    denote a `reader`, a `writer` or an `accessor`.
+    Return the `closer-mop:slot-definition` object corresponding to `dref`,
+    which may denote a `reader`, a `writer` or an `accessor`.
 
 <a id="x-28MGL-PAX-3ASTRUCTURE-ACCESSOR-20MGL-PAX-3ALOCATIVE-29"></a>
 <a id="MGL-PAX:STRUCTURE-ACCESSOR%20MGL-PAX:LOCATIVE"></a>
@@ -1615,7 +1624,7 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
     class. HyperSpec [ISSUE:CLOS-CONDITIONS][023a] and
     [ISSUE:CLOS-CONDITIONS-AGAIN][da2e] provide the relevant history.
 
-    Whenever a `class` denotes a `condition`, its [`dref-locative-type`][a22e] will be
+    Whenever a [`class`][1f37] denotes a [`condition`][83e1], its [`dref-locative-type`][a22e] will be
     `condition`:
 
     ```common-lisp
@@ -1847,7 +1856,7 @@ Swank and `swank` is an ASDF dependency of `dref/full`.
 
 - \[macro\] **with-backend** *(backend) \&body body*
 
-    Like [`setf`][a138] [`backend`][14a4], but only change `backend` during the dynamic
+    Like [`setf`][a138] [`backend`][14a4], but change `backend` only during the dynamic
     extent of `body`.
 
 <a id="x-28DREF-EXT-3A-40EXTENDING-DREF-20MGL-PAX-3ASECTION-29"></a>
@@ -1928,15 +1937,14 @@ We took advantage of having just made the class locative type being
 [`source-location*`][444d] was specialized on [`class-dref`][b3a7] to demonstrate how
 this can be done for non-`resolve`able locative types.
 
-Classes have no arglist, so no [`arglist*`][0a96] method is needed. In the
-following, we describe the pieces in detail.
+In the following, we describe the pieces in detail.
 
 <a id="x-28DREF-EXT-3A-40LOCATIVE-TYPE-HIERARCHY-20MGL-PAX-3ASECTION-29"></a>
 <a id="DREF-EXT:@LOCATIVE-TYPE-HIERARCHY%20MGL-PAX:SECTION"></a>
 
 ### 9.2 Locative Type Hierarchy
 
-[Locative types][a11d] form their own hierarchy, that
+[Locative types][a11d] form their own hierarchy, which
 is only superficially similar to the Lisp [`class`][1f37] hierarchy.
 The hierarchies of [`lisp-locative-types`][30ad] and [`pseudo-locative-types`][c340]
 are distinct. That is, the [`dref-class`][25be] of a Lisp locative type must
@@ -1952,8 +1960,8 @@ by [`define-locative-type`][b6c4] and [`define-pseudo-locative-type`][68b4].
     `locative-type`. This is always a subclass of [`dref`][d930]. Returns
     `nil` if `locative-type` is not a valid locative type.
 
-    Note that the actual [`type-of`][9caa] a `dref` is mostly intended for
-    [Extending DRef][68fb]. Hence, it is hidden when a `dref` is printed:
+    Note that the actual [`type-of`][9caa] a [`dref`][d930] is mostly intended for
+    [Extending DRef][68fb]. Hence, it is hidden when a [`dref`][d930] is printed:
 
     ```common-lisp
     (dref 'print 'function)
@@ -2030,7 +2038,7 @@ by [`define-locative-type`][b6c4] and [`define-pseudo-locative-type`][68b4].
         ```
 
         With this definition, only the locatives `dummy` and its
-        equivalent form `(dummy)` are valid. The above defines a `dref`([`0`][d930] [`1`][7e92])
+        equivalent form `(dummy)` are valid. The above defines a [`dref`][d930]
         subclass called `dummy-dref` in the current package. All
         definitions with locative type `dummy` and its locatives
         subtypes must be instances of `dummy-dref`.
@@ -2051,10 +2059,10 @@ by [`define-locative-type`][b6c4] and [`define-pseudo-locative-type`][68b4].
             ((xxx :initform nil :accessor dummy-xxx))))
         ```
 
-        One may change name of `dummy-dref`, specify superclasses and
-        add slots as with [`defclass`][ead6]. Behind the scenes, the `dref` classes
-        of `l1` and `l2` are added automatically to the list of
-        superclasses.
+        In the [`defclass`][ead6] above, one may change a name other than
+        `dummy-dref`, specify superclasses and add slots. Behind the
+        scenes, the `dref` classes of `l1` and `l2` are added
+        automatically to the list of superclasses.
 
     Arguments:
 
@@ -2183,13 +2191,9 @@ in a certain context.
 Internally, [`locate`][8f19] finds an initial [`dref`][d930] of its `object`
 argument with a [lookup][49b5] or with a
 [locator][16b6]. This initial `dref` is then canonicalized
-with a series of [casts][2066]. In more detail, the process
-is as follows.
-
-- If the `object` argument of `locate` is a `dref`, then it is returned
-  without processing.
-
-Else, `locate` first needs to find the initial definition.
+with a series of [casts][2066]. In particular, if the `object`
+argument of `locate` is a [`dref`][d930], it is returned without processing;
+otherwise, `locate` first needs to find the initial definition.
 
 <a id="x-28DREF-EXT-3A-40INITIAL-DEFINITION-20MGL-PAX-3ASECTION-29"></a>
 <a id="DREF-EXT:@INITIAL-DEFINITION%20MGL-PAX:SECTION"></a>
@@ -2201,10 +2205,10 @@ Else, `locate` first needs to find the initial definition.
 - *With direct
 lookup*
 
-    If `object` is an `xref`([`0`][1538] [`1`][cda7]), then the [lookup][49b5]
-    for ([`xref-locative-type`][840e] `object`) is invoked. For an `xref` with the
-    locative `(method (number))`, this would be the lookup
-    defined as
+    If `object` is an [`xref`][1538], the [lookup][49b5] for
+    ([`xref-locative-type`][840e] `object`) is invoked. For an [`xref`][1538] with the
+    locative `(method (number))`, this would be the lookup defined
+    as
 
     ```
     (define-lookup method (name locative-args) ...)
@@ -2337,10 +2341,10 @@ macros.
     In particular, enforce the rule of [Cast Name Change][c68e] and that [lookups][49b5], [locators][16b6] and
     [casts][2066] obey the following:
 
-    - The value returned must be either `nil` or a `dref`([`0`][d930] [`1`][7e92]). Alternatively,
-      `locate-error`([`0`][6334] [`1`][6932]) may be signalled.
+    - The value returned must be either `nil` or a [`dref`][d930]. Alternatively, a
+      [`locate-error`][6334] may be signalled.
 
-    - If a `dref` is returned, then its [`dref-locative-type`][a22e] must be
+    - If a [`dref`][d930] is returned, then its [`dref-locative-type`][a22e] must be
       [`locative-type`][97ba], and its class must be the [`dref-class`][25be] of
       `locative-type`.
 
@@ -2354,11 +2358,11 @@ macros.
 
     Define a method of looking up [definition][2143]s of `locative-type`
     with the given `locative-args`. Lookups are invoked by [`locate`][8f19] when its
-    `object` argument is an `xref`([`0`][1538] [`1`][cda7]) with `locative-type` but it is not a `dref`([`0`][d930] [`1`][7e92]),
-    as in the case of `(dref 'print 'function)`. When called, the
-    variables `name` and `locative-args` are bound to [`xref-name`][5447] and
-    [`xref-locative-args`][1490] of the `xref`. `locative-args` is validated with
-    [`check-locative-args`][10a7] before `body` is evaluated.
+    `object` argument is an [`xref`][1538] with `locative-type` but it is not a [`dref`][d930],
+    as in `(dref 'print 'function)`. When called, the variables `name` and
+    `locative-args` are bound to [`xref-name`][5447] and [`xref-locative-args`][1490] of the
+    `xref`. `locative-args` is validated with [`check-locative-args`][10a7] before
+    `body` is evaluated.
 
     ```
     (define-lookup variable (name locative-args)
@@ -2411,7 +2415,7 @@ macros.
     - `body` must follow the rules in [`*check-locate*`][b038].
 
     In contrast to when the [Initial Definition][87fc] is created from an
-    `xref` (see [`define-lookup`][49b5]), here [`locative-args`][2444] are determined from
+    [`xref`][1538] (see [`define-lookup`][49b5]), here [`locative-args`][2444] are determined from
     `object`.
 
 <a id="x-28DREF-EXT-3ACALL-LOCATOR-20MGL-PAX-3AMACRO-29"></a>
@@ -2536,8 +2540,8 @@ macros.
 
 - \[generic-function\] **map-definitions-of-name** *fn name locative-type*
 
-    Call `fn` with [`dref`][d930]s which can be [`locate`][8f19]d
-    with an `xref`([`0`][1538] [`1`][cda7]) with `name`, `locative-type` and some [`locative-args`][2444]. The
+    Call `fn` with [`dref`][d930]s that can be [`locate`][8f19]d
+    with an [`xref`][1538] with `name`, `locative-type` and some [`locative-args`][2444]. The
     strange wording here is because there may be multiple ways (and thus
     `xref`s) that refer to the same definition.
 
@@ -2555,7 +2559,7 @@ macros.
 - \[generic-function\] **map-definitions-of-type** *fn locative-type*
 
     Call `fn` with [`dref`][d930]s that can be [`locate`][8f19]d
-    with an `xref`([`0`][1538] [`1`][cda7]) with `locative-type` with some `name` and [`locative-args`][2444].
+    with an [`xref`][1538] with `locative-type` with some `name` and [`locative-args`][2444].
 
     - Return `nil` if all possibilities have been exhausted.
 
@@ -2575,10 +2579,8 @@ macros.
     To extend [`arglist`][e6bd], specialize `object` on a normal
     Lisp type or on a subclass of [`dref`][d930].
 
-    `arglist` first calls `arglist*` with its `object` argument. If that
-    doesn't work (i.e. the second value returned is `nil`), then it calls
-    `arglist*` with `object` either [`resolve`][63b4]d (if it's a `dref`) or [`locate`][8f19]d (if
-    it's not a `dref`).
+    `arglist` calls `arglist*` via [`nth-value-or-with-obj-or-def`][c497] on its
+    `object` argument, using the second return value.
 
     - The default method returns `nil`, `nil`.
 
@@ -2599,9 +2601,10 @@ macros.
 
 - \[generic-function\] **arglist-parameters\*** *arglist arglist-type*
 
-    To extend [`arglist-parameters`][b123]*, [`eql`][38a2]-specialize
-    `arglist-type` on, say, :BOA (see [BOA lambda lists][830e]. This must
-    be done if `arglist`* is extended to return an unsupported value.
+    To extend [`arglist-parameters`][b123], [`eql`][38a2]-specialize
+    `arglist-type` of `arglist-parameters*` on, say, :BOA (see [BOA lambda
+    lists][830e]). This must be done if [`arglist*`][0a96] is extended to return
+    an unsupported value.
 
     This function is for extension only. Do not call it directly.
 
@@ -2613,10 +2616,8 @@ macros.
     To extend [`docstring`][affc], specialize `object` on a normal
     Lisp type or on a subclass of [`dref`][d930].
 
-    `docstring` first calls `docstring*` with its `object` argument. If that
-    doesn't work (i.e. `nil` is returned), then it calls `docstring*` with
-    `object` either [`resolve`][63b4]d (if it's a `dref`) or [`locate`][8f19]d (if it's not a
-    `dref`).
+    `docstring` calls `docstring*` via [`nth-value-or-with-obj-or-def`][c497] on its
+    `object` argument, using the first return value.
 
     - The default method returns `nil`.
 
@@ -2627,7 +2628,7 @@ macros.
           docstring and package, then these are returned by `docstring*`.
 
         - *Definition default*: The [`definition-property`][5f91] with indicator
-          `docstring` of the `locate`d definition of `object` provides
+          `docstring` of the [`locate`][8f19]d definition of `object` provides
           defaults for the docstring and/or the package, whichever are
           `nil`. These can be set for example as
 
@@ -2660,10 +2661,9 @@ macros.
     To extend [`source-location`][32da], specialize `object` on a
     normal Lisp type or on a subclass of [`dref`][d930].
 
-    `source-location` first calls `source-location*` with its `object`
-    argument. If that doesn't work (i.e. `nil` or `(:error <message>)` is
-    returned), then it calls `source-location*` with `object` either
-    [`resolve`][63b4]d (if it's a `dref`) or [`locate`][8f19]d (if it's not a `dref`).
+    `source-location` calls `source-location*` via
+    [`nth-value-or-with-obj-or-def`][c497]. If `source-location*` returns `nil`
+    or `(:error <message>)`, `nth-value-or-with-obj-or-def` continues.
 
     `source-location` returns the last of the `(:error <message>)`s
     encountered or a generic error message if only `nil`s were returned.
@@ -2687,11 +2687,25 @@ macros.
 
 - \[macro\] **nth-value-or-with-obj-or-def** *(obj nth-value) \&body body*
 
-    Evaluate `body`. If its `nth-value` is `nil`, evaluate it again with `obj`
-    bound to a [`resolve`][63b4]d object (if `obj` was a definition) or a
-    definition (if `obj` was not a definition). This is intended for
-    implementing new operations with the fallback mechanism of [`arglist`][e6bd]*,
-    [`docstring`][affc]* and [`source-location*`][444d].
+    Evaluate `body` with `obj` (a [`symbol`][e5af]) locally bound to a [`dref`][d930] or a
+    resolved object in some order until its `nth-value` is non-`nil`. This
+    is intended for implementing new operations with the fallback
+    mechanism of [`arglist`][e6bd]*, [`docstring`][affc]* and [`source-location*`][444d].
+
+    1. If `obj`'s value is an [`xref`][1538], then the corresponding definition is
+       [`locate`][8f19]d. If there is no such definition, then the processing ends
+       and `nil` is returned. Else, `obj` is locally bound to that
+       definition and the processing continues.
+
+    2. `body` is evaluated with the current value of `obj`. If the returned
+       `nth-value` is non-`nil`, then processing ends and all values are
+       returned.
+
+    3. Else, `body` is evaluated again with `obj` bound to a [`resolve`][63b4]d
+       object (if `obj` was a definition) or a `locate`d definition (if `obj`
+       was not a definition).
+
+    Thus, `body` may be evaluated 0, 1 or 2 times.
 
 <a id="x-28DREF-EXT-3A-40DEFINITION-PROPERTIES-20MGL-PAX-3ASECTION-29"></a>
 <a id="DREF-EXT:@DEFINITION-PROPERTIES%20MGL-PAX:SECTION"></a>
@@ -2702,7 +2716,7 @@ Arbitrary data may be associated with definitions.
 This mechanism is used by [`arglist*`][0a96], [`docstring*`][9fd4] and
 [`source-location*`][444d] for easy extension.
 
-The following functions take an `xref` argument and not a `dref`([`0`][d930] [`1`][7e92]) to
+The following functions take an `xref` argument and not a [`dref`][d930] to
 allow working with [non-canonical][9383] or
 non-existent definitions.
 
@@ -2715,11 +2729,11 @@ non-existent definitions.
     is [`eql`][38a2] to `indicator`. The second return value indicates whether the
     property was found. [`setf`][a138]able.
 
-    - *Regular definition*: `obj` is commonly an `xref`([`0`][1538] [`1`][cda7]). `xref`s that are
+    - *Regular definition*: `obj` is commonly an [`xref`][1538]. `xref`s that are
       [`xref=`][0617] are equivalent for the purposes of `definition-property`.
 
-    - *Irregular case*: If `obj` is not an `xref` (and, by extension, not a
-      `dref`([`0`][d930] [`1`][7e92])), it is equivalent to other objects to which it is [`equal`][3fb5].
+    - *Irregular case*: If `obj` is not an [`xref`][1538] (and, by extension, not a
+      [`dref`][d930]), it is equivalent to other objects to which it is [`equal`][3fb5].
 
     For example, see the [`docstring*`][9fd4] generic-function, which uses both
     the regular and the irregular cases.
@@ -3118,8 +3132,6 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [09b7]: #DREF-EXT:DELETE-DEFINITION-PROPERTY%20FUNCTION "DREF-EXT:DELETE-DEFINITION-PROPERTY FUNCTION"
 
-[0a7c]: http://www.lispworks.com/documentation/HyperSpec/Body/a_atom.htm "ATOM (MGL-PAX:CLHS NIL)"
-
 [0a96]: #DREF-EXT:ARGLIST*%20GENERIC-FUNCTION "DREF-EXT:ARGLIST* GENERIC-FUNCTION"
 
 [0b3a]: #MGL-PAX:LOCATIVE%20MGL-PAX:LOCATIVE "MGL-PAX:LOCATIVE MGL-PAX:LOCATIVE"
@@ -3326,13 +3338,9 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [68b4]: #DREF-EXT:DEFINE-PSEUDO-LOCATIVE-TYPE%20MGL-PAX:MACRO "DREF-EXT:DEFINE-PSEUDO-LOCATIVE-TYPE MGL-PAX:MACRO"
 
-[68cc]: http://www.lispworks.com/documentation/HyperSpec/Body/a_string.htm "STRING (MGL-PAX:CLHS NIL)"
-
 [68f1]: sbcl-manual.md#DOCUMENTATION%20GENERIC-FUNCTION "DOCUMENTATION GENERIC-FUNCTION"
 
 [68fb]: #DREF-EXT:@EXTENDING-DREF%20MGL-PAX:SECTION "Extending DRef"
-
-[6932]: #DREF-EXT:LOCATE-ERROR%20FUNCTION "DREF-EXT:LOCATE-ERROR FUNCTION"
 
 [6a02]: named-readtables-manual.md#EDITOR-HINTS.NAMED-READTABLES:DEFREADTABLE%20MGL-PAX:MACRO "EDITOR-HINTS.NAMED-READTABLES:DEFREADTABLE MGL-PAX:MACRO"
 
@@ -3355,6 +3363,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 [6f95]: http://www.lispworks.com/documentation/HyperSpec/Body/f_file_p.htm "FILE-POSITION (MGL-PAX:CLHS FUNCTION)"
 
 [6fdb]: pax-manual.md#%22mgl-pax%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax\" ASDF/SYSTEM:SYSTEM"
+
+[7071]: #DREF:@PRESENTATION-ARGUMENT%20MGL-PAX:GLOSSARY-TERM "presentation argument"
 
 [718a]: named-readtables-manual.md#%22named-readtables%22%20ASDF%2FSYSTEM:SYSTEM "\"named-readtables\" ASDF/SYSTEM:SYSTEM"
 
@@ -3390,6 +3400,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [830e]: http://www.lispworks.com/documentation/HyperSpec/Body/03_df.htm "\"3.4.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
+[83e1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cnd.htm "CONDITION (MGL-PAX:CLHS CONDITION)"
+
 [840e]: #DREF:XREF-LOCATIVE-TYPE%20FUNCTION "DREF:XREF-LOCATIVE-TYPE FUNCTION"
 
 [8529]: #DREF-EXT:@DEFAULT-DOWNCAST%20MGL-PAX:SECTION "Default Downcast"
@@ -3417,6 +3429,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 [943a]: #DREF:PSEUDO%20DREF:DTYPE "DREF:PSEUDO DREF:DTYPE"
 
 [94d1]: #DREF:LOCATIVE-ALIASES%20FUNCTION "DREF:LOCATIVE-ALIASES FUNCTION"
+
+[951a]: #DREF-EXT:MAP-DEFINITIONS-OF-TYPE%20GENERIC-FUNCTION "DREF-EXT:MAP-DEFINITIONS-OF-TYPE GENERIC-FUNCTION"
 
 [954a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_not.htm "NOT (MGL-PAX:CLHS TYPE)"
 
@@ -3464,6 +3478,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [a584]: #DREF:@LINKS-AND-SYSTEMS%20MGL-PAX:SECTION "Links and Systems"
 
+[a657]: http://www.lispworks.com/documentation/HyperSpec/Body/t_atom.htm "ATOM (MGL-PAX:CLHS TYPE)"
+
 [a70d]: #DREF:XREF-LOCATIVE%20%28MGL-PAX:READER%20DREF:XREF%29 "DREF:XREF-LOCATIVE (MGL-PAX:READER DREF:XREF)"
 
 [a951]: #MGL-PAX:UNKNOWN%20MGL-PAX:LOCATIVE "MGL-PAX:UNKNOWN MGL-PAX:LOCATIVE"
@@ -3479,8 +3495,6 @@ the details, see the Elisp function `slime-goto-source-location`.
 [ad80]: #DREF:@INTRODUCTION%20MGL-PAX:SECTION "Introduction"
 
 [adc7]: #DREF-EXT:@DEFINING-LOOKUPS-LOCATORS-AND-CASTS%20MGL-PAX:SECTION "Defining Lookups, Locators and Casts"
-
-[ade6]: #DREF:@PRESENTATION%20MGL-PAX:GLOSSARY-TERM "presentation"
 
 [ae5a]: #DREF-EXT:SOURCE-LOCATION-FILE%20FUNCTION "DREF-EXT:SOURCE-LOCATION-FILE FUNCTION"
 
@@ -3500,6 +3514,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [b8d5]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_f.htm#format_control "\"format control\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
+[b93c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_string.htm "STRING (MGL-PAX:CLHS CLASS)"
+
 [ba62]: #FUNCTION%20MGL-PAX:LOCATIVE "FUNCTION MGL-PAX:LOCATIVE"
 
 [bb23]: #DREF:DEFINE-RESTART%20MGL-PAX:MACRO "DREF:DEFINE-RESTART MGL-PAX:MACRO"
@@ -3515,6 +3531,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 [c340]: #DREF:PSEUDO-LOCATIVE-TYPES%20FUNCTION "DREF:PSEUDO-LOCATIVE-TYPES FUNCTION"
 
 [c479]: #CONDITION%20MGL-PAX:LOCATIVE "CONDITION MGL-PAX:LOCATIVE"
+
+[c497]: #DREF-EXT:NTH-VALUE-OR-WITH-OBJ-OR-DEF%20MGL-PAX:MACRO "DREF-EXT:NTH-VALUE-OR-WITH-OBJ-OR-DEF MGL-PAX:MACRO"
 
 [c575]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cmp_ma.htm "COMPILER-MACRO-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 

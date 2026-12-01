@@ -179,8 +179,7 @@ deal with references (discussed in the Extending DRef).
 
     Return a dref representing the definition of object.
 
-    object must be a supported first-class object, a dref, or an
-    xref:
+    object must be a supported first-class object, a dref, or an xref:
 
         (locate #'print)
         ==> #<DREF PRINT FUNCTION>
@@ -221,10 +220,10 @@ deal with references (discussed in the Extending DRef).
 
 - [function] resolve object &optional (errorp t)
 
-    If object is an xref, then return the first-class object
-    associated with its definition if any. Return object if it's not an
-    xref. Thus, the value returned is never an xref. The second return
-    value is whether resolving succeeded.
+    If object is an xref, return the first-class object associated with
+    its definition if any. Return object if it's not an xref. Thus, the
+    value returned is never an xref. The second return value is whether
+    resolving succeeded.
 
         (resolve (dref 'print 'function))
         ==> #<FUNCTION PRINT>
@@ -234,15 +233,15 @@ deal with references (discussed in the Extending DRef).
         ==> #<FUNCTION PRINT>
         => T
 
-    If object is an xref, and the definition for it cannot be located,
-    then locate-error is signalled.
+    If object is an xref, and the definition for it cannot be located, a
+    locate-error is signalled.
 
         (resolve (xref 'undefined 'variable))
         .. debugger invoked on LOCATE-ERROR:
         ..   Could not locate UNDEFINED VARIABLE.
 
     If there is a definition, but there is no first-class object
-    corresponding to it, then resolve-error is signalled or nil is
+    corresponding to it, then a resolve-error is signalled or nil is
     returned depending on errorp:
 
         (resolve (dref '*print-length* 'variable))
@@ -253,10 +252,9 @@ deal with references (discussed in the Extending DRef).
         => NIL
         => NIL
 
-    resolve is a partial inverse of locate: if a dref is
-    resolveable, then locateing the object it resolves to recovers the
-    dref equivalent to the original (xref= and of the same type but not
-    eq).
+    resolve is a partial inverse of locate: if a dref is resolveable,
+    then locateing the object it resolves to recovers the dref
+    equivalent to the original (xref= and of the same type but not eq).
 
     Can be extended via resolve*.
 
@@ -291,12 +289,12 @@ deal with references (discussed in the Extending DRef).
 
 - [reader] dref-name dref
 
-    The same as xref-name, but only works on
+    The same as xref-name but works only on
     drefs. Use it as a statement of intent.
 
 - [reader] dref-locative dref
 
-    The same as xref-locative, but only works on
+    The same as xref-locative but works only on
     drefs. Use it as a statement of intent.
 
 - [reader] dref-origin dref
@@ -322,14 +320,14 @@ deal with references (discussed in the Extending DRef).
 
 - [function] locative-type locative
 
-    Return locative type of the locative locative. This is the first
-    element of locative if it's a list. If it's a symbol, it's that
-    symbol itself.
+    Return the locative type of the locative locative.
+    This is the first element of locative if it's a list. If it's a
+    symbol, it's that symbol itself.
 
 - [function] locative-args locative
 
-    Return the rest of locative locative if it's a list. If it's a symbol,
-    then return nil. See locative.
+    Return the rest of locative locative if it's a list.
+    If it's a symbol, then return nil. See locative.
 
 The following convenience functions are compositions of
 {locative-type, locative-args} and {xref-locative,
@@ -407,7 +405,7 @@ dref-locative}.
     Also, see locative-type, xref-locative-type, dref-locative-type,
     Defining Locative Types.
 
-- [glossary-term] presentation
+- [glossary-term] presentation argument
 
     references may have arguments (see
     Defining Locative Types) that do not affect the behaviour
@@ -426,10 +424,10 @@ generalize classes. A dtype is either
 - a locative type such as function, type
   and clhs, or
 
-- a full locative such as (method (number)) and (clhs section),
-  or
+- a compound locative such as (method (number)) and (clhs
+  section), or
 
-- nil (the empty dtype) and t (that encompasses all
+- nil (the empty dtype) and t (which encompasses all
   lisp-locative-types), or
 
 - named with define-dtype (such as pseudo and top), or
@@ -518,9 +516,14 @@ definitions as in
             (dtypep *d2* '(method (t t t)))
             => NIL
 
+    - Named dtypes: dtype may be defined by define-dtype:
+
+            (dtypep (locate #'car) 'top)
+            => T
+
     - dtype may be constructed with and, or and
-      not from Lisp types, locative types, full locatives and
-      named dtypes:
+      not from locative types, compound locatives and named
+      dtypes:
 
             (dtypep (dref 'locate-error 'condition) '(or condition class))
             => T
@@ -534,11 +537,6 @@ definitions as in
             => T
 
     - For (satisfies pred), the predicate pred is funcalled with dref.
-
-    - dtype may be named by define-dtype:
-
-            (dtypep (locate #'car) 'top)
-            => T
 
 ## Listing Definitions
 
@@ -646,7 +644,7 @@ definitions as in
 
     If sort, the returned list is ordered according to sort-references.
 
-    Can be extended via MAP-REFERENCES-OF-TYPE and
+    Can be extended via map-definitions-of-type and
     map-definitions-of-name.
 
 - [macro] with-definitions-cached (&key (dtype ''top)) &body body
@@ -655,7 +653,7 @@ definitions as in
     This can provide a speedup when multiple calls are made to
     definitions or dref-apropos within body.
 
-    Using this macro makes the promise that, during the dynamic
+    The correctness of the caching requires that, during the dynamic
     extent of body, the following are unchanged:
 
     - the set of definitions of dtype,
@@ -672,13 +670,13 @@ definitions as in
     Order references in an implementation independent way.
 
     - Non-symbol named references go first and are
-    sorted by the locative type first, then by name and
-    locative args.
+    sorted by the locative type first, then by their
+    stringified xref-name and xref-locative-args.
 
     - Symbol-based references go after and are
-    sorted by name first, then by the
-    locative-type, finally
-    by the locative args.
+    sorted by xref-name first, then by the
+    locative type, finally
+    by xref-locative-args.
 
 - [function] sort-locative-types locative-types
 
@@ -730,19 +728,26 @@ definitions as in
 ## Basic Operations
 
 The following functions take a single argument, which may be a
-dref, or an object denoting its own definition (see
-locate).
+dref or an object denoting its own definition (see locate).
 
 - [function] arglist object
 
     Return the arglist of the definition of object or nil if the
     arglist cannot be determined.
 
-    The second return value indicates whether the arglist has been
-    found. As the second return value, :ordinary indicates an ordinary
-    lambda list, :macro a macro lambda list, :deftype a
-    deftype lambda list, and :destructuring a destructuring
-    lambda list. Other non-nil values are also allowed.
+    The second return value indicates whether the arglist has been found
+    and its kind:
+
+    - :ordinary indicates an ordinary lambda list,
+
+    - :macro a macro lambda list,
+
+    - :deftype a deftype lambda list, and
+
+    - :destructuring a destructuring lambda list.
+
+    Extensions via arglist* are allowed to use other non-nil values for
+    the second return value.
 
         (arglist #'arglist)
         => (OBJECT)
@@ -797,10 +802,10 @@ locate).
 
 - [function] docstring object
 
-    Return the docstring from the definition of object.
+    Return the docstring of the definition of object.
     As the second value, return the *package* that was in effect when
     the docstring was installed or nil if it cannot be determined (this
-    is used by pax:document when determinining the
+    is used by pax:document when determining the
     Package and Readtable of docstrings). This function is similar
     in purpose to cl:documentation.
 
@@ -867,8 +872,8 @@ based on the doc-type argument of cl:documentation.
     - Direct locative subtypes: concept, glossary-term, section, constant
 
     Refers to a global special variable.
-    initform, or if not specified, the global value of the variable is
-    to be used for presentation.
+    initform is a presentation argument to override the global value of
+    the variable.
 
         (dref '*print-length* 'variable)
         ==> #<DREF *PRINT-LENGTH* VARIABLE>
@@ -906,8 +911,8 @@ based on the doc-type argument of cl:documentation.
     special operator.
 
     macro references resolve to the macro-function of their name or
-    signal resolve-error if it's nil or the definition cannot be located
-    from it.
+    signal a resolve-error if it's nil or the definition cannot be
+    located from it.
 
 - [locative] symbol-macro
 
@@ -946,11 +951,13 @@ based on the doc-type argument of cl:documentation.
     - Direct locative subtypes: structure-accessor, setf-function, generic-function
 
     Refers to a global function, typically defined with defun. The
-    name must be a function name. It is also allowed to
-    reference generic-functions as functions:
+    name must be a function name.
 
-        (dref 'docstring 'function)
-        ==> #<DREF DOCSTRING FUNCTION>
+        (dref 'print 'function)
+        ==> #<DREF PRINT FUNCTION>
+
+        (dref 'docstring* 'function)
+        ==> #<DREF DOCSTRING* GENERIC-FUNCTION>
 
 - [locative] setf-function
 
@@ -1071,8 +1078,8 @@ based on the doc-type argument of cl:documentation.
 
 - [function] accessor-slot-definition dref
 
-    Return the SLOT-DEFINITION object corresponding to dref, which may
-    denote a reader, a writer or an accessor.
+    Return the closer-mop:slot-definition object corresponding to dref,
+    which may denote a reader, a writer or an accessor.
 
 - [locative] structure-accessor &optional structure-class-name
 
@@ -1334,7 +1341,7 @@ Swank and swank is an ASDF dependency of dref/full.
 
 - [macro] with-backend (backend) &body body
 
-    Like setf backend, but only change backend during the dynamic
+    Like setf backend, but change backend only during the dynamic
     extent of body.
 
 ## Extending DRef
@@ -1400,12 +1407,11 @@ resolveable, by specializing docstring* on the class class.
 source-location* was specialized on class-dref to demonstrate how
 this can be done for non-resolveable locative types.
 
-Classes have no arglist, so no arglist* method is needed. In the
-following, we describe the pieces in detail.
+In the following, we describe the pieces in detail.
 
 ### Locative Type Hierarchy
 
-Locative types form their own hierarchy, that
+Locative types form their own hierarchy, which
 is only superficially similar to the Lisp class hierarchy.
 The hierarchies of lisp-locative-types and pseudo-locative-types
 are distinct. That is, the dref-class of a Lisp locative type must
@@ -1494,10 +1500,10 @@ by define-locative-type and define-pseudo-locative-type.
               (defclass dummy-dref ()
                 ((xxx :initform nil :accessor dummy-xxx))))
 
-        One may change name of dummy-dref, specify superclasses and
-        add slots as with defclass. Behind the scenes, the dref classes
-        of l1 and l2 are added automatically to the list of
-        superclasses.
+        In the defclass above, one may change a name other than
+        dummy-dref, specify superclasses and add slots. Behind the
+        scenes, the dref classes of l1 and l2 are added
+        automatically to the list of superclasses.
 
     Arguments:
 
@@ -1600,13 +1606,9 @@ in a certain context.
 Internally, locate finds an initial dref of its object
 argument with a lookup or with a
 locator. This initial dref is then canonicalized
-with a series of casts. In more detail, the process
-is as follows.
-
-- If the object argument of locate is a dref, then it is returned
-  without processing.
-
-Else, locate first needs to find the initial definition.
+with a series of casts. In particular, if the object
+argument of locate is a dref, it is returned without processing;
+otherwise, locate first needs to find the initial definition.
 
 #### Initial Definition
 
@@ -1615,10 +1617,10 @@ locate can find the initial definition in one of two ways:
 - With direct
 lookup
 
-    If object is an xref, then the lookup
-    for (xref-locative-type object) is invoked. For an xref with the
-    locative (method (number)), this would be the lookup
-    defined as
+    If object is an xref, the lookup for
+    (xref-locative-type object) is invoked. For an xref with the
+    locative (method (number)), this would be the lookup defined
+    as
 
         (define-lookup method (name locative-args) ...)
 
@@ -1726,7 +1728,7 @@ macros.
     In particular, enforce the rule of Cast Name Change and that lookups, locators and
     casts obey the following:
 
-    - The value returned must be either nil or a dref. Alternatively,
+    - The value returned must be either nil or a dref. Alternatively, a
       locate-error may be signalled.
 
     - If a dref is returned, then its dref-locative-type must be
@@ -1741,10 +1743,10 @@ macros.
     Define a method of looking up definitions of locative-type
     with the given locative-args. Lookups are invoked by locate when its
     object argument is an xref with locative-type but it is not a dref,
-    as in the case of (dref 'print 'function). When called, the
-    variables name and locative-args are bound to xref-name and
-    xref-locative-args of the xref. locative-args is validated with
-    check-locative-args before body is evaluated.
+    as in (dref 'print 'function). When called, the variables name and
+    locative-args are bound to xref-name and xref-locative-args of the
+    xref. locative-args is validated with check-locative-args before
+    body is evaluated.
 
         (define-lookup variable (name locative-args)
           (unless (special-variable-name-p name)
@@ -1883,7 +1885,7 @@ macros.
 
 - [generic-function] map-definitions-of-name fn name locative-type
 
-    Call fn with drefs which can be located
+    Call fn with drefs that can be located
     with an xref with name, locative-type and some locative-args. The
     strange wording here is because there may be multiple ways (and thus
     xrefs) that refer to the same definition.
@@ -1916,10 +1918,8 @@ macros.
     To extend arglist, specialize object on a normal
     Lisp type or on a subclass of dref.
 
-    arglist first calls arglist* with its object argument. If that
-    doesn't work (i.e. the second value returned is nil), then it calls
-    arglist* with object either resolved (if it's a dref) or located (if
-    it's not a dref).
+    arglist calls arglist* via nth-value-or-with-obj-or-def on its
+    object argument, using the second return value.
 
     - The default method returns nil, nil.
 
@@ -1936,8 +1936,9 @@ macros.
 - [generic-function] arglist-parameters* arglist arglist-type
 
     To extend arglist-parameters, eql-specialize
-    arglist-type on, say, :BOA (see BOA lambda lists. This must
-    be done if arglist is extended to return an unsupported value.
+    arglist-type of arglist-parameters* on, say, :BOA (see BOA lambda
+    lists). This must be done if arglist* is extended to return
+    an unsupported value.
 
     This function is for extension only. Do not call it directly.
 
@@ -1946,10 +1947,8 @@ macros.
     To extend docstring, specialize object on a normal
     Lisp type or on a subclass of dref.
 
-    docstring first calls docstring* with its object argument. If that
-    doesn't work (i.e. nil is returned), then it calls docstring* with
-    object either resolved (if it's a dref) or located (if it's not a
-    dref).
+    docstring calls docstring* via nth-value-or-with-obj-or-def on its
+    object argument, using the first return value.
 
     - The default method returns nil.
 
@@ -1986,10 +1985,9 @@ macros.
     To extend source-location, specialize object on a
     normal Lisp type or on a subclass of dref.
 
-    source-location first calls source-location* with its object
-    argument. If that doesn't work (i.e. nil or (:error <message>) is
-    returned), then it calls source-location* with object either
-    resolved (if it's a dref) or located (if it's not a dref).
+    source-location calls source-location* via
+    nth-value-or-with-obj-or-def. If source-location* returns nil
+    or (:error <message>), nth-value-or-with-obj-or-def continues.
 
     source-location returns the last of the (:error <message>)s
     encountered or a generic error message if only nils were returned.
@@ -2008,11 +2006,25 @@ macros.
 
 - [macro] nth-value-or-with-obj-or-def (obj nth-value) &body body
 
-    Evaluate body. If its nth-value is nil, evaluate it again with obj
-    bound to a resolved object (if obj was a definition) or a
-    definition (if obj was not a definition). This is intended for
-    implementing new operations with the fallback mechanism of arglist,
-    docstring and source-location*.
+    Evaluate body with obj (a symbol) locally bound to a dref or a
+    resolved object in some order until its nth-value is non-nil. This
+    is intended for implementing new operations with the fallback
+    mechanism of arglist, docstring and source-location*.
+
+    1. If obj's value is an xref, then the corresponding definition is
+       located. If there is no such definition, then the processing ends
+       and nil is returned. Else, obj is locally bound to that
+       definition and the processing continues.
+
+    2. body is evaluated with the current value of obj. If the returned
+       nth-value is non-nil, then processing ends and all values are
+       returned.
+
+    3. Else, body is evaluated again with obj bound to a resolved
+       object (if obj was a definition) or a located definition (if obj
+       was not a definition).
+
+    Thus, body may be evaluated 0, 1 or 2 times.
 
 #### Definition Properties
 

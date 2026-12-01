@@ -66,7 +66,7 @@ search](http://en.wikipedia.org/wiki/Graph_traversal) algorithms.
 ### 1.2 Links
 
 The official repository is <https://github.com/melisgl/micmac>, and
-this document in available in various formats on
+this document is available in various formats on
 <https://fixnum.com> for the latest version.
 
 <a id="x-28MICMAC-3A-40MICMAC-GRAPH-SEARCH-20MGL-PAX-3ASECTION-29"></a>

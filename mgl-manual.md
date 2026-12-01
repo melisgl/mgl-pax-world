@@ -207,7 +207,7 @@ power and utility.
 ### 1.2 Links
 
 The official repository is <https://github.com/melisgl/mgl>, and
-this document in available in various formats on
+this document is available in various formats on
 <https://fixnum.com> for the latest version.
 
 <a id="x-28MGL-3A-40MGL-DEPENDENCIES-20MGL-PAX-3ASECTION-29"></a>
@@ -1643,7 +1643,7 @@ behind [Classification Monitors][c573].
     that approximates (Q below) the true one.
 
     Cross-entropy of the true and approximating distributions is defined
-    as:
+    as
 
         cross-entropy(p,q) = - sum_i p(i) * log(q(i))
 

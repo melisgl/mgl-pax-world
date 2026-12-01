@@ -63,7 +63,7 @@ readtables in a *modular* way. In particular:
 ### 1.1 Links and Systems
 
 The official repository is <https://github.com/melisgl/named-readtables>,
-and this document in available in various formats on
+and this document is available in various formats on
 <https://fixnum.com> for the latest version.
 
 <a id="x-28-22named-readtables-22-20ASDF-2FSYSTEM-3ASYSTEM-29"></a>

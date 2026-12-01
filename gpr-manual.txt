@@ -345,7 +345,7 @@ literal lists.
 - [macro] operator (name &rest arg-types) result-type &key (weight 1)
 
     Syntactic sugar for instantiating operators. The example given for
-    operator could be written as:
+    operator could be written as
 
         (operator (+ float float) float)
 
@@ -373,7 +373,7 @@ literal lists.
 - [macro] literal (result-type &key (weight 1)) &body body
 
     Syntactic sugar for defining literal classes. The example given for
-    literal could be written as:
+    literal could be written as
 
         (literal ((unsigned-byte 8))
           (random 256))
