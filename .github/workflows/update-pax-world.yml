@@ -6,6 +6,10 @@ on:
   schedule:
     # Every two hours at the 48th minute
     - cron: "48 */2 * * *"
+  # GitHub "best effort" at meeting the above schedule is not nearly
+  # good enough: half a day can pass between runs. So, enable external
+  # triggers:
+  workflow_dispatch:
 
 # Required to commit
 permissions:
