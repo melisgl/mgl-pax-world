@@ -4,8 +4,9 @@ on:
   push:
   pull_request:
   schedule:
-    # Every two hours at the 48th minute
-    - cron: "48 */2 * * *"
+    # Every 12 hours at the 48th minute. In case the external trigger
+    # fails.
+    - cron: "48 */12 * * *"
   # GitHub "best effort" at meeting the above schedule is not nearly
   # good enough: half a day can pass between runs. So, enable external
   # triggers:
