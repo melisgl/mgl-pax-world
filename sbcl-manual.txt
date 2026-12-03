@@ -8,7 +8,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version 2.6.11.103-62aba5d, generated 2026-12-03 19:54:05. See
+The output is for SBCL version 2.6.11.104-3b61434, generated 2026-12-03 21:58:35. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
