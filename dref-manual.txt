@@ -110,7 +110,9 @@ dref-apropos:
     -->  #<DREF ARGLIST* (METHOD (MACRO-DREF))>
     -->  #<DREF ARGLIST* (METHOD (METHOD-DREF))>
     -->  #<DREF ARGLIST* (METHOD (SETF-DREF))>
-    -->  #<DREF ARGLIST* (METHOD (TYPE-DREF))> #<DREF ARGLIST* (METHOD (DREF))>
+    -->  #<DREF ARGLIST* (METHOD (TYPE-DREF))>
+    -->  #<DREF ARGLIST* (METHOD (FOREIGN-TYPE-DREF))>
+    -->  #<DREF ARGLIST* (METHOD (DREF))>
     -->  #<DREF ARGLIST* (METHOD (MGL-PAX::GO-DREF))>
     -->  #<DREF ARGLIST* (METHOD (T))>
     -->  #<DREF ARGLIST* (UNKNOWN
@@ -1154,6 +1156,31 @@ based on the doc-type argument of cl:documentation.
 
     Also, see defstruct*.
 
+- [locative] foreign-type &optional kind
+
+    Refers to a foreign type in the host implementation's FFI. kind may
+    be nil (the default, for plain or typedef-like foreign types) or one
+    of :struct, :union, and :enum.
+
+    > Warning: This is an experimental feature.
+
+    Currently, only SBCL (sb-alien) is supported.
+
+    - Most foreign types (including all defined with
+      sb-alien:define-alien-type) have no arglists; and arglist returns
+      nil, nil for them. Some built-in types do have arglists and
+      arglist supports them:
+
+            (arglist (dref 'sb-alien:integer 'foreign-type))
+            => (&OPTIONAL (SB-ALIEN::BITS SB-VM:N-WORD-BITS))
+            => :DEFTYPE
+
+    - docstring returns the documentation of the foreign type. Note that
+      SBCL supports docstrings and documentation for alien types only
+      since 2.6.12.
+
+    - source-location is implemented.
+
 - [locative] declaration
 
     Refers to a declaration, used in declare, declaim and proclaim.
@@ -1240,16 +1267,18 @@ based on the doc-type argument of cl:documentation.
     This locative type allows PAX to work in a limited way with
     definition types it doesn't know. unknown definitions come from
     definitions, which uses swank/backend:find-definitions. The
-    following examples show PAX stuffing the Swank
-    dspec (:define-alien-type double-float) into an unknown locative
-    on SBCL.
+    following examples show PAX stuffing the Swank :defoptimizer and
+    declaim dspecs into an unknown locative on SBCL.
 
-        (definitions 'double-float)
-        ==> (#<DREF DOUBLE-FLOAT CLASS>
-        -->  #<DREF DOUBLE-FLOAT (UNKNOWN (:DEFINE-ALIEN-TYPE DOUBLE-FLOAT))>)
+        (dref:definitions 'print)
+        ==> (#<DREF PRINT FUNCTION>
+        -->  #<DREF PRINT (UNKNOWN (:DEFOPTIMIZER PRINT SB-C:DERIVE-TYPE))>
+        -->  #<DREF PRINT (UNKNOWN
+        -->                (DECLAIM PRINT
+        -->                         SB-C:DEFKNOWN))>)
 
-        (dref 'double-float '(unknown (:define-alien-type double-float)))
-        ==> #<DREF DOUBLE-FLOAT (UNKNOWN (:DEFINE-ALIEN-TYPE DOUBLE-FLOAT))>
+        (dref 'print '(unknown (:defoptimizer print sb-c:derive-type)))
+        ==> #<DREF PRINT (UNKNOWN (:DEFOPTIMIZER PRINT SB-C:DERIVE-TYPE))>
 
     arglist and docstring return nil for unknowns, but source-location
     works.

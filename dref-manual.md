@@ -198,7 +198,9 @@ Finally, existing definitions can be queried with [`definitions`][e196] and
 -->  #<DREF ARGLIST* (METHOD (MACRO-DREF))>
 -->  #<DREF ARGLIST* (METHOD (METHOD-DREF))>
 -->  #<DREF ARGLIST* (METHOD (SETF-DREF))>
--->  #<DREF ARGLIST* (METHOD (TYPE-DREF))> #<DREF ARGLIST* (METHOD (DREF))>
+-->  #<DREF ARGLIST* (METHOD (TYPE-DREF))>
+-->  #<DREF ARGLIST* (METHOD (FOREIGN-TYPE-DREF))>
+-->  #<DREF ARGLIST* (METHOD (DREF))>
 -->  #<DREF ARGLIST* (METHOD (MGL-PAX::GO-DREF))>
 -->  #<DREF ARGLIST* (METHOD (T))>
 -->  #<DREF ARGLIST* (UNKNOWN
@@ -1587,6 +1589,36 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
 
     Also, see [`defstruct*`][1281].
 
+<a id="x-28DREF-3AFOREIGN-TYPE-20MGL-PAX-3ALOCATIVE-29"></a>
+<a id="DREF:FOREIGN-TYPE%20MGL-PAX:LOCATIVE"></a>
+
+- \[locative\] **foreign-type** *\&optional kind*
+
+    Refers to a foreign type in the host implementation's FFI. `kind` may
+    be `nil` (the default, for plain or typedef-like foreign types) or one
+    of `:struct`, `:union`, and `:enum`.
+
+    > **Warning**: This is an experimental feature.
+
+    Currently, only SBCL (`sb-alien`) is supported.
+
+    - Most foreign types (including all defined with
+      [`sb-alien:define-alien-type`][f17f]) have no arglists; and [`arglist`][e6bd] returns
+      `nil`, `nil` for them. Some built-in types do have arglists and
+      `arglist` supports them:
+
+        ```common-lisp
+        (arglist (dref 'sb-alien:integer 'foreign-type))
+        => (&OPTIONAL (SB-ALIEN::BITS SB-VM:N-WORD-BITS))
+        => :DEFTYPE
+        ```
+
+    - [`docstring`][affc] returns the [`documentation`][68f1] of the foreign type. Note that
+      SBCL supports docstrings and `documentation` for alien types only
+      since 2.6.12.
+
+    - [`source-location`][32da] is implemented.
+
 <a id="x-28DECLARATION-20MGL-PAX-3ALOCATIVE-29"></a>
 <a id="DECLARATION%20MGL-PAX:LOCATIVE"></a>
 
@@ -1712,19 +1744,21 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
     This locative type allows PAX to work in a limited way with
     definition types it doesn't know. `unknown` definitions come from
     [`definitions`][e196], which uses `swank/backend:find-definitions`. The
-    following examples show PAX stuffing the Swank
-    dspec `(:define-alien-type double-float)` into an [`unknown`][a951] locative
-    on SBCL.
+    following examples show PAX stuffing the Swank `:defoptimizer` and
+    [`declaim`][ebea] dspecs into an [`unknown`][a951] locative on SBCL.
 
     ```common-lisp
-    (definitions 'double-float)
-    ==> (#<DREF DOUBLE-FLOAT CLASS>
-    -->  #<DREF DOUBLE-FLOAT (UNKNOWN (:DEFINE-ALIEN-TYPE DOUBLE-FLOAT))>)
+    (dref:definitions 'print)
+    ==> (#<DREF PRINT FUNCTION>
+    -->  #<DREF PRINT (UNKNOWN (:DEFOPTIMIZER PRINT SB-C:DERIVE-TYPE))>
+    -->  #<DREF PRINT (UNKNOWN
+    -->                (DECLAIM PRINT
+    -->                         SB-C:DEFKNOWN))>)
     ```
 
     ```common-lisp
-    (dref 'double-float '(unknown (:define-alien-type double-float)))
-    ==> #<DREF DOUBLE-FLOAT (UNKNOWN (:DEFINE-ALIEN-TYPE DOUBLE-FLOAT))>
+    (dref 'print '(unknown (:defoptimizer print sb-c:derive-type)))
+    ==> #<DREF PRINT (UNKNOWN (:DEFOPTIMIZER PRINT SB-C:DERIVE-TYPE))>
     ```
 
     [`arglist`][e6bd] and [`docstring`][affc] return `nil` for `unknown`s, but [`source-location`][32da]
@@ -3641,6 +3675,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 [ee9b]: #DREF-EXT:DEFINE-SYMBOL-LOCATIVE-TYPE%20MGL-PAX:MACRO "DREF-EXT:DEFINE-SYMBOL-LOCATIVE-TYPE MGL-PAX:MACRO"
 
 [efe2]: http://www.lispworks.com/documentation/HyperSpec/Body/t_generi.htm "GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
+
+[f17f]: sbcl-manual.md#SB-ALIEN:DEFINE-ALIEN-TYPE%20MGL-PAX:MACRO "SB-ALIEN:DEFINE-ALIEN-TYPE MGL-PAX:MACRO"
 
 [f3cc]: #MGL-PAX:MACRO%20MGL-PAX:LOCATIVE "MGL-PAX:MACRO MGL-PAX:LOCATIVE"
 
