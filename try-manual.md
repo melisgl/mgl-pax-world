@@ -1284,6 +1284,8 @@ it, and it can be changed with the [Outcome Restarts][7ef5] and the
 
 - \[reader\] **trial** *[trial-event][b36a] (:trial)*
 
+    The `trial` object associated with this event.
+
 <a id="x-28TRY-3ATRIAL-START-20CONDITION-29"></a>
 <a id="TRY:TRIAL-START%20CONDITION"></a>
 
@@ -1663,15 +1665,23 @@ dropped.
 
 - \[reader\] **nested-condition** *[unhandled-error][8f78] (:condition = 'nil)*
 
+    The unhandled condition.
+
 <a id="x-28TRY-3ABACKTRACE-OF-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 <a id="TRY:BACKTRACE-OF%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a>
 
 - \[reader\] **backtrace-of** *[unhandled-error][8f78] (:backtrace = 'nil)*
 
+    A string if [`*gather-backtrace*`][a41d] was true when this
+    event was signalled, `nil` otherwise.
+
 <a id="x-28TRY-3ADEBUGGER-INVOKED-P-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 <a id="TRY:DEBUGGER-INVOKED-P%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a>
 
 - \[reader\] **debugger-invoked-p** *[unhandled-error][8f78] (:debugger-invoked-p = 'nil)*
+
+    True if [`nested-condition`][0aad] was caught by a trial's
+    [`*debugger-hook*`][1cdc], `nil` if it was caught by its [`error`][669b] handler.
 
 <a id="x-28TRY-3A-2AGATHER-BACKTRACE-2A-20VARIABLE-29"></a>
 <a id="TRY:*GATHER-BACKTRACE*%20VARIABLE"></a>
@@ -2590,9 +2600,9 @@ Float comparisons following
     `max-diff-in-ulp`, then they are considered equal.
 
     If neither `x` nor `y` is a float, then the comparison is done with [`=`][e52f].
-    If one of them is a [`double-float`][0d57], then the other is converted to a
+    If one of them is a `double-float`([`0`][0d57] [`1`][6e98]), then the other is converted to a
     double float, and the comparison takes place in double-float space.
-    Else, both are converted to [`single-float`][31a6] and the comparison takes
+    Else, both are converted to `single-float`([`0`][31a6] [`1`][f2cd]) and the comparison takes
     place in single-float space.
 
 <a id="x-28TRY-3A-2AMAX-DIFF-IN-VALUE-2A-20VARIABLE-29"></a>
@@ -4035,6 +4045,8 @@ SBCL.
 
 [6d4e]: #TRY:SIGNALS%20MGL-PAX:MACRO "TRY:SIGNALS MGL-PAX:MACRO"
 
+[6e98]: sbcl-manual.md#DOUBLE-FLOAT%20DREF:FOREIGN-TYPE "DOUBLE-FLOAT DREF:FOREIGN-TYPE"
+
 [6fdb]: pax-manual.md#%22mgl-pax%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax\" ASDF/SYSTEM:SYSTEM"
 
 [7230]: #TRY:*PRINTER*%20VARIABLE "TRY:*PRINTER* VARIABLE"
@@ -4228,6 +4240,8 @@ SBCL.
 [eb5c]: #TRY:ON-VALUES%20MGL-PAX:MACRO "TRY:ON-VALUES MGL-PAX:MACRO"
 
 [f001]: #TRY:SET-TRY-DEBUG%20FUNCTION "TRY:SET-TRY-DEBUG FUNCTION"
+
+[f2cd]: sbcl-manual.md#SINGLE-FLOAT%20DREF:FOREIGN-TYPE "SINGLE-FLOAT DREF:FOREIGN-TYPE"
 
 [f3af]: #TRY:IN-TIME%20MGL-PAX:MACRO "TRY:IN-TIME MGL-PAX:MACRO"
 

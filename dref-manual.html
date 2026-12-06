@@ -993,7 +993,7 @@ affected by redefinition, regardless of whether it's by
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/dref/blob/ad575edf0438afd12f83e484b893f9037b20e214/src/base/dref.lisp#L740" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#DREF:LOCATIVE-TYPES%20FUNCTION" >locative-types</a></span></span></span></p>
 
 <p>Return a list of non-<a href="#DREF:LOCATIVE-ALIASES%20FUNCTION" title="DREF:LOCATIVE-ALIASES FUNCTION">alias</a> locative types.
-This is the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_unionc.htm" title="UNION (MGL-PAX:CLHS FUNCTION)"><code>union</code></a> of <a href="#DREF:LISP-LOCATIVE-TYPES%20FUNCTION" title="DREF:LISP-LOCATIVE-TYPES FUNCTION"><code>lisp-locative-types</code></a> and <a href="#DREF:PSEUDO-LOCATIVE-TYPES%20FUNCTION" title="DREF:PSEUDO-LOCATIVE-TYPES FUNCTION"><code>pseudo-locative-types</code></a>,
+This is the <code>union</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_unionc.htm" title="UNION (MGL-PAX:CLHS FUNCTION)"><code>0</code></a> <a href="sbcl-manual.html#UNION%20DREF:FOREIGN-TYPE" title="UNION DREF:FOREIGN-TYPE"><code>1</code></a>) of <a href="#DREF:LISP-LOCATIVE-TYPES%20FUNCTION" title="DREF:LISP-LOCATIVE-TYPES FUNCTION"><code>lisp-locative-types</code></a> and <a href="#DREF:PSEUDO-LOCATIVE-TYPES%20FUNCTION" title="DREF:PSEUDO-LOCATIVE-TYPES FUNCTION"><code>pseudo-locative-types</code></a>,
 which is the set of constituents of the <code>dtype</code> <a href="#DREF:TOP%20DREF:DTYPE" title="DREF:TOP DREF:DTYPE"><code>top</code></a>.</p>
 This list is in <a href="#DREF:@REVERSE-DEFINITION-ORDER%20MGL-PAX:GLOSSARY-TERM" title="reverse definition order">reverse definition order</a>.</li>
 </ul>
@@ -1370,7 +1370,7 @@ Refers to a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_cmp
 <li>Direct locative subtypes: <a href="#MGL-PAX:STRUCTURE-ACCESSOR%20MGL-PAX:LOCATIVE" title="MGL-PAX:STRUCTURE-ACCESSOR MGL-PAX:LOCATIVE">structure-accessor</a>, <a href="#DREF:SETF-GENERIC-FUNCTION%20MGL-PAX:LOCATIVE" title="DREF:SETF-GENERIC-FUNCTION MGL-PAX:LOCATIVE">setf-generic-function</a></li>
 </ul>
 
-<p>Refers to a global <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>function</code></a> with a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
+<p>Refers to a global <code>function</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FUNCTION%20DREF:FOREIGN-TYPE" title="FUNCTION DREF:FOREIGN-TYPE"><code>1</code></a>) with a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
 
 <pre><code><span class="code"><span class="paren1">(<span class="code"><i><span class="symbol">defun</span></i> <span class="paren2">(<span class="code">setf ooh</span>)</span> <span class="paren2">(<span class="code"></span>)</span></span>)</span>
 <span class="paren1">(<span class="code">locate #'<span class="paren2">(<span class="code">setf ooh</span>)</span></span>)</span>
@@ -1559,7 +1559,7 @@ A <a href="#DREF-EXT:LOCATE-ERROR%20CONDITION" title="DREF-EXT:LOCATE-ERROR COND
 <code>structure-class-name</code> is provided.</p>
 Note that there is no portable way to detect structure accessors,
 and on some platforms, <code>(locate #'my-accessor)</code>, <a href="#DREF:DEFINITIONS%20FUNCTION" title="DREF:DEFINITIONS FUNCTION"><code>definitions</code></a> and
-<a href="#DREF:DREF-APROPOS%20FUNCTION" title="DREF:DREF-APROPOS FUNCTION"><code>dref-apropos</code></a> will return <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>function</code></a> references instead. On such
+<a href="#DREF:DREF-APROPOS%20FUNCTION" title="DREF:DREF-APROPOS FUNCTION"><code>dref-apropos</code></a> will return <code>function</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FUNCTION%20DREF:FOREIGN-TYPE" title="FUNCTION DREF:FOREIGN-TYPE"><code>1</code></a>) references instead. On such
 platforms, <code>structure-accessor</code> references do not <a href="#DREF:RESOLVE%20FUNCTION" title="DREF:RESOLVE FUNCTION"><code>resolve</code></a>.</li>
 </ul>
 
@@ -4037,7 +4037,7 @@ returns its own <a href="#DREF:SOURCE-LOCATION%20FUNCTION" title="DREF:SOURCE-LO
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-06T15:53:05Z]</h6>
+<h6>[Generated 2026-12-06T17:53:57Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

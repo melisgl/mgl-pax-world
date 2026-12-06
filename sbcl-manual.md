@@ -345,6 +345,8 @@
 
         - [7.10.2 Simple Iterator Protocol][e761]
 
+        - [7.10.3 Extensible Sequence Utilities][3610]
+
     - [7.11 Unix Support][1b5c]
 
         - [7.11.1 Running External Programs][52f0]
@@ -539,105 +541,107 @@
 
 - [17 Contributed Modules][6a68]
 
-    - [17.1 sb-aclrepl][bb66]
+    - [17.1 ASDF][a812]
 
-        - [17.1.1 Usage][4d55]
+    - [17.2 sb-aclrepl][bb66]
 
-        - [17.1.2 Customization][48f6]
+        - [17.2.1 Usage][4d55]
 
-        - [17.1.3 Example Initialization][a867]
+        - [17.2.2 Customization][48f6]
 
-    - [17.2 sb-concurrency][f634]
+        - [17.2.3 Example Initialization][a867]
 
-        - [17.2.1 Queue][2771]
+    - [17.3 sb-concurrency][f634]
 
-        - [17.2.2 Mailbox][507d]
+        - [17.3.1 Queue][2771]
 
-        - [17.2.3 Gates][6227]
+        - [17.3.2 Mailbox][507d]
 
-        - [17.2.4 Fast Read Locks][d59d]
+        - [17.3.3 Gates][6227]
 
-    - [17.3 sb-cover][959f]
+        - [17.3.4 Fast Read Locks][d59d]
 
-    - [17.4 sb-grovel][6bfb]
+    - [17.4 sb-cover][959f]
 
-        - [17.4.1 Using sb-grovel in Your Own ASDF System][df9e]
+    - [17.5 sb-grovel][6bfb]
 
-        - [17.4.2 Contents of a grovel-constants-file][b1d8]
+        - [17.5.1 Using sb-grovel in Your Own ASDF System][df9e]
 
-        - [17.4.3 Programming with sb-grovel's Structure Types][a72b]
+        - [17.5.2 Contents of a grovel-constants-file][b1d8]
 
-        - [17.4.4 Traps and Pitfalls][a064]
+        - [17.5.3 Programming with sb-grovel's Structure Types][a72b]
 
-    - [17.5 sb-introspect][f942]
+        - [17.5.4 Traps and Pitfalls][a064]
 
-        - [17.5.1 Finding Definitions][a270]
+    - [17.6 sb-introspect][f942]
 
-        - [17.5.2 Special Variables][b607]
+        - [17.6.1 Finding Definitions][a270]
 
-        - [17.5.3 Functions][4491]
+        - [17.6.2 Special Variables][b607]
 
-        - [17.5.4 Types and Classes][5cde]
+        - [17.6.3 Functions][4491]
 
-        - [17.5.5 Allocation][5da8]
+        - [17.6.4 Types and Classes][5cde]
 
-    - [17.6 sb-manual][bb9e]
+        - [17.6.5 Allocation][5da8]
 
-        - [17.6.1 Using PAX][2789]
+    - [17.7 sb-manual][bb9e]
 
-        - [17.6.2 Browsing Live with PAX][4a74]
+        - [17.7.1 Using PAX][2789]
 
-        - [17.6.3 Fancy Documentation with PAX][0baf]
+        - [17.7.2 Browsing Live with PAX][4a74]
 
-    - [17.7 sb-md5][4321]
+        - [17.7.3 Fancy Documentation with PAX][0baf]
 
-    - [17.8 sb-posix][3ddd]
+    - [17.8 sb-md5][4321]
 
-        - [17.8.1 Lisp Names for C Names][2d20]
+    - [17.9 sb-posix][3ddd]
 
-        - [17.8.2 Types][ca58]
+        - [17.9.1 Lisp Names for C Names][2d20]
 
-        - [17.8.3 Function Parameters][23aa]
+        - [17.9.2 Types][ca58]
 
-        - [17.8.4 Function Return Values][bc041]
+        - [17.9.3 Function Parameters][23aa]
 
-        - [17.8.5 Lisp Objects and C structures][d4fc]
+        - [17.9.4 Function Return Values][bc041]
 
-        - [17.8.6 Functions with Idiosyncratic Bindings][8607]
+        - [17.9.5 Lisp Objects and C structures][d4fc]
 
-        - [17.8.7 Extensions to POSIX][6c6d]
+        - [17.9.6 Functions with Idiosyncratic Bindings][8607]
 
-    - [17.9 sb-queue][bb6c]
+        - [17.9.7 Extensions to POSIX][6c6d]
 
-    - [17.10 sb-rotate-byte][0da4]
+    - [17.10 sb-queue][bb6c]
 
-    - [17.11 sb-simd][e89e]
+    - [17.11 sb-rotate-byte][0da4]
 
-        - [17.11.1 Data Types][ebfe]
+    - [17.12 sb-simd][e89e]
 
-        - [17.11.2 Casts][6ca4]
+        - [17.12.1 Data Types][ebfe]
 
-        - [17.11.3 Constructors][dd87]
+        - [17.12.2 Casts][6ca4]
 
-        - [17.11.4 Unpackers][5eff]
+        - [17.12.3 Constructors][dd87]
 
-        - [17.11.5 Reinterpret Casts][0106]
+        - [17.12.4 Unpackers][5eff]
 
-        - [17.11.6 Associatives][35cf]
+        - [17.12.5 Reinterpret Casts][0106]
 
-        - [17.11.7 Reducers][41aa]
+        - [17.12.6 Associatives][35cf]
 
-        - [17.11.8 Rounding][9671]
+        - [17.12.7 Reducers][41aa]
 
-        - [17.11.9 Comparisons][1f5b]
+        - [17.12.8 Rounding][9671]
 
-        - [17.11.10 Conditionals][ef5a]
+        - [17.12.9 Comparisons][1f5b]
 
-        - [17.11.11 Loads and Stores][cf07]
+        - [17.12.10 Conditionals][ef5a]
 
-        - [17.11.12 Specialized Scalar Operations][a35b]
+        - [17.12.11 Loads and Stores][cf07]
 
-        - [17.11.13 Instruction Set Dispatch][f6bc]
+        - [17.12.12 Specialized Scalar Operations][a35b]
+
+        - [17.12.13 Instruction Set Dispatch][f6bc]
 
 - [18 Deprecation][c297]
 
@@ -693,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.137-14a4c4b`, generated *2026-12-06 15:51:58*. See
+The output is for SBCL version `2.6.11.161-9cfc36a`, generated *2026-12-06 17:52:43*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -835,10 +839,9 @@ yet.
   loop (`serve-event`) for doing non-blocking IO on multiple streams
   without using threads.
 
-- **System Definition Tool:**
-  [ASDF](https://www.sbcl.org/manual/asdf.html) is a flexible and
-  popular protocol-oriented system definition tool by Daniel Barlow.
-  It is bundled with SBCL. Load it with `(require :asdf)`.
+- **System Definition Tool:** [ASDF][a812] is a flexible and popular
+  protocol-oriented system definition tool by Daniel Barlow. It is
+  bundled with SBCL. Load it with `(require :asdf)`.
 
 <a id="x-28SB-MANUAL-3A-40GETTING-STARTED-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@GETTING-STARTED%20MGL-PAX:SECTION"></a>
@@ -2774,7 +2777,7 @@ messages are printed.
 
     `body` should return a list of subforms that fit on one line when
     printed with the `"~{~S ~}"` format string. There are predefined
-    extractors for [`defstruct`][eac1] and [`function`][a51f] forms. If there is no
+    extractors for [`defstruct`][eac1] and `function`([`0`][a51f] [`1`][3824]) forms. If there is no
     definition, then the first two subforms are returned.
 
 <a id="x-28SB-MANUAL-3A-40HANDLING-OF-TYPES-20MGL-PAX-3ASECTION-29"></a>
@@ -3099,7 +3102,7 @@ In the following, we discuss extensions related to compiler policies.
     The effect is that [`optimize`][4d51] declarations with `quality` are clamped to
     the restricted range. `quality` must be a valid optimization quality or
     `nil`. `min` is the minimum allowed value, and `max` is the maximum; both of
-    type ([`integer`][9b12] 0 3).
+    type (`integer`([`0`][9b12] [`1`][a814]) 0 3).
 
     Returns two alists describing the current minimum and maximum policy
     restrictions on all optimization qualities.
@@ -5017,7 +5020,7 @@ when type declarations are considered to be consistency assertions
 that should be verified (conditional on policy), then complex types
 are useful for making more detailed assertions.
 
-SBCL "understands" the list-style [`or`][8808], [`member`][0376], [`function`][a51f], `array`([`0`][1f99] [`1`][cb94]) and
+SBCL "understands" the list-style [`or`][8808], [`member`][0376], `function`([`0`][a51f] [`1`][3824]), `array`([`0`][1f99] [`1`][cb94] [`2`][5ef5]) and
 number type specifiers. Understanding means that:
 
 - If the type contains more information than is used in a particular
@@ -5303,7 +5306,7 @@ Consider this example:
       (sqrt (expt (coordinate-x it) 2) (expt (coordinate-y it) 2)))
 
 `make-it` and `use-it` are compiled with no checking on the types of
-the float slots, yet `use-it` can use [`single-float`][31a6d] arithmetic with
+the float slots, yet `use-it` can use `single-float`([`0`][31a6d] [`1`][f2cd]) arithmetic with
 perfect safety. Note that `make-coordinate` must still check the
 values of `x` and `y` unless the call is in [Block Compilation][1143] or
 undergoes [Inline Expansion][2ccb]. But even without this advantage, it is
@@ -5504,7 +5507,7 @@ The result type of a local function is computed in a special way
 that takes [Tail Recursion][7f39] into consideration. The result type is
 the union of all possible return values that aren't tail recursive.
 For example, the compiler will infer that the result type of this
-function is [`integer`][9b12]:
+function is `integer`([`0`][9b12] [`1`][a814]):
 
     (defun ! (n res)
       (declare (integer n res))
@@ -6106,7 +6109,7 @@ Not all unreachable code results in a note:
   are never given since it is too easy to confuse them in expanded
   code with ones in the original source. These constants are `nil`, `t`,
   keywords and unboxed values such as `fixnum`s, [`character`][0a49]s, and
-  [`single-float`][31a6d]s on 64-bit platforms.
+  `single-float`([`0`][31a6d] [`1`][f2cd])s on 64-bit platforms.
 
 - Notes are only given about code unreachable due to control flow.
   There is no note when an expression is deleted because its value
@@ -6935,8 +6938,8 @@ of values when they are recognized as having dynamic extent:
     > *Note*: Structures with *raw* slots can currently be
     > stack-allocated only on x86 and x86-64. A raw slot is one
     > whose declared type is a subtype of exactly one of:
-    > [`double-float`][0d57], [`single-float`][31a6d], `(complex
-    > double-float)`, `(complex single-float)`, or `sb-ext:word`; but
+    > `double-float`([`0`][0d57] [`1`][6e98]), `single-float`([`0`][31a6d] [`1`][f2cd]), `(complex
+    > double-float)`, `(complex single-float)`, or [`sb-ext:word`][8424]; but
     > as an exception to the preceding, any subtype of [`fixnum`][3cde] is not
     > stored as raw despite also being a subtype of `sb-ext:word`.
 
@@ -7093,7 +7096,7 @@ There are two kinds of descriptors:
 
     Objects larger than one word (such as [`cons`][229c]es) or objects that do
     not fit into one word due to the tag bits (such as
-    [Word Integers][3727] and [`single-float`][31a6d]s) are represented as aligned
+    [Word Integers][3727] and `single-float`([`0`][31a6d] [`1`][f2cd])s) are represented as aligned
     pointers to a separately allocated memory area, where the
     alignment allows some low bits to be used as the tag. Pointer
     descriptors are boxed.
@@ -7338,7 +7341,7 @@ sometimes be helpful to declare character-valued variables as
 
 In Common Lisp, arithmetic operations are *generic*. For example, the
 [`+`][fd8a] function can be passed [`fixnum`][3cde]s, [`bignum`][db8c]s, [`ratio`][cd68]s, and various
-kinds of [`float`][eee2]s and [`complex`][523d]es, in any combination.
+kinds of `float`([`0`][eee2] [`1`][1fee])s and [`complex`][523d]es, in any combination.
 
 > *Note*: As Steele notes in CLTL II, this generic conception of
 > *generic* is not to be confused with the CLOS concept of a generic
@@ -7382,8 +7385,8 @@ The good types on 64-bit platforms are
 See [Fixnums][dc36], [Word Integers][3727] and [Floating Point][634d] for more discussion
 of good numeric types.
 
-`float` is not a good type, since it might mean either [`single-float`][31a6d] or
-[`double-float`][0d57]. [`integer`][9b12] is not a good type, since it might mean
+`float` is not a good type, since it might mean either `single-float`([`0`][31a6d] [`1`][f2cd]) or
+`double-float`([`0`][0d57] [`1`][6e98]). `integer`([`0`][9b12] [`1`][a814]) is not a good type, since it might mean
 `bignum`. [`rational`][f044] is not a good type, since it might mean `ratio`. Note
 however that these types are still useful in declarations, since
 [Type Inference][55c7] may be able to strengthen a weak declaration into a
@@ -7568,7 +7571,7 @@ translated into signed modular arithmetic:
 
 #### 6.10.12 Floating Point
 
-Arithmetic on objects of type [`single-float`][31a6d] and [`double-float`][0d57] is
+Arithmetic on objects of type [`single-float`][31a6d] and `double-float`([`0`][0d57] [`1`][6e98]) is
 efficiently implemented using [Non-descriptor][820d] representations and
 open coding. As for integer arithmetic, the arguments must be known
 to be of the same float type. Unlike for integer arithmetic, the
@@ -7672,7 +7675,7 @@ used.
 
 If the declaration for `x` were `(single-float (0f0))` so `+0.0` is
 not included or `(or (single-float (0f0)) (member 0f0))` so `+0.0`
-is included but not `-0.0`, the derived type would be [`single-float`][31a6d]
+is included but not `-0.0`, the derived type would be `single-float`([`0`][31a6d] [`1`][f2cd])
 for both cases. By declaring `x` this way, the log can be
 implemented using a fast real-valued log routine instead of the
 generic log routine.
@@ -9015,7 +9018,7 @@ paths:
         - `((thread-name | thread-object) symbol currentp)`
 
             If the path begins at a special binding of [`symbol`][e5af] in a thread.
-            `currentp` is a [`boolean`][bfc5] indicating whether the value is current
+            `currentp` is a `boolean`([`0`][bfc5] [`1`][be3b]) indicating whether the value is current
             or shadowed by another binding.
 
         - `((thread-name | thread-object) guessed-pc)`
@@ -9132,7 +9135,7 @@ are:
   indicate, and apparently no clients for it.
 
 - The direct superclasses of `sb-mop:funcallable-standard-object` are
-  ([`function`][a51f] [`standard-object`][a843]) instead of the correct (`standard-object`
+  (`function`([`0`][a51f] [`1`][3824]) [`standard-object`][a843]) instead of the correct (`standard-object`
   `function`).
 
     This is to ensure that the [`standard-object`][a843] class is the last of
@@ -9869,6 +9872,31 @@ created by calling the following generic function:
 
     The returned iterator can be used with the generic iterator
     functions described in [Simple Iterator Protocol][e761].
+
+<a id="x-28SB-MANUAL-3A-40EXSEQ-UTILITIES-20MGL-PAX-3ASECTION-29"></a>
+<a id="SB-MANUAL:@EXSEQ-UTILITIES%20MGL-PAX:SECTION"></a>
+
+#### 7.10.3 Extensible Sequence Utilities
+
+These helper functions are meant for implementing methods on sequence
+operations. They are neither intended for direct end-user calls nor
+designed to be extensible.
+
+<a id="x-28SB-SEQUENCE-3ACANONIZE-KEY-20FUNCTION-29"></a>
+<a id="SB-SEQUENCE:CANONIZE-KEY%20FUNCTION"></a>
+
+- \[function\] **sb-sequence:canonize-key** *key*
+
+    Return the key function to be used in a sequence function when it's
+    invoked with `key`. The logic follows CLHS 17.2.1 and 17.2.2.
+
+<a id="x-28SB-SEQUENCE-3ACANONIZE-TEST-20FUNCTION-29"></a>
+<a id="SB-SEQUENCE:CANONIZE-TEST%20FUNCTION"></a>
+
+- \[function\] **sb-sequence:canonize-test** *test test-not*
+
+    Return the test function to be used in a sequence function with a
+    two-argument test following CLHS 17.2.1.
 
 <a id="x-28SB-MANUAL-3A-40UNIX-SUPPORT-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@UNIX-SUPPORT%20MGL-PAX:SECTION"></a>
@@ -11240,8 +11268,8 @@ effect as
     (* limit
        (float (/ (random (expt 2 23)) (expt 2 23)) 1.0f0))
 
-(for [`single-float`][31a6d]s) and correspondingly (with `52` and `1.0d0`
-instead of `23` and `1.0f0`) for [`double-float`][0d57]s. Note especially that
+(for `single-float`([`0`][31a6d] [`1`][f2cd])s) and correspondingly (with `52` and `1.0d0`
+instead of `23` and `1.0f0`) for `double-float`([`0`][0d57] [`1`][6e98])s. Note especially that
 this means that zero is a possible return value occurring with
 probability `(expt 2 -23)` and `(expt 2 -52)`, respectively. Also
 note that there exist twice as many equidistant floats between 0 and
@@ -11672,6 +11700,13 @@ following tools are available:
 
     - `(object condition) (doc-type (eql 'type))`
 
+    The documentation of alien types:
+
+    - `name (doc-type (eql 'sb-alien:alien-type))`
+
+    where name is a [`symbol`][e5af], `(sb-alien:struct <symbol>)`, `(sb-alien:union
+    <symbol>)`, or `(sb-alien:enum <symbol>)`.
+
     Function documentation is stored separately for function names and objects:
     [`defun`][f472], [`lambda`][650d], \&co create function objects with the specified documentation
     strings.
@@ -12075,25 +12110,39 @@ has the corresponding SBCL FFI type
 
 #### 9.2.1 Defining Foreign Types
 
-Types may be either named or anonymous. With structure and union
-types, the name is part of the type specifier, allowing recursively
-defined types such as:
-
-    (struct foo (a (* (struct foo))))
-
-An anonymous structure or union type is specified by using the name
-`nil`. The [`with-alien`][3ae4] macro defines a local scope which *captures* any
+The [`with-alien`][3ae4] macro defines a local scope which *captures* any
 named type definitions. Other types are not inherently named, but
 can be given named abbreviations using the [`define-alien-type`][f17f] macro.
 
 <a id="x-28SB-ALIEN-3ADEFINE-ALIEN-TYPE-20MGL-PAX-3AMACRO-29"></a>
 <a id="SB-ALIEN:DEFINE-ALIEN-TYPE%20MGL-PAX:MACRO"></a>
 
-- \[macro\] **define-alien-type** *name type*
+- \[macro\] **define-alien-type** *name type \&optional docstring*
 
-    Define the alien type `name` to be equivalent to `type`. Name may be `nil` for
-    `struct` and [`union`][d6c7] types, in which case the name is taken from the type
-    specifier.
+    Define the alien type `name` (a [`symbol`][e5af]) to be equivalent to `type`.
+
+    If `name` is non-`nil`, `define-alien-type` behaves conceptually like
+    `typedef` in C. Thus, `typedef int my_int` is `(define-alien-type
+    my-int int)`. Likewise,
+
+        (define-alien-type bar (struct foo (:x int)))
+
+    defines the alien types `bar` and `(struct foo)` similarly to
+
+        typedef struct foo { int x; } bar;
+
+    For [`struct`][bfb2], `union`([`0`][d6c7] [`1`][f423]) and [`enum`][cab3] `type`s, `name` may be `nil`. For example,
+
+        (define-alien-type nil (struct foo (:x int)))
+
+    defines only `(struct foo)` and is like
+
+        struct foo { int x; };
+
+    > *Note*: Alien types have their own namespace, separate from Lisp
+    > types. The alien type namespace is further partitioned into
+    > disjoint subspaces for `struct`s, `union`s, `enum`s and plain alien
+    > types.
 
 <a id="x-28SB-MANUAL-3A-40FOREIGN-TYPES-AND-LISP-TYPES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@FOREIGN-TYPES-AND-LISP-TYPES%20MGL-PAX:SECTION"></a>
@@ -12107,7 +12156,7 @@ Lisp type specifier. For example,
     (typep foo '(alien (* int)))
 
 can be used to determine whether `foo` is a pointer to a foreign
-`int`. `alien` type specifiers can be used in the same ways as
+[`int`][cd51]. `alien` type specifiers can be used in the same ways as
 ordinary Lisp type specifiers (like [`string`][68cc].) Alien type declarations
 are subject to the same precise type checking as any other
 declaration. See [Precise Type Checking][ade9].
@@ -12115,7 +12164,7 @@ declaration. See [Precise Type Checking][ade9].
 Note that the type identifiers used in the foreign type system
 overlap with native Lisp type specifiers in some cases. For example,
 the type specifier `(alien single-float)` is identical to
-[`single-float`][31a6d], since foreign floats are automatically converted to
+`single-float`([`0`][31a6d] [`1`][f2cd]), since foreign floats are automatically converted to
 Lisp floats. When [`type-of`][9caa] is called on an alien value that is not
 automatically converted to a Lisp value, then it will return an
 `alien` type specifier.
@@ -12125,166 +12174,332 @@ automatically converted to a Lisp value, then it will return an
 
 #### 9.2.3 Foreign Type Specifiers
 
-> *Note*: All foreign type names are exported from the `sb-alien`
-> package. Some foreign type names are also symbols in the
-> `common-lisp` package, in which case they are reexported from the
-> `sb-alien` package, so that e.g. it is legal to refer to
-> [`single-float`][31a6d].
+> *Note*: The home package of foreign type names is not always the
+> `sb-alien` package. Some foreign type names are from the
+> `common-lisp` or `sb-ext` packages, in which case they are
+> reexported from the `sb-alien` package, so that e.g. it is legal
+> to refer to `sb-alien:single-float`([`0`][31a6d] [`1`][f2cd]).
 
 These are the basic foreign type specifiers:
 
-- `(* <foo>)`
+**Signed integer types**
 
-    A pointer to an object of type `<foo>`. A pointed-to type
-    `<foo>` of `t` indicates a pointer to anything, similar to `void
-    *` in ANSI C. A null alien pointer can be detected with the
-    [`null-alien`][ccc7] function.
+<a id="x-28CHAR-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="CHAR%20DREF:FOREIGN-TYPE"></a>
 
-- `(array <foo> &rest <dimensions>)`
+- \[foreign-type\] **char**
 
-    An array of the specified `<dimensions>`, holding elements of
-    type `<foo>`. Note that (unlike in C) `(* <foo>)` and `(array
-    <foo>)` are considered to be different types when type checking
-    is done. If equivalence of pointer and array types is desired,
-    it may be explicitly coerced using [`cast`][b385].
+    A signed 8-bit integer.
 
-    Arrays are accessed using [`deref`][85de], passing the indices as
-    additional arguments. Elements are stored in row-major order
-    (as in C), so the first dimension determines only the size of the
-    memory block, and not the layout of the higher dimensions. An array
-    whose first dimension is variable may be specified by using `nil` as
-    the first dimension. Fixed-size arrays can be allocated as array
-    elements, structure slots or [`with-alien`][3ae4] variables. Dynamic arrays
-    can only be allocated using [`make-alien`][fb92].
+<a id="x-28SB-ALIEN-3ASHORT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:SHORT%20DREF:FOREIGN-TYPE"></a>
 
-- `(struct <name> &rest <fields>)`
+- \[foreign-type\] **short**
 
-    A structure type with the specified `<name>` and `<fields>`.
-    Fields are allocated at the same offsets used by the
-    implementation's C compiler, as guessed by the SBCL internals.
-    An optional `:alignment` keyword argument can be specified for
-    each field to explicitly control the alignment of a field. If
-    `<name>` is `nil` then the structure is anonymous.
+    A signed 16-bit integer.
 
-    If a named foreign `struct` specifier is passed to
-    [`define-alien-type`][f17f] or `with-alien`, then this defines,
-    respectively, a new global or local foreign structure type. If
-    no `<fields>` are specified, then the fields are taken from the
-    current (local or global) alien structure type definition of
-    `<name>`.
+<a id="x-28SB-ALIEN-3AINT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:INT%20DREF:FOREIGN-TYPE"></a>
 
-- `(union <name> &rest <fields>)`
+- \[foreign-type\] **int**
 
-    Similar to `struct` but describes a union type. All fields are
-    allocated at the same offset, and the size of the union is the
-    size of the largest field. The programmer must determine which
-    field is active from context.
+    A signed 32-bit integer.
 
-- `(enum <name> &rest <specs>)`
+<a id="x-28SB-ALIEN-3ALONG-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:LONG%20DREF:FOREIGN-TYPE"></a>
 
-    An enumeration type that maps between integer values and
-    symbols. If `<name>` is `nil`, then the type is anonymous. Each
-    element of the `<specs>` list is either a Lisp symbol, or a list
-    `(<symbol> <value>)`. `<value>` is an integer. If `<value>` is
-    not supplied, then it defaults to one greater than the value for
-    the preceding spec (or to zero if it is the first spec).
+- \[foreign-type\] **long**
 
-- `(signed &optional <bits>)`
+    A signed 32-bit integer on win32, the same as [`word`][8424] elsewhere.
 
-    A signed integer with the specified number of `<bits>`
-    precision. The upper limit on integer precision is determined by
-    the machine's word size. If `<bits>` is not specified, the
-    maximum size will be used.
+<a id="x-28SB-ALIEN-3ALONG-LONG-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:LONG-LONG%20DREF:FOREIGN-TYPE"></a>
 
-- `(integer &optional <bits>)`
+- \[foreign-type\] **long-long**
 
-    Equivalent to the corresponding type specifier using `signed`
-    instead of [`integer`][9b12].
+    A signed 64-bit integer.
 
-- `(unsigned &optional <bits>)`
+<a id="x-28SB-EXT-3ASIGNED-WORD-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-EXT:SIGNED-WORD%20DREF:FOREIGN-TYPE"></a>
 
-    Like `signed`, but unsigned.
-
-- `(boolean &optional <bits>)`
-
-    Similar to an enumeration type but maps from Lisp `nil` and `t` to C
-    0 and 1 respectively. `<bits>` determines the amount of storage
-    allocated to hold the truth value.
-
-- `word`
-
-    Equivalent to `(unsigned 64)` and `(unsigned 32)` on 64-bit and
-    32-bit CPUs, respectively.
-
-- `signed-word`
+- \[foreign-type\] **signed-word**
 
     Equivalent to `(signed 64)` and `(signed 32)` on 64-bit and
     32-bit CPUs, respectively.
 
-- `single-float`
+<a id="x-28SB-ALIEN-3ASIGNED-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:SIGNED%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **signed** *\&optional (bits sb-vm:n-word-bits)*
+
+    A signed integer with the specified number of `bits`
+    precision. The upper limit on integer precision is determined by the
+    machine's word size. If `bits` is not specified, the maximum size
+    will be used.
+
+<a id="x-28INTEGER-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="INTEGER%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **integer** *\&optional (bits sb-vm:n-word-bits)*
+
+    Same as [`signed`][7341].
+
+**Unsigned integer types**
+
+<a id="x-28BOOLEAN-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="BOOLEAN%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **boolean** *\&optional (bits sb-vm:n-word-bits)*
+
+    Similar to an enumeration type but maps from Lisp `nil` and `t` to C
+    0 and 1 respectively. [`bits`][11a4] determines the amount of storage
+    allocated to hold the truth value.
+
+<a id="x-28SB-ALIEN-3AUNSIGNED-CHAR-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:UNSIGNED-CHAR%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **unsigned-char**
+
+    Like `char`([`0`][ee36] [`1`][2fa6]), but unsigned.
+
+<a id="x-28SB-ALIEN-3AUNSIGNED-SHORT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:UNSIGNED-SHORT%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **unsigned-short**
+
+    Like [`short`][269f], but unsigned.
+
+<a id="x-28SB-ALIEN-3AUNSIGNED-INT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:UNSIGNED-INT%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **unsigned-int**
+
+    Like [`int`][cd51], but unsigned.
+
+<a id="x-28SB-ALIEN-3AUNSIGNED-LONG-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:UNSIGNED-LONG%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **unsigned-long**
+
+    Like [`long`][5a0f], but unsigned.
+
+<a id="x-28SB-ALIEN-3AUNSIGNED-LONG-LONG-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:UNSIGNED-LONG-LONG%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **unsigned-long-long**
+
+    Like [`long-long`][7413], but unsigned.
+
+<a id="x-28SB-EXT-3AWORD-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-EXT:WORD%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **word**
+
+    Equivalent to `(unsigned 64)` and `(unsigned 32)` on 64-bit and
+    32-bit CPUs, respectively.
+
+<a id="x-28SB-ALIEN-3AUNSIGNED-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:UNSIGNED%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **unsigned** *\&optional (bits sb-vm:n-word-bits)*
+
+    Like [`signed`][7341], but unsigned.
+
+**Standard C library integer types**
+
+<a id="x-28SB-ALIEN-3ASIZE-T-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:SIZE-T%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **size-t**
+
+<a id="x-28SB-ALIEN-3ASSIZE-T-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:SSIZE-T%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **ssize-t**
+
+<a id="x-28SB-ALIEN-3AOFF-T-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:OFF-T%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **off-t**
+
+**Floating point types**
+
+<a id="x-28SINGLE-FLOAT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SINGLE-FLOAT%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **single-float**
 
     A floating-point number in IEEE single-precision format.
 
-- `double-float`
+<a id="x-28DOUBLE-FLOAT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="DOUBLE-FLOAT%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **double-float**
 
     A floating-point number in IEEE double-precision format.
 
-- `(function <result-type> &rest <arg-types>)`
+<a id="x-28FLOAT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="FLOAT%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **float**
+
+    Same as `single-float`([`0`][31a6d] [`1`][f2cd]).
+
+<a id="x-28SB-ALIEN-3ADOUBLE-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:DOUBLE%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **double**
+
+    Same as `double-float`([`0`][0d57] [`1`][6e98]).
+
+**Function types**
+
+<a id="x-28FUNCTION-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="FUNCTION%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **function** *result-type \&rest arg-types*
 
     A foreign function that takes arguments of the specified
-    `<arg-types>` and returns a result of type `<result-type>`. Note
-    that the only context where a foreign `function` type is
-    directly specified is in the argument to [`alien-funcall`][c886]. In all
-    other contexts, foreign functions are represented by foreign
-    function pointer types: `(* (function ...))`.
+    `arg-types` and returns a result of `result-type`.
 
-- `system-area-pointer`
+    > *Note*: The only context where the foreign type [`function`][119e] is
+    > directly specified is in the argument to [`alien-funcall`][c886]. In all
+    > other contexts, foreign functions are represented by foreign
+    > function pointer types: `(* (function ...))`.
 
-    A pointer that is represented in Lisp as a [`system-area-pointer`][e3d5]
-    object.
+<a id="x-28SB-ALIEN-3AVOID-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:VOID%20DREF:FOREIGN-TYPE"></a>
 
-- `void`
+- \[foreign-type\] **void**
 
     This is used in function types to declare that no useful value
-    is returned. Using `alien-funcall` to call a `void` foreign function
+    is returned. Using [`alien-funcall`][c886] to call a `void` foreign function
     will return zero values.
 
-- `(c-string &key <external-format> <element-type> <not-null>)`
+**Pointer types**
+
+<a id="x-28-2A-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="*%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **\*** *type*
+
+    A pointer to an object of the alien `type`. The alien type specifier
+    `(* t)` indicates a pointer to anything, similar to `void *` in ANSI
+    C. A null alien pointer can be detected with the [`null-alien`][ccc7]
+    function.
+
+<a id="x-28SB-SYS-3ASYSTEM-AREA-POINTER-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-SYS:SYSTEM-AREA-POINTER%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **system-area-pointer**
+
+    A pointer that is represented in Lisp as a `system-area-pointer` object.
+
+**Composite types**
+
+<a id="x-28ARRAY-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="ARRAY%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **array** *element-type \&rest dims*
+
+    An array of the specified `dims`, holding elements of
+    the alien `element-type`. Note that unlike in C, `(* foo)` and `(array
+    foo)` are considered to be different types when type checking is
+    done. If equivalence of pointer and array types is desired, it may
+    be explicitly coerced using [`cast`][b385].
+
+    Arrays are accessed using [`deref`][85de], passing the indices as additional
+    arguments. Elements are stored in row-major order (as in C), so the
+    first dimension determines only the size of the memory block, and
+    not the layout of the higher dimensions. An array whose first
+    dimension is variable may be specified by using `nil` as the first
+    dimension. Fixed-size arrays can be allocated as array elements,
+    structure slots or [`with-alien`][3ae4] variables. Dynamic arrays can only be
+    allocated using [`make-alien`][fb92].
+
+<a id="x-28SB-ALIEN-3ASTRUCT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:STRUCT%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **struct** *name \&rest fields*
+
+    A structure type with the specified `name` and `fields`.
+    Fields are allocated at the same offsets used by the
+    implementation's C compiler, as guessed by the SBCL internals. An
+    optional `:alignment` keyword argument can be specified for each
+    field to explicitly control the alignment of a field.
+
+    If `name` is `nil`, then the structure is anonymous:
+
+        (struct foo (a (struct nil (b int))))
+
+    If a named foreign `struct` specifier is passed to [`define-alien-type`][f17f]
+    or [`with-alien`][3ae4], then this defines, respectively, a new global or
+    local foreign structure type. If no `fields` are specified, then the
+    fields are taken from the current (local or global) alien
+    structure type definition of `name`, which allows foreign structs to
+    be defined recursively:
+
+        (struct foo (a (* (struct foo))))
+
+<a id="x-28UNION-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="UNION%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **union** *name \&rest fields*
+
+    Similar to [`struct`][bfb2] but describes a union type. All fields are
+    allocated at the same offset, and the size of the union is the
+    size of the largest field. The programmer must determine which
+    field is active from context.
+
+<a id="x-28SB-ALIEN-3AENUM-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:ENUM%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **enum** *name \&rest mappings*
+
+    An enumeration type that maps between integer values and symbols.
+    If `name` is `nil`, then the type is anonymous. Each element of `mappings`
+    is either a [`symbol`][e5af] or a `(<symbol> <value>)` list. `<value>` is an
+    integer. If `<value>` is not supplied, then it defaults to one
+    greater than the value for the preceding spec (or to zero if it is
+    the first spec).
+
+<a id="x-28SB-ALIEN-3AC-STRING-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:C-STRING%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **c-string** *\&key (external-format :default) (element-type 'character) not-null*
 
     Similar to `(* char)` but is interpreted as a null-terminated
     string, and is automatically converted into a Lisp string when
-    accessed; or if the pointer is C `null` or 0, then accessing
-    it gives Lisp `nil` unless `<not-null>` is true, in which case a
-    [`type-error`][abfd] is signalled.
+    accessed; or if the pointer is C `NULL` or 0, then accessing it
+    gives Lisp `nil` unless `not-null` is true, in which case a [`type-error`][abfd]
+    is signalled.
 
-    external format conversion is automatically done when Lisp
-    strings are passed to foreign code, or when foreign strings are
-    passed to Lisp code. If the type specifier has an explicit
-    `<external-format>`, that external format will be used.
-    Otherwise [`sb-ext:*default-c-string-external-format*`][08b9] will be
-    used. For example, when the following alien routine is called,
-    the Lisp string given as argument is converted to an EBCDIC
-    octet representation.
+    External format (see [External Formats][d293]) conversion is
+    automatically done when Lisp strings are passed to foreign code, or
+    when foreign strings are passed to Lisp code. If the type specifier
+    has an explicit `external-format`, that external format will be used.
+    Otherwise [`sb-ext:*default-c-string-external-format*`][08b9] will be used.
+    For example, when the following alien routine is called, the Lisp
+    string given as argument is converted to an EBCDIC octet
+    representation.
 
         (define-alien-routine test int (str (c-string :external-format :ebcdic-us)))
 
     Lisp strings of type [`base-string`][86d8] are stored with a trailing
-    `NUL` termination, so no copying (either by the user or the
+    `NULL` termination, so no copying (either by the user or the
     implementation) is necessary when passing them to foreign code,
-    assuming that the `<external-format>` and `<element-type>` of
-    the `c-string` type are compatible with the internal
-    representation of the string. For an SBCL built with Unicode
-    support that means an `<external-format>` of `:ascii` and an
-    `<element-type>` of [`base-char`][92f9]. Without Unicode support the
-    `<external-format>` can also be `:iso-8859-1`, and the
-    `<element-type>` can also be [`character`][32e3]. If
-    `<external-format>` and `<element-type>` are not compatible, or
-    the string is a `(simple-array character (*))`, this data is
-    copied by the implementation as required.
+    assuming that the `external-format` and `element-type` of the `c-string`
+    type are compatible with the internal representation of the string.
+    For an SBCL built with Unicode support that means an `external-format`
+    of `:ascii` and an `element-type` of [`base-char`][92f9]. Without Unicode support
+    the `external-format` can also be `:iso-8859-1`, and the `element-type`
+    can also be [`character`][0a49]. If `external-format` and `element-type` are not
+    compatible, or the string is a `(simple-array character (*))`, this
+    data is copied by the implementation as required.
 
-    Assigning a Lisp string to a `c-string` structure field or
-    variable stores the contents of the string to the memory already
-    pointed to by that variable. When a foreign object of type
+    Assigning a Lisp string to a `c-string` structure field or variable
+    stores the contents of the string to the memory already pointed to
+    by that variable. When a foreign object of type
     `(* char)` is assigned to a `c-string`, then the `c-string` pointer
     is assigned to. This allows `c-string` pointers to be initialized.
     For example:
@@ -12302,11 +12517,12 @@ These are the basic foreign type specifiers:
     Storing Lisp `nil` in a `c-string` writes C `NULL` to the
     variable.
 
-- `sb-alien` also exports translations of these C type specifiers as
-  foreign type specifiers:
+<a id="x-28SB-ALIEN-3AUTF8-STRING-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-ALIEN:UTF8-STRING%20DREF:FOREIGN-TYPE"></a>
 
-    [`char`][ee36], `short`, `int`, `long`, `unsigned-char`, `unsigned-short`,
-    `unsigned-int`, `unsigned-long`, [`float`][eee2], `double`, `size-t`, `off-t`
+- \[foreign-type\] **utf8-string**
+
+    Same as `(c-string :external-format :utf8)`.
 
 <a id="x-28SB-MANUAL-3A-40OPERATIONS-ON-FOREIGN-VALUES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@OPERATIONS-ON-FOREIGN-VALUES%20MGL-PAX:SECTION"></a>
@@ -12338,8 +12554,8 @@ and how to dynamically allocate and free foreign variables.
 
 - \[function\] **slot** *alien slot*
 
-    Extract the value of the slot named `slot` from a foreign `struct` or
-    [`union`][d6c7] `alien`. If `alien` is a pointer to a structure or union, then it
+    Extract the value of the slot named `slot` from a foreign [`struct`][bfb2] or
+    `union`([`0`][d6c7] [`1`][f423]) `alien`. If `alien` is a pointer to a structure or union, then it
     is automatically dereferenced. [`setf`][a138]able.
 
     Note that `slot` is evaluated, and need not be a compile-time
@@ -12386,7 +12602,7 @@ Lisp heap or other memory with SAPs is trivial.
 
 - \[function\] **sb-sys:int-sap** *x*
 
-    Create a [`system-area-pointer`][e3d5] for the virtual address `x`, an unsigned
+    Create a `system-area-pointer`([`0`][e3d5] [`1`][382e]) for the virtual address `x`, an unsigned
     machine word integer.
 
 <a id="x-28SB-SYS-3ASAP-2B-20FUNCTION-29"></a>
@@ -12394,7 +12610,7 @@ Lisp heap or other memory with SAPs is trivial.
 
 - \[function\] **sb-sys:sap+** *sap offset*
 
-    Create a new [`system-area-pointer`][e3d5] `offset` bytes (a signed machine word)
+    Create a new `system-area-pointer`([`0`][e3d5] [`1`][382e]) `offset` bytes (a signed machine word)
     from `sap`.
 
 <a id="x-28SB-SYS-3ASAP--20FUNCTION-29"></a>
@@ -12440,7 +12656,7 @@ A utility for [Specialized Arrays][fd3d]:
 
 - \[function\] **sb-sys:vector-sap** *vector*
 
-    Return a [`system-area-pointer`][e3d5] pointing to the first element in `vector`.
+    Return a `system-area-pointer`([`0`][e3d5] [`1`][382e]) pointing to the first element in `vector`.
     `vector` must be specialized.
 
 The rest are [`setf`][a138]able accessors. The first group of accessors is for
@@ -12521,7 +12737,7 @@ Finally, accessors for various types:
 
 - \[function\] **sb-sys:sap-ref-sap** *sap offset*
 
-    Like [`sap-ref-word`][412d], but convert the word to a [`system-area-pointer`][e3d5].
+    Like [`sap-ref-word`][412d], but convert the word to a `system-area-pointer`([`0`][e3d5] [`1`][382e]).
 
 <a id="x-28SB-SYS-3ASAP-REF-LISPOBJ-20FUNCTION-29"></a>
 <a id="SB-SYS:SAP-REF-LISPOBJ%20FUNCTION"></a>
@@ -12535,14 +12751,14 @@ Finally, accessors for various types:
 
 - \[function\] **sb-sys:sap-ref-single** *sap offset*
 
-    Access the 32-bit value pointed at as a [`single-float`][31a6d].
+    Access the 32-bit value pointed at as a `single-float`([`0`][31a6d] [`1`][f2cd]).
 
 <a id="x-28SB-SYS-3ASAP-REF-DOUBLE-20FUNCTION-29"></a>
 <a id="SB-SYS:SAP-REF-DOUBLE%20FUNCTION"></a>
 
 - \[function\] **sb-sys:sap-ref-double** *sap offset*
 
-    Access the 64-bit value pointed at as a [`double-float`][0d57].
+    Access the 64-bit value pointed at as a `double-float`([`0`][0d57] [`1`][6e98]).
 
 <a id="x-28SB-MANUAL-3A-40COERCING-FOREIGN-VALUES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@COERCING-FOREIGN-VALUES%20MGL-PAX:SECTION"></a>
@@ -12574,7 +12790,7 @@ Finally, accessors for various types:
 
 - \[macro\] **sap-alien** *sap type*
 
-    Convert the [`system-area-pointer`][e3d5] `sap` to an `alien` of the specified
+    Convert the `system-area-pointer`([`0`][e3d5] [`1`][382e]) `sap` to an `alien` of the specified
     `type` (not evaluated). `type` must be pointer-like (foreign pointer,
     array, or record type).
 
@@ -12583,7 +12799,7 @@ Finally, accessors for various types:
 
 - \[function\] **alien-sap** *alien*
 
-    Return a [`system-area-pointer`][e3d5] pointing to `alien`'s data.
+    Return a `system-area-pointer`([`0`][e3d5] [`1`][382e]) pointing to `alien`'s data.
     `alien` must be of some foreign pointer, array, or record type.
 
 <a id="x-28SB-MANUAL-3A-40FOREIGN-DYNAMIC-ALLOCATION-20MGL-PAX-3ASECTION-29"></a>
@@ -12622,7 +12838,7 @@ C code.
 
     - When `type` is any other foreign type, then an object for that type is
       allocated, and a pointer to it is returned. So
-      (`make-alien` `int`) returns a (\* `int`).
+      (`make-alien` [`int`][cd51]) returns a (\* `int`).
 
         If `size` is specified, then a block of that many objects is
         allocated, with the result pointing to the first one.
@@ -12642,7 +12858,7 @@ C code.
 
     Copy part of `string` delimited by `start` and `end` into freshly
     allocated foreign memory, freeable using `free(3)` or [`free-alien`][95c1].
-    Returns the allocated string as a (\* [`char`][ee36]) alien, and the number of
+    Returns the allocated string as a (\* `char`([`0`][ee36] [`1`][2fa6])) alien, and the number of
     bytes allocated as secondary value.
 
     The string is encoded using `external-format`. If `null-terminate` is
@@ -12987,7 +13203,7 @@ developer, is the only documentation. Users of a Lisp built with the
     Call the foreign function `alien`, writing the struct result to `result-buffer`.
     Returns no values.
 
-    `result-buffer` should be a [`system-area-pointer`][e3d5] to appropriately sized memory.
+    `result-buffer` should be a `system-area-pointer`([`0`][e3d5] [`1`][382e]) to appropriately sized memory.
     Only supported on x86-64 and ARM64.
 
     Here is an example that calls a C function returning a struct, writing
@@ -13024,7 +13240,7 @@ developer, is the only documentation. Users of a Lisp built with the
     `name` may be either a string, a symbol, or a list of the
     form `(<foreign-name-string> <lisp-name-symbol>)`.
 
-    `result-type` is the alien type for the function return value. `void` may be
+    `result-type` is the alien type for the function return value. [`void`][4ab3] may be
     used to specify a function with no result.
 
     `args` is a list of `(arg-name arg-type &optional style)` elements.
@@ -15434,7 +15650,7 @@ that they go to sleep.
 
 - \[function\] **sb-thread:thread-deadlock-cycle** *condition*
 
-    Return the deadlocking cycle detected as a list of [`thread`][5ef5], [`mutex`][e2a7]
+    Return the deadlocking cycle detected as a list of [`thread`][5ef54], [`mutex`][e2a7]
     conses.
 
 <a id="x-28SB-MANUAL-3A-40SEMAPHORES-20MGL-PAX-3ASECTION-29"></a>
@@ -15832,7 +16048,7 @@ for synchronously triggered signals in foreign threads is subject to
 <a id="x-28SB-THREAD-3AFOREIGN-THREAD-20STRUCTURE-29"></a>
 <a id="SB-THREAD:FOREIGN-THREAD%20STRUCTURE"></a>
 
-- \[structure\] **sb-thread:foreign-thread** *[sb-thread:thread][5ef5]*
+- \[structure\] **sb-thread:foreign-thread** *[sb-thread:thread][5ef54]*
 
     Type of native threads which are attached to the runtime as Lisp threads
     temporarily.
@@ -16725,7 +16941,7 @@ two levels is only supported on x86 and x86-64.
     The signature of `function` must be compatible with (thread trace).
 
     `function` is called once for each trace where `thread` is the
-    [`sb-thread:thread`][5ef5] instance that was sampled to produce [`trace`][548d], and `trace`
+    [`sb-thread:thread`][5ef54] instance that was sampled to produce [`trace`][548d], and `trace`
     is an opaque object to be passed to `map-trace-pc-locs`.
 
     EXPERIMENTAL: Interface subject to change.
@@ -16934,10 +17150,24 @@ system. These are loaded via `(require :<modulename>)`
 documentation (or pointers to documentation) for some of the
 contributed modules.
 
+<a id="x-28SB-MANUAL-3A-40ASDF-20MGL-PAX-3ASECTION-29"></a>
+<a id="SB-MANUAL:@ASDF%20MGL-PAX:SECTION"></a>
+
+### 17.1 ASDF
+
+SBCL bundles a not so recent version of
+[ASDF](https://asdf.common-lisp.dev/) and its UIOP substrate as
+contribs. They are loadable with `(require :asdf)` and `(require
+:uiop)`. The ASDF manual for this version is available at
+<https://www.sbcl.org/manual/asdf.html>.
+
+You can build the manual in `doc/manual/` with `sh make-doc.sh` in
+HTML, PDF, and Info formats.
+
 <a id="x-28SB-MANUAL-3A-40SB-ACLREPL-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-ACLREPL%20MGL-PAX:SECTION"></a>
 
-### 17.1 sb-aclrepl
+### 17.2 sb-aclrepl
 
 The `sb-aclrepl` module offers an Allegro CL-style
 Read-Eval-Print Loop for SBCL, with integrated inspector. Adding a
@@ -16948,7 +17178,7 @@ Allegro CL is a registered trademark of Franz Inc.
 <a id="x-28SB-MANUAL-3A-40SB-ACLREPL-USAGE-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-ACLREPL-USAGE%20MGL-PAX:SECTION"></a>
 
-#### 17.1.1 Usage
+#### 17.2.1 Usage
 
 To start `sb-aclrepl` as your read-eval-print loop, put the form
 
@@ -16959,7 +17189,7 @@ in your `~/.sbclrc`, one of your [Initialization Files][1016].
 <a id="x-28SB-MANUAL-3A-40SB-ACLREPL-CUSTOMIZATION-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-ACLREPL-CUSTOMIZATION%20MGL-PAX:SECTION"></a>
 
-#### 17.1.2 Customization
+#### 17.2.2 Customization
 
 The following customization variables are available:
 
@@ -16968,7 +17198,7 @@ The following customization variables are available:
 
 - \[variable\] **sb-aclrepl:\*command-char\*** *#\:*
 
-    Prefix character for a top-level command
+    Prefix character for top-level commands.
 
 <a id="x-28SB-ACLREPL-3A-2APROMPT-2A-20VARIABLE-29"></a>
 <a id="SB-ACLREPL:*PROMPT*%20VARIABLE"></a>
@@ -16996,12 +17226,60 @@ The following customization variables are available:
 
 - \[variable\] **sb-aclrepl:\*max-history\*** *100*
 
-    Maximum number of history commands to remember
+    Maximum number of history commands to remember.
+
+<a id="x-28SB-ACLREPL-3AALIAS-20MGL-PAX-3AMACRO-29"></a>
+<a id="SB-ACLREPL:ALIAS%20MGL-PAX:MACRO"></a>
+
+- \[macro\] **sb-aclrepl:alias** *name-param args \&rest body*
+
+    Define a top-level `repl` alias (a user-defined command).
+
+    `name-param` may be a symbol or string naming the
+    alias (case-insensitive), or a list of the form `(name &rest
+    options)`, where `options` may include:
+
+    - A positive integer: minimum prefix length for command abbreviation.
+
+    - A string: short description displayed by `:aliases`.
+
+    - `:string`: pass the trimmed remainder of the command line as a
+    single string argument (or no arguments if empty), instead of
+    reading whitespace-separated Lisp forms.
+
+    - `:case-sensitive` is also accepted for Allegro CL compatibility
+    but currently has no effect.
+
+    `args` is a lambda list receiving the parsed command arguments, and
+    `body` forms are evaluated when the alias is invoked. Returns `name`.
+
+<a id="x-28SB-ACLREPL-3AREMOVE-ALIAS-20FUNCTION-29"></a>
+<a id="SB-ACLREPL:REMOVE-ALIAS%20FUNCTION"></a>
+
+- \[function\] **sb-aclrepl:remove-alias** *\&rest aliases*
+
+    Delete the definition of `aliases` (established by [`alias`][58c4]) or all aliases
+    if `:all` is among `aliases`.
+
+    `aliases` is a list of [`string`][68cc]s and [`symbol`][e5af]s denoting strings. They are
+    compared case-insensitively to the names of existing aliases.
+
+<a id="x-28SB-ACLREPL-3AMAKE-REPL-FUN-20FUNCTION-29"></a>
+<a id="SB-ACLREPL:MAKE-REPL-FUN%20FUNCTION"></a>
+
+- \[function\] **sb-aclrepl:make-repl-fun**
+
+    Return a function of one argument, `noprint`, that runs a
+    top-level `repl` loop with local dynamic bindings for sb-aclrepl state
+    variables (`*history*`, `*cmd-number*`, `*dir-stack*`, [`*prompt*`][2877], etc).
+
+    When this contrib is loaded, it sets `sb-impl::*repl-fun-generator*`
+    to this function, so new `repl` sessions will be sb-aclrepls.
 
 <a id="x-28SB-MANUAL-3A-40SB-ACLREPL-EXAMPLE-INITIALIZATION-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-ACLREPL-EXAMPLE-INITIALIZATION%20MGL-PAX:SECTION"></a>
 
-#### 17.1.3 Example Initialization
+#### 17.2.3 Example Initialization
 
 Here's a longer example of a `~/.sbclrc` file that shows off
 some of the features of sb-aclrepl:
@@ -17030,7 +17308,7 @@ Questions, comments, or bug reports should be sent to Kevin Rosenberg
 <a id="x-28SB-MANUAL-3A-40SB-CONCURRENCY-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-CONCURRENCY%20MGL-PAX:SECTION"></a>
 
-### 17.2 sb-concurrency
+### 17.3 sb-concurrency
 
 Additional data structures, synchronization primitives and tools for
 concurrent programming. Similiar to Java's `java.util.concurrent`
@@ -17039,7 +17317,7 @@ package.
 <a id="x-28SB-MANUAL-3A-40SB-CONCURRENCY-QUEUE-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-CONCURRENCY-QUEUE%20MGL-PAX:SECTION"></a>
 
-#### 17.2.1 Queue
+#### 17.3.1 Queue
 
 [`sb-concurrency:queue`][cb60] is a lock-free, thread-safe FIFO queue
 datatype.
@@ -17128,7 +17406,7 @@ backwards-compatibility, but which has since been deprecated.
 <a id="x-28SB-MANUAL-3A-40SB-CONCURRENCY-MAILBOX-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-CONCURRENCY-MAILBOX%20MGL-PAX:SECTION"></a>
 
-#### 17.2.2 Mailbox
+#### 17.3.2 Mailbox
 
 [`sb-concurrency:mailbox`][96b9] is a lock-free message queue where one or
 multiple ends can send messages to one or multiple receivers. The
@@ -17237,7 +17515,7 @@ Built on top of the [Queue][2771] implementation.
 <a id="x-28SB-MANUAL-3A-40SB-CONCURRENCY-GATES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-CONCURRENCY-GATES%20MGL-PAX:SECTION"></a>
 
-#### 17.2.3 Gates
+#### 17.3.3 Gates
 
 [`sb-concurrency:gate`][da1d] is a synchronization object suitable for when
 multiple threads must wait for a single event before proceeding.
@@ -17311,7 +17589,7 @@ multiple threads must wait for a single event before proceeding.
 <a id="x-28SB-MANUAL-3A-40SB-CONCURRENCY-FRLOCKS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-CONCURRENCY-FRLOCKS%20MGL-PAX:SECTION"></a>
 
-#### 17.2.4 Fast Read Locks
+#### 17.3.4 Fast Read Locks
 
 <a id="x-28SB-CONCURRENCY-3AFRLOCK-20STRUCTURE-29"></a>
 <a id="SB-CONCURRENCY:FRLOCK%20STRUCTURE"></a>
@@ -17436,7 +17714,7 @@ multiple threads must wait for a single event before proceeding.
 <a id="x-28SB-MANUAL-3A-40SB-COVER-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-COVER%20MGL-PAX:SECTION"></a>
 
-### 17.3 sb-cover
+### 17.4 sb-cover
 
 The `sb-cover` module provides a code coverage tool for SBCL. The
 tool has support for expression coverage, and for some branch
@@ -17557,10 +17835,22 @@ How to use it:
     [`read`][fe58] the contents of the file designated by `pathname` and pass the
     result to [`merge-coverage`][93a1].
 
+<a id="x-28SB-COVER-3ALCOV-REPORT-20FUNCTION-29"></a>
+<a id="SB-COVER:LCOV-REPORT%20FUNCTION"></a>
+
+- \[function\] **sb-cover:lcov-report** *pathname*
+
+    Write an LCOV tracefile summarizing current code coverage data to
+    `pathname` (creating or superseding the file).
+
+    For each instrumented source file, emits source file (SF), line
+    execution (DA), and branch coverage (BA) records suitable for use with
+    LCOV tools such as `genhtml`.
+
 <a id="x-28SB-MANUAL-3A-40SB-GROVEL-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-GROVEL%20MGL-PAX:SECTION"></a>
 
-### 17.4 sb-grovel
+### 17.5 sb-grovel
 
 The `sb-grovel` module helps in generation of foreign function
 interfaces. It aids in extracting constants' values from the C
@@ -17568,7 +17858,7 @@ compiler and in generating sb-alien structure and union types,
 [Defining Foreign Types][7cc7].
 
 The ASDF (<http://www.cliki.net/ASDF>) component type
-`sb-grovel:grovel-constants-file` has its `asdf:perform` operation
+[`sb-grovel:grovel-constants-file`][0f69] has its `asdf:perform` operation
 defined to write out a C source file, compile it, and run it. The
 output from this program is Lisp, which is then itself compiled and
 loaded.
@@ -17580,7 +17870,7 @@ here are a few directions.
 <a id="x-28SB-MANUAL-3A-40USING-SB-GROVEL-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@USING-SB-GROVEL%20MGL-PAX:SECTION"></a>
 
-#### 17.4.1 Using sb-grovel in Your Own ASDF System
+#### 17.5.1 Using sb-grovel in Your Own ASDF System
 
 - Create a Lisp package for the foreign constants/functions to go
 into.
@@ -17614,10 +17904,15 @@ Make sure to specify the package you chose in step 1.
 
 - Build stuff.
 
+<a id="x-28SB-GROVEL-3AGROVEL-CONSTANTS-FILE-20CLASS-29"></a>
+<a id="SB-GROVEL:GROVEL-CONSTANTS-FILE%20CLASS"></a>
+
+- \[class\] **sb-grovel:grovel-constants-file** *asdf/lisp-action:cl-source-file*
+
 <a id="x-28SB-MANUAL-3A-40SB-GROVEL-CONSTANTS-FILE-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-GROVEL-CONSTANTS-FILE%20MGL-PAX:SECTION"></a>
 
-#### 17.4.2 Contents of a grovel-constants-file
+#### 17.5.2 Contents of a grovel-constants-file
 
 The grovel-constants-file, typically named `constants.lisp`,
 comprises lisp expressions describing the foreign things that you
@@ -17661,7 +17956,7 @@ Here's how to use the grovel clauses:
 
          (:enum lisp-type-name ((lisp-enumerated-name c-enumerated-name) ...)))
 
-    An `sb-alien:enum` type with name `lisp-type-name` will be
+    An [`sb-alien:enum`][cab3] type with name `lisp-type-name` will be
     defined. The symbols are the `lisp-enumerated-name`s, and the
     values are grovelled from the `c-enumerated-name`s.
 
@@ -17699,7 +17994,7 @@ Here's how to use the grovel clauses:
       `struct dirent`).
 
     - `sb-grovel::c-string-pointer`: a pointer to a C string,
-      corresponding to the `sb-alien:c-string` type (see
+      corresponding to the [`sb-alien:c-string`][fdf7] type (see
       [Foreign Type Specifiers][47c0]).
 
     - `(array alien-type)`: an array of the previously-declared
@@ -17729,7 +18024,7 @@ structure member.
 <a id="x-28SB-MANUAL-3A-40SB-GROVEL-STRUCTURES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-GROVEL-STRUCTURES%20MGL-PAX:SECTION"></a>
 
-#### 17.4.3 Programming with sb-grovel's Structure Types
+#### 17.5.3 Programming with sb-grovel's Structure Types
 
 Let us assume that you have a grovelled structure definition:
 
@@ -17763,7 +18058,7 @@ What can you do with it? Here's a short interface document:
 <a id="x-28SB-MANUAL-3A-40SB-GROVEL-TRAPS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-GROVEL-TRAPS%20MGL-PAX:SECTION"></a>
 
-#### 17.4.4 Traps and Pitfalls
+#### 17.5.4 Traps and Pitfalls
 
 Basically, you can treat functions and data structure definitions that
 sb-grovel spits out as if they were alien routines and types. This has
@@ -17782,7 +18077,7 @@ use alien types):
 <a id="x-28SB-MANUAL-3A-40SB-INTROSPECT-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-INTROSPECT%20MGL-PAX:SECTION"></a>
 
-### 17.5 sb-introspect
+### 17.6 sb-introspect
 
 The `sb-introspect` module is about finding definitions, as well
 as querying their properties and relationships in the running image.
@@ -17790,7 +18085,7 @@ as querying their properties and relationships in the running image.
 <a id="x-28SB-MANUAL-3A-40FINDING-DEFINITIONS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@FINDING-DEFINITIONS%20MGL-PAX:SECTION"></a>
 
-#### 17.5.1 Finding Definitions
+#### 17.6.1 Finding Definitions
 
 <a id="x-28SB-INTROSPECT-3ADEFINITION-SOURCE-20STRUCTURE-29"></a>
 <a id="SB-INTROSPECT:DEFINITION-SOURCE%20STRUCTURE"></a>
@@ -17866,6 +18161,35 @@ as querying their properties and relationships in the running image.
     The `source-plist` from [`with-compilation-unit`][e7bf] in effect
     when the file was compiled.
 
+<a id="x-28SB-INTROSPECT-3ADEFINITION-SOURCE-DESCRIPTION-20-28MGL-PAX-3ASTRUCTURE-ACCESSOR-20SB-INTROSPECT-3ADEFINITION-SOURCE-29-29"></a>
+<a id="SB-INTROSPECT:DEFINITION-SOURCE-DESCRIPTION%20%28MGL-PAX:STRUCTURE-ACCESSOR%20SB-INTROSPECT:DEFINITION-SOURCE%29"></a>
+
+- \[structure-accessor\] **sb-introspect:definition-source-description** *definition-source*
+
+    A [`list`][9271] that provides additional information to
+    disambiguate definitions. If [`find-definition-sources-by-name`][f3cc] returns
+    multiple `definition-source`s, their descriptions differ under [`equal`][3fb5].
+    Furthermore, the descriptions are short and suitable for presentation
+    purposes.
+
+    - For [`method`][51c3]s, this is a list of `(qualifier* specializer*)` elements.
+      A `qualifier` may be e.g. `:around` and `specializer`s are unparsed
+      specializer specifiers (such as class names or `(eql object)` forms)
+      when the method is attached to a generic function, or raw MOP
+      specializer objects otherwise.
+
+    - For struct, union and enum alien types, this is a list of one
+      symbol: [`sb-alien:struct`][bfb2], `sb-alien:union`([`0`][d6c7] [`1`][f423]), [`sb-alien:enum`][cab3] for the
+      corresponding alien type namespaces (see
+      [`sb-alien:define-alien-type`][f17f]). For plain alien types, the description
+      is `nil`.
+
+    - For declarations, this is list of a single symbol, such as [`special`][0bd4]
+      or [`ftype`][05c1].
+
+    - For internal types (see `find-definition-sources-by-name`), the exact
+      format of their descriptions is unspecified.
+
 <a id="x-28SB-INTROSPECT-3AFIND-DEFINITION-SOURCE-20FUNCTION-29"></a>
 <a id="SB-INTROSPECT:FIND-DEFINITION-SOURCE%20FUNCTION"></a>
 
@@ -17873,13 +18197,16 @@ as querying their properties and relationships in the running image.
 
     Return the [`definition-source`][4f11] corresponding to the definition of `object`
     or `nil` if there is no corresponding definition. `object` must be a
-    [`package`][1d5a], [`function`][a51f], [`method`][51c3], [`method-combination`][9b70], `sb-mop:slot-definition`,
+    [`package`][1d5a], `function`([`0`][a51f] [`1`][3824]), [`method`][51c3], [`method-combination`][9b70], `sb-mop:slot-definition`,
     [`standard-object`][a843], [`structure-object`][2038], [`condition`][83e1], [`class`][1f37], [`structure-class`][e608],
     or a subclass of `condition`. An error is signalled for other types.
 
     A `definition-source` object is always returned for definitions that
     exist, but the source location (e.g. [`definition-source-pathname`][2d27]) may
     be missing.
+
+    Although this function cannot return more than one `definition-source`,
+    [`definition-source-description`][45a4] is still populated for `method`s.
 
     For definitions that do not define an object (e.g. [`defvar`][7334]), use
     [`find-definition-sources-by-name`][f3cc].
@@ -17890,10 +18217,12 @@ as querying their properties and relationships in the running image.
 - \[function\] **sb-introspect:find-definition-sources-by-name** *name type*
 
     Return a list of [`definition-source`][4f11]s for definitions of `name` with
-    the given definition `type`. A `definition-source` object is always
+    the given definition `type`. See [`definition-source-description`][45a4] on how to
+    disambiguate multiple definitions. A `definition-source` is always
     returned for definitions that exist, but the source location (e.g.
-    [`definition-source-pathname`][2d27]) may be missing. `type` can currently be one
-    of the following.
+    [`definition-source-pathname`][2d27]) may be missing.
+
+    `type` can currently be one of the following.
 
     - Public definition types:
 
@@ -17945,7 +18274,7 @@ as querying their properties and relationships in the running image.
 <a id="x-28SB-MANUAL-3A-40SB-INTROSPECT-VARIABLES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-INTROSPECT-VARIABLES%20MGL-PAX:SECTION"></a>
 
-#### 17.5.2 Special Variables
+#### 17.6.2 Special Variables
 
 <a id="x-28SB-INTROSPECT-3AWHO-BINDS-20FUNCTION-29"></a>
 <a id="SB-INTROSPECT:WHO-BINDS%20FUNCTION"></a>
@@ -17977,7 +18306,7 @@ as querying their properties and relationships in the running image.
 <a id="x-28SB-MANUAL-3A-40SB-INTROSPECT-FUNCTIONS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-INTROSPECT-FUNCTIONS%20MGL-PAX:SECTION"></a>
 
-#### 17.5.3 Functions
+#### 17.6.3 Functions
 
 <a id="x-28SB-INTROSPECT-3AFUNCTION-LAMBDA-LIST-20FUNCTION-29"></a>
 <a id="SB-INTROSPECT:FUNCTION-LAMBDA-LIST%20FUNCTION"></a>
@@ -18058,7 +18387,7 @@ as querying their properties and relationships in the running image.
 <a id="x-28SB-MANUAL-3A-40SB-INTROSPECT-TYPES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-INTROSPECT-TYPES%20MGL-PAX:SECTION"></a>
 
-#### 17.5.4 Types and Classes
+#### 17.6.4 Types and Classes
 
 <a id="x-28SB-INTROSPECT-3ADEFTYPE-LAMBDA-LIST-20FUNCTION-29"></a>
 <a id="SB-INTROSPECT:DEFTYPE-LAMBDA-LIST%20FUNCTION"></a>
@@ -18098,7 +18427,7 @@ as querying their properties and relationships in the running image.
     Find the source locations of methods specializing on
     `class-designator` or a subclass of it, and return them as an alist of
     generic function name, [`definition-source`][4f11] pairs.
-    `definition-source-description` identifies the method.
+    [`definition-source-description`][45a4] identifies the method.
 
     A method matches the criterion either if it specializes on the
     designated class itself or a subclass of it (this includes CLASS-EQ
@@ -18110,7 +18439,7 @@ as querying their properties and relationships in the running image.
 <a id="x-28SB-MANUAL-3A-40SB-INTROSPECT-ALLOCATION-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-INTROSPECT-ALLOCATION%20MGL-PAX:SECTION"></a>
 
-#### 17.5.5 Allocation
+#### 17.6.5 Allocation
 
 <a id="x-28SB-INTROSPECT-3AALLOCATION-INFORMATION-20FUNCTION-29"></a>
 <a id="SB-INTROSPECT:ALLOCATION-INFORMATION%20FUNCTION"></a>
@@ -18183,7 +18512,7 @@ as querying their properties and relationships in the running image.
     indirect containers: [`fdefinition`][eea4]s, [`eql`][38a2] specializers, classes, and
     thread-local symbol values in other threads fall into this category.
 
-    > *Note*: calling `map-root` with a [`sb-thread:thread`][5ef5] does not currently
+    > *Note*: calling `map-root` with a [`sb-thread:thread`][5ef54] does not currently
     > map over conservative roots from the thread registers and interrupt
     > contexts.
 
@@ -18192,7 +18521,7 @@ as querying their properties and relationships in the running image.
 <a id="x-28SB-MANUAL-3A-40SB-MANUAL-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-MANUAL%20MGL-PAX:SECTION"></a>
 
-### 17.6 sb-manual
+### 17.7 sb-manual
 
 The `sb-manual` module has the SBCL user manual in forms
 mimicking [`pax:defsection`][72b4]:
@@ -18237,7 +18566,7 @@ Texinfo generated from these definitions.
 <a id="x-28SB-MANUAL-3A-40USING-PAX-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@USING-PAX%20MGL-PAX:SECTION"></a>
 
-#### 17.6.1 Using PAX
+#### 17.7.1 Using PAX
 
 However, [`sb-manual::defsection`][72b4] is but a dummy implementation of
 `pax:defsection` to avoid a hard dependency on PAX.
@@ -18269,7 +18598,7 @@ real, so that PAX can work with them.
 <a id="x-28SB-MANUAL-3A-40BROWSING-LIVE-WITH-PAX-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@BROWSING-LIVE-WITH-PAX%20MGL-PAX:SECTION"></a>
 
-#### 17.6.2 Browsing Live with PAX
+#### 17.7.2 Browsing Live with PAX
 
 With PAX, you can browse the manual live. The documentation of this
 feature is available at
@@ -18307,7 +18636,7 @@ Loop, when working on documentation.
 <a id="x-28SB-MANUAL-3A-40FANCY-DOCUMENTATION-WITH-PAX-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@FANCY-DOCUMENTATION-WITH-PAX%20MGL-PAX:SECTION"></a>
 
-#### 17.6.3 Fancy Documentation with PAX
+#### 17.7.3 Fancy Documentation with PAX
 
 PAX can generate dead documentation, too. In the SBCL sources,
 `contrib/sb-manual/make-pax-docs.sh` generates the manual in plain
@@ -18326,10 +18655,13 @@ every few hours.
 <a id="x-28SB-MANUAL-3A-40SB-MD5-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-MD5%20MGL-PAX:SECTION"></a>
 
-### 17.7 sb-md5
+### 17.8 sb-md5
 
-The `sb-md5` module implements the RFC1321 MD5 Message Digest
-Algorithm.
+The `sb-md5` module implements the [RFC1321 MD5 Message
+Digest Algorithm](https://www.rfc-editor.org/info/rfc1321/), based
+on version 2.0.4 of [Pierre Mai's MD5 library](https://github.com/pmai/md5).
+
+**High-level interface**
 
 <a id="x-28SB-MD5-3AMD5SUM-FILE-20FUNCTION-29"></a>
 <a id="SB-MD5:MD5SUM-FILE%20FUNCTION"></a>
@@ -18344,9 +18676,7 @@ Algorithm.
 - \[function\] **sb-md5:md5sum-sequence** *sequence \&key (start 0) end*
 
     Calculate the MD5 message-digest of data in `sequence`, which should
-    be a 1d [`simple-array`][451a] with element type ([`unsigned-byte`][561a] 8). On CMUCL
-    and SBCL non-simple and non-1d arrays with this element-type are also
-    supported.
+    be an `array`([`0`][1f99] [`1`][cb94] [`2`][5ef5]) with element type ([`unsigned-byte`][561a] 8).
 
 <a id="x-28SB-MD5-3AMD5SUM-STREAM-20FUNCTION-29"></a>
 <a id="SB-MD5:MD5SUM-STREAM%20FUNCTION"></a>
@@ -18365,16 +18695,58 @@ Algorithm.
 
     Calculate the MD5 message-digest of the binary representation of
     `string` (as octets) in the external format specified by
-    `external-format`. The boundaries `start` and `end` refer to character
-    positions in the string, not to octets in the resulting binary
-    representation.  The permissible external format specifiers are
-    determined by the underlying implementation.
+    `external-format` (see [Supported External Formats][11f9]). The
+    boundaries `start` and `end` refer to character positions in the string,
+    not to octets in the resulting binary representation.
 
-The implementation for CMUCL was largely done by Pierre Mai, with help
-from members of the `cmucl-help` mailing list. Since CMUCL and SBCL
-are similar in many respects, it was not too difficult to extend the
-low-level implementation optimizations for CMUCL to SBCL. Following
-this, SBCL's compiler was extended to implement efficient
+**Lower-level interface**
+
+<a id="x-28SB-MD5-3AMAKE-MD5-STATE-20FUNCTION-29"></a>
+<a id="SB-MD5:MAKE-MD5-STATE%20FUNCTION"></a>
+
+- \[function\] **sb-md5:make-md5-state**
+
+<a id="x-28SB-MD5-3AMD5-STATE-20STRUCTURE-29"></a>
+<a id="SB-MD5:MD5-STATE%20STRUCTURE"></a>
+
+- \[structure\] **sb-md5:md5-state**
+
+<a id="x-28SB-MD5-3AMD5-STATE-P-20FUNCTION-29"></a>
+<a id="SB-MD5:MD5-STATE-P%20FUNCTION"></a>
+
+- \[function\] **sb-md5:md5-state-p** *object*
+
+<a id="x-28SB-MD5-3AUPDATE-MD5-STATE-20FUNCTION-29"></a>
+<a id="SB-MD5:UPDATE-MD5-STATE%20FUNCTION"></a>
+
+- \[function\] **sb-md5:update-md5-state** *state sequence \&key (start 0) (end (length sequence))*
+
+    Update the given md5-state from `sequence`, which is either a
+    simple-string or a simple-array with element-type ([`unsigned-byte`][561a] 8),
+    bounded by `start` and `end`, which must be numeric bounding-indices.
+    Note that usage on simple-strings is DEPRECATED, since this will not
+    work correctly if [`char-code-limit`][7dc0] is more than 256.  String input
+    should be converted to (`unsigned-byte` 8) simple-arrays with
+    external-format conversion routines beforehand.
+
+<a id="x-28SB-MD5-3AFINALIZE-MD5-STATE-20FUNCTION-29"></a>
+<a id="SB-MD5:FINALIZE-MD5-STATE%20FUNCTION"></a>
+
+- \[function\] **sb-md5:finalize-md5-state** *state*
+
+    If the given md5-state has not already been finalized, finalize it,
+    by processing any remaining input in its buffer, with suitable padding
+    and appended bit-length, as specified by the MD5 standard.
+
+    The resulting MD5 message-digest is returned as an array of sixteen
+    ([`unsigned-byte`][561a] 8) values.  Calling [`update-md5-state`][f81d] after a call to
+    `finalize-md5-state` results in unspecified behavior.
+
+The original implementation for CMUCL was largely done by Pierre Mai,
+with help from members of the `cmucl-help` mailing list. Since CMUCL
+and SBCL are similar in many respects, it was not too difficult to
+extend the low-level implementation optimizations for CMUCL to SBCL.
+Following this, SBCL's compiler was extended to implement efficient
 compilation of modular arithmetic ([Modular Arithmetic][1a1b]), which
 enabled the implementation to be expressed in portable arithmetical
 terms, apart from the use of [sb-rotate-byte][0da4] for bitwise rotation.
@@ -18382,7 +18754,7 @@ terms, apart from the use of [sb-rotate-byte][0da4] for bitwise rotation.
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX%20MGL-PAX:SECTION"></a>
 
-### 17.8 sb-posix
+### 17.9 sb-posix
 
 Sb-posix is the supported interface for calling out to the operating
 system.
@@ -18415,7 +18787,7 @@ see [Extensions to POSIX][6c6d]).
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-LISP-NAMES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX-LISP-NAMES%20MGL-PAX:SECTION"></a>
 
-#### 17.8.1 Lisp Names for C Names
+#### 17.9.1 Lisp Names for C Names
 
 All symbols are in the `sb-posix` package. This package contains a
 Lisp function for each supported Unix system call or function, a
@@ -18440,7 +18812,7 @@ name as CL symbols (e.g. [`open`][6547], [`close`][848f], [`signal`][8f49]). Als
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-TYPES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX-TYPES%20MGL-PAX:SECTION"></a>
 
-#### 17.8.2 Types
+#### 17.9.2 Types
 
 Generally, marshalling between Lisp and C data types is done using
 SBCL's FFI. See [Foreign Function Interface][4be1].
@@ -18537,7 +18909,7 @@ both pathnames and strings as its arguments.
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-FUNCTION-PARAMETERS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX-FUNCTION-PARAMETERS%20MGL-PAX:SECTION"></a>
 
-#### 17.8.3 Function Parameters
+#### 17.9.3 Function Parameters
 
 The calling convention is modelled after that of CMUCL's `unix`
 package: in particular, it's like the C interface except that:
@@ -18565,14 +18937,34 @@ package: in particular, it's like the C interface except that:
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-FUNCTION-RETURN-VALUES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX-FUNCTION-RETURN-VALUES%20MGL-PAX:SECTION"></a>
 
-#### 17.8.4 Function Return Values
+#### 17.9.4 Function Return Values
 
 The return value is usually the same as for the C binding, except in
-error cases: where the C function is defined as returning some
-sentinel value and setting `errno` on error, we instead signal an
-error of type `sb-posix:syscall-error`. The actual error
-value (`errno`) is stored in this condition and can be accessed with
-`sb-posix:syscall-errno`.
+error cases.
+
+<a id="x-28SB-POSIX-3ASYSCALL-ERROR-20CONDITION-29"></a>
+<a id="SB-POSIX:SYSCALL-ERROR%20CONDITION"></a>
+
+- \[condition\] **sb-posix:syscall-error** *[error][d162]*
+
+    When a C function returns a sentinel value and
+    sets `errno` on error, SB-POSIX signals a `syscall-error` instead.
+
+<a id="x-28SB-POSIX-3ASYSCALL-ERRNO-20-28MGL-PAX-3AREADER-20SB-POSIX-3ASYSCALL-ERROR-29-29"></a>
+<a id="SB-POSIX:SYSCALL-ERRNO%20%28MGL-PAX:READER%20SB-POSIX:SYSCALL-ERROR%29"></a>
+
+- \[reader\] **sb-posix:syscall-errno** *[sb-posix:syscall-error][86be] (:errno)*
+
+    The value of the C `errno` variable at the time of
+    signalling [`syscall-error`][86be].
+
+<a id="x-28SB-POSIX-3ASYSCALL-NAME-20-28MGL-PAX-3AREADER-20SB-POSIX-3ASYSCALL-ERROR-29-29"></a>
+<a id="SB-POSIX:SYSCALL-NAME%20%28MGL-PAX:READER%20SB-POSIX:SYSCALL-ERROR%29"></a>
+
+- \[reader\] **sb-posix:syscall-name** *[sb-posix:syscall-error][86be] (:name = 'nil)*
+
+    The name of the failing operation (a [`symbol`][e5af],
+    e.g. [`sb-posix:stat`][2a47]).
 
 We do not automatically translate the returned value into lispy
 objects -- for example, `sb-posix:open` returns a small integer, not a
@@ -18582,7 +18974,7 @@ macros) do not return a C integer but instead a Lisp boolean.
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-LISP-OBJECTS-AND-C-STRUCTURES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX-LISP-OBJECTS-AND-C-STRUCTURES%20MGL-PAX:SECTION"></a>
 
-#### 17.8.5 Lisp Objects and C structures
+#### 17.9.5 Lisp Objects and C structures
 
 Sb-posix provides various Lisp object types to stand in for C
 structures in the POSIX library. Lisp bindings to C functions that
@@ -18604,8 +18996,15 @@ structure have a common prefix, that prefix is omitted. For example,
 Because sb-posix might not support all semi-standard or
 implementation-dependent members of all structure types on your
 system (patches welcome), here is an enumeration of all supported
-Lisp objects corresponding to supported POSIX structures, and the
-supported slots for those structures.
+Lisp objects corresponding to supported POSIX structures. Names of
+their accessors start with the name of the corresponding type. For
+example, accessors of [`sb-posix:dirent`][0a70] are `sb-posix:dirent-name` and
+`sb-posix:dirent-ino`.
+
+<a id="x-28SB-POSIX-3ADIRENT-20DREF-3AFOREIGN-TYPE-29"></a>
+<a id="SB-POSIX:DIRENT%20DREF:FOREIGN-TYPE"></a>
+
+- \[foreign-type\] **sb-posix:dirent**
 
 <a id="x-28SB-POSIX-3AFLOCK-20CLASS-29"></a>
 <a id="SB-POSIX:FLOCK%20CLASS"></a>
@@ -18620,6 +19019,7 @@ supported slots for those structures.
 - \[class\] **sb-posix:passwd**
 
     Instances of this class represent entries in the system's user database.
+    See e.g. `getpwnam(3)`.
 
 <a id="x-28SB-POSIX-3AGROUP-20CLASS-29"></a>
 <a id="SB-POSIX:GROUP%20CLASS"></a>
@@ -18627,6 +19027,7 @@ supported slots for those structures.
 - \[class\] **sb-posix:group**
 
     Instances of this class represent entries in the system's group database.
+    See e.g. `getgrgid(3)`.
 
 <a id="x-28SB-POSIX-3ASTAT-20CLASS-29"></a>
 <a id="SB-POSIX:STAT%20CLASS"></a>
@@ -18634,6 +19035,7 @@ supported slots for those structures.
 - \[class\] **sb-posix:stat**
 
     Instances of this class represent POSIX file metadata.
+    See `stat(2)` or `stat(3type)`.
 
 <a id="x-28SB-POSIX-3ATERMIOS-20CLASS-29"></a>
 <a id="SB-POSIX:TERMIOS%20CLASS"></a>
@@ -18641,6 +19043,7 @@ supported slots for those structures.
 - \[class\] **sb-posix:termios**
 
     Instances of this class represent I/O characteristics of the terminal.
+    See `termios(3)`.
 
 <a id="x-28SB-POSIX-3ATIMEVAL-20CLASS-29"></a>
 <a id="SB-POSIX:TIMEVAL%20CLASS"></a>
@@ -18648,11 +19051,12 @@ supported slots for those structures.
 - \[class\] **sb-posix:timeval**
 
     Instances of this class represent time values.
+    See e.g. `gettimeofday(2)`.
 
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-IDIOSYNCRACIES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX-IDIOSYNCRACIES%20MGL-PAX:SECTION"></a>
 
-#### 17.8.6 Functions with Idiosyncratic Bindings
+#### 17.9.6 Functions with Idiosyncratic Bindings
 
 A few functions in sb-posix don't correspond directly to their C
 counterparts.
@@ -18683,7 +19087,7 @@ counterparts.
 <a id="x-28SB-MANUAL-3A-40SB-POSIX-EXTENSIONS-TO-POSIX-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-POSIX-EXTENSIONS-TO-POSIX%20MGL-PAX:SECTION"></a>
 
-#### 17.8.7 Extensions to POSIX
+#### 17.9.7 Extensions to POSIX
 
 Some of POSIX's standardized operators are not safe to use on their
 own, so `sb-posix` exports a few helpers that do not correspond
@@ -18726,7 +19130,7 @@ running until iteration completes.
 <a id="x-28SB-MANUAL-3A-40SB-QUEUE-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-QUEUE%20MGL-PAX:SECTION"></a>
 
-### 17.9 sb-queue
+### 17.10 sb-queue
 
 Since SBCL 1.0.38, the `sb-queue` module has been merged into the
 `sb-concurrency` module. See [sb-concurrency][f634].
@@ -18734,7 +19138,7 @@ Since SBCL 1.0.38, the `sb-queue` module has been merged into the
 <a id="x-28SB-MANUAL-3A-40SB-ROTATE-BYTE-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-ROTATE-BYTE%20MGL-PAX:SECTION"></a>
 
-### 17.10 sb-rotate-byte
+### 17.11 sb-rotate-byte
 
 The `sb-rotate-byte` module offers an interface to bitwise
 rotation, with an efficient implementation for operations which can
@@ -18758,7 +19162,7 @@ on 32-bit rings.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD%20MGL-PAX:SECTION"></a>
 
-### 17.11 sb-simd
+### 17.12 sb-simd
 
 The `sb-simd` module provides a convenient interface for SIMD
 programming in SBCL. It provides one package per SIMD instruction
@@ -18768,7 +19172,7 @@ set is available and what functions and data types it exports.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-DATA-TYPES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-DATA-TYPES%20MGL-PAX:SECTION"></a>
 
-#### 17.11.1 Data Types
+#### 17.12.1 Data Types
 
 The central data type in sb-simd is the SIMD pack. A SIMD pack
 is very similar to a specialized vector, except that its length must
@@ -18780,7 +19184,7 @@ packs of complex numbers or characters.
 
 The supported scalar types are `f32`, `f64`, `s<n>`, and `u<n>`,
 where `<n>` is either 8, 16, 32, or 64. These scalar types are
-abbreviations for the Common Lisp types [`single-float`][31a6d], [`double-float`][0d57],
+abbreviations for the Common Lisp types `single-float`([`0`][31a6d] [`1`][f2cd]), `double-float`([`0`][0d57] [`1`][6e98]),
 [`signed-byte`][c474], and [`unsigned-byte`][561a], respectively. For each scalar data
 type `x`, there exists one or more SIMD data type `x.y` with `y`
 elements. For example, in AVX there are two supported SIMD data
@@ -18802,7 +19206,7 @@ arguments.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-CASTS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-CASTS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.2 Casts
+#### 17.12.2 Casts
 
 For each scalar data type `x`, there is a function named `x`
 that is equivalent to `(lambda (v) (coerce v 'x))`. For each SIMD
@@ -18822,7 +19226,7 @@ of the cast function named `x.y`.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-CONSTRUCTORS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-CONSTRUCTORS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.3 Constructors
+#### 17.12.3 Constructors
 
 For each SIMD data type `x.y`, there is a constructor named
 `make-x.y` that takes `y` arguments of type `x` and returns a SIMD
@@ -18831,7 +19235,7 @@ pack whose elements are the supplied values.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-UNPACKERS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-UNPACKERS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.4 Unpackers
+#### 17.12.4 Unpackers
 
 For each SIMD data type `x.y`, there is a function named
 `x.y-values` that returns, as `y` multiple values, the elements of
@@ -18840,7 +19244,7 @@ the supplied SIMD pack of type `x.y`.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-REINTERPRET-CASTS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-REINTERPRET-CASTS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.5 Reinterpret Casts
+#### 17.12.5 Reinterpret Casts
 
 For each SIMD data type `x.y`, there is a function named
 `x.y!` that takes any SIMD pack or scalar datum and interprets its
@@ -18852,7 +19256,7 @@ bits are assumed to be zero.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-ASSOCIATIVES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-ASSOCIATIVES%20MGL-PAX:SECTION"></a>
 
-#### 17.11.6 Associatives
+#### 17.12.6 Associatives
 
 For each associative binary function, e.g. `two-arg-x.y-op`, there
 is a function `x.y-op` that takes any number of arguments and
@@ -18870,7 +19274,7 @@ one or more 256 bit packs of 8 bit integers.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-REDUCERS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-REDUCERS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.7 Reducers
+#### 17.12.7 Reducers
 
 For binary functions `two-arg-x.y-op` that are not associative but
 have a neutral element, there are functions `x.y-op` that take any
@@ -18891,7 +19295,7 @@ the pack.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-ROUNDING-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-ROUNDING%20MGL-PAX:SECTION"></a>
 
-#### 17.11.8 Rounding
+#### 17.12.8 Rounding
 
 For each floating-point SIMD data type `x.y`, there are several
 functions that round the values of a supplied SIMD pack to nearby
@@ -18904,7 +19308,7 @@ respectively.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-COMPARISONS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-COMPARISONS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.9 Comparisons
+#### 17.12.9 Comparisons
 
 For each SIMD data type `x.y`, there exist conversion functions
 `x.y<`, `x.y<=`, `x.y>`, `x.y>=`, and `x.y=` that check whether the
@@ -18921,7 +19325,7 @@ they don't. We call a SIMD packs of such unsigned integers a mask.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-CONDITIONALS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-CONDITIONALS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.10 Conditionals
+#### 17.12.10 Conditionals
 
 The SIMD paradigm is inherently incompatible with fine-grained control
 flow. A piece of code containing an [`if`][02ad] special form cannot be
@@ -18948,7 +19352,7 @@ the third operand if the corresponding mask bits are not set.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-LOADS-AND-STORES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-LOADS-AND-STORES%20MGL-PAX:SECTION"></a>
 
-#### 17.11.11 Loads and Stores
+#### 17.12.11 Loads and Stores
 
 In practice, a SIMD pack `x.y` is usually not constructed by
 calling its constructor but by loading `y` consecutive elements from
@@ -18983,7 +19387,7 @@ array in memory.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-SPECIALIZED-SCALAR-OPERATIONS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-SPECIALIZED-SCALAR-OPERATIONS%20MGL-PAX:SECTION"></a>
 
-#### 17.11.12 Specialized Scalar Operations
+#### 17.12.12 Specialized Scalar Operations
 
 Finally, for each SIMD function `x.y-op` that applies a certain
 operation `op` element-wise to the `y` elements of type `x`, there
@@ -19006,7 +19410,7 @@ the life of tools for automatic vectorization.
 <a id="x-28SB-MANUAL-3A-40SB-SIMD-INSTRUCTION-SET-DISPATCH-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@SB-SIMD-INSTRUCTION-SET-DISPATCH%20MGL-PAX:SECTION"></a>
 
-#### 17.11.13 Instruction Set Dispatch
+#### 17.12.13 Instruction Set Dispatch
 
 One challenge that is unique to image-based programming systems such as
 Lisp is that a program can run on one machine, be dumped as an image,
@@ -19208,7 +19612,7 @@ in various namespaces as deprecated.
 
     object-clause ::= (namespace `<name>` \[`:replacement` `<replacement>`\])
 
-    namespace ::= {`cl:variable` | [`cl:function`][a51f] | [`cl:type`][7c9f]}
+    namespace ::= {`cl:variable` | `cl:function`([`0`][a51f] [`1`][3824]) | [`cl:type`][7c9f]}
 
     where the terminal `<name>` is the name of the deprecated thing,
     `<version>` and `<software>` are strings describing the version in
@@ -20023,6 +20427,8 @@ learn about Common Lisp, some books stand out:
 
 [0a63]: #SB-CONCURRENCY:FRLOCK-READ-BEGIN%20FUNCTION "SB-CONCURRENCY:FRLOCK-READ-BEGIN FUNCTION"
 
+[0a70]: #SB-POSIX:DIRENT%20DREF:FOREIGN-TYPE "SB-POSIX:DIRENT DREF:FOREIGN-TYPE"
+
 [0a7c]: http://www.lispworks.com/documentation/HyperSpec/Body/a_atom.htm "ATOM (MGL-PAX:CLHS NIL)"
 
 [0b58]: #SB-EXT:PACKAGE-LOCKED-ERROR-SYMBOL%20FUNCTION "SB-EXT:PACKAGE-LOCKED-ERROR-SYMBOL FUNCTION"
@@ -20072,6 +20478,8 @@ learn about Common Lisp, some books stand out:
 [0f4f]: #SB-POSIX:DO-PASSWDS%20MGL-PAX:MACRO "SB-POSIX:DO-PASSWDS MGL-PAX:MACRO"
 
 [0f57]: #SB-MANUAL:@CHARACTER-INPUT-STREAM-METHODS%20MGL-PAX:SECTION "Character Input Stream Methods"
+
+[0f69]: #SB-GROVEL:GROVEL-CONSTANTS-FILE%20CLASS "SB-GROVEL:GROVEL-CONSTANTS-FILE CLASS"
 
 [0fc0]: #SB-SEQUENCE:MAP%20GENERIC-FUNCTION "SB-SEQUENCE:MAP GENERIC-FUNCTION"
 
@@ -20195,6 +20603,8 @@ learn about Common Lisp, some books stand out:
 
 [1fcc]: #SB-MANUAL:@HOME-DIRECTORY-SPECIFIERS%20MGL-PAX:SECTION "Home Directory Specifiers"
 
+[1fee]: #FLOAT%20DREF:FOREIGN-TYPE "FLOAT DREF:FOREIGN-TYPE"
+
 [2038]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stu_ob.htm "STRUCTURE-OBJECT (MGL-PAX:CLHS CLASS)"
 
 [2050]: #SB-MANUAL:@ASYNCHRONOUS-TIMEOUTS%20MGL-PAX:SECTION "Asynchronous Timeouts"
@@ -20239,6 +20649,8 @@ learn about Common Lisp, some books stand out:
 
 [24fb]: #SB-MANUAL:@PACKAGE-LOCAL-NICKNAMES%20MGL-PAX:SECTION "Package-local Nicknames"
 
+[269f]: #SB-ALIEN:SHORT%20DREF:FOREIGN-TYPE "SB-ALIEN:SHORT DREF:FOREIGN-TYPE"
+
 [2703]: #SB-MANUAL:@HISTORY-AND-IMPLEMENTATION-OF-SBCL%20MGL-PAX:SECTION "History and Implementation of SBCL"
 
 [2771]: #SB-MANUAL:@SB-CONCURRENCY-QUEUE%20MGL-PAX:SECTION "Queue"
@@ -20248,6 +20660,8 @@ learn about Common Lisp, some books stand out:
 [2789]: #SB-MANUAL:@USING-PAX%20MGL-PAX:SECTION "Using PAX"
 
 [286e]: #SB-MANUAL:@BLOCK-COMPILATION-DIFFICULTIES%20MGL-PAX:SECTION "Block Compilation Difficulties"
+
+[2877]: #SB-ACLREPL:*PROMPT*%20VARIABLE "SB-ACLREPL:*PROMPT* VARIABLE"
 
 [28e7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ensure.htm "ENSURE-GENERIC-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 
@@ -20294,6 +20708,8 @@ learn about Common Lisp, some books stand out:
 [2eec]: http://www.lispworks.com/documentation/HyperSpec/Body/s_symbol.htm "SYMBOL-MACROLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [2f78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_length.htm "LENGTH (MGL-PAX:CLHS FUNCTION)"
+
+[2fa6]: #CHAR%20DREF:FOREIGN-TYPE "CHAR DREF:FOREIGN-TYPE"
 
 [3002]: http://www.lispworks.com/documentation/HyperSpec/Body/m_prog1c.htm "PROG2 (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
@@ -20351,6 +20767,8 @@ learn about Common Lisp, some books stand out:
 
 [360d]: #REQUIRE%20FUNCTION "REQUIRE FUNCTION"
 
+[3610]: #SB-MANUAL:@EXSEQ-UTILITIES%20MGL-PAX:SECTION "Extensible Sequence Utilities"
+
 [361d]: #SB-MANUAL:@GETTING-STARTED%20MGL-PAX:SECTION "Getting Started"
 
 [3646]: #SB-THREAD:GET-FOREGROUND%20FUNCTION "SB-THREAD:GET-FOREGROUND FUNCTION"
@@ -20368,6 +20786,10 @@ learn about Common Lisp, some books stand out:
 [37e3]: #SB-MANUAL:@SLOT-ACCESS%20MGL-PAX:SECTION "Slot Access"
 
 [3808]: http://www.lispworks.com/documentation/HyperSpec/Body/f_terpri.htm "FRESH-LINE (MGL-PAX:CLHS FUNCTION)"
+
+[3824]: #FUNCTION%20DREF:FOREIGN-TYPE "FUNCTION DREF:FOREIGN-TYPE"
+
+[382e]: #SB-SYS:SYSTEM-AREA-POINTER%20DREF:FOREIGN-TYPE "SB-SYS:SYSTEM-AREA-POINTER DREF:FOREIGN-TYPE"
 
 [38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
 
@@ -20479,6 +20901,8 @@ learn about Common Lisp, some books stand out:
 
 [456d]: #SB-MANUAL:@EFFICIENCY-MISCELLANEA%20MGL-PAX:SECTION "Efficiency Miscellanea"
 
+[45a4]: #SB-INTROSPECT:DEFINITION-SOURCE-DESCRIPTION%20%28MGL-PAX:STRUCTURE-ACCESSOR%20SB-INTROSPECT:DEFINITION-SOURCE%29 "SB-INTROSPECT:DEFINITION-SOURCE-DESCRIPTION (MGL-PAX:STRUCTURE-ACCESSOR SB-INTROSPECT:DEFINITION-SOURCE)"
+
 [45ae]: http://www.lispworks.com/documentation/HyperSpec/Body/f_floorc.htm "TRUNCATE (MGL-PAX:CLHS FUNCTION)"
 
 [45c0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_get_se.htm "GET-SETF-EXPANSION (MGL-PAX:CLHS FUNCTION)"
@@ -20520,6 +20944,8 @@ learn about Common Lisp, some books stand out:
 [4a86]: http://www.lispworks.com/documentation/HyperSpec/Body/f_subseq.htm "SUBSEQ (MGL-PAX:CLHS FUNCTION)"
 
 [4a9d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_slt_bo.htm "SLOT-BOUNDP (MGL-PAX:CLHS FUNCTION)"
+
+[4ab3]: #SB-ALIEN:VOID%20DREF:FOREIGN-TYPE "SB-ALIEN:VOID DREF:FOREIGN-TYPE"
 
 [4b11]: #SB-THREAD:WAIT-ON-SEMAPHORE%20FUNCTION "SB-THREAD:WAIT-ON-SEMAPHORE FUNCTION"
 
@@ -20635,6 +21061,8 @@ learn about Common Lisp, some books stand out:
 
 [5888]: #SB-EXT:DEPRECATED%20DECLARATION "SB-EXT:DEPRECATED DECLARATION"
 
+[58c4]: #SB-ACLREPL:ALIAS%20MGL-PAX:MACRO "SB-ACLREPL:ALIAS MGL-PAX:MACRO"
+
 [58d6]: #SB-UNICODE:NORMALIZE-STRING%20FUNCTION "SB-UNICODE:NORMALIZE-STRING FUNCTION"
 
 [5986]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stg_up.htm "STRING-UPCASE (MGL-PAX:CLHS FUNCTION)"
@@ -20642,6 +21070,8 @@ learn about Common Lisp, some books stand out:
 [59a9]: #SB-EXT:DEFGLOBAL%20MGL-PAX:MACRO "SB-EXT:DEFGLOBAL MGL-PAX:MACRO"
 
 [59ab]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_ge.htm "STANDARD-GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
+
+[5a0f]: #SB-ALIEN:LONG%20DREF:FOREIGN-TYPE "SB-ALIEN:LONG DREF:FOREIGN-TYPE"
 
 [5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
 
@@ -20689,7 +21119,9 @@ learn about Common Lisp, some books stand out:
 
 [5ed1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pkg.htm "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
 
-[5ef5]: #SB-THREAD:THREAD%20STRUCTURE "SB-THREAD:THREAD STRUCTURE"
+[5ef5]: #ARRAY%20DREF:FOREIGN-TYPE "ARRAY DREF:FOREIGN-TYPE"
+
+[5ef54]: #SB-THREAD:THREAD%20STRUCTURE "SB-THREAD:THREAD STRUCTURE"
 
 [5eff]: #SB-MANUAL:@SB-SIMD-UNPACKERS%20MGL-PAX:SECTION "Unpackers"
 
@@ -20815,6 +21247,8 @@ learn about Common Lisp, some books stand out:
 
 [6e7c]: #SB-MANUAL:@IDIOSYNCRASIES%20MGL-PAX:SECTION "Idiosyncrasies"
 
+[6e98]: #DOUBLE-FLOAT%20DREF:FOREIGN-TYPE "DOUBLE-FLOAT DREF:FOREIGN-TYPE"
+
 [6ec7]: #SB-MANUAL:@THREADING%20MGL-PAX:SECTION "Threading"
 
 [6ef5]: #SB-MANUAL:@BLOCK-COMPILATION-DECLARATIONS%20MGL-PAX:SECTION "Block Compilation Declarations"
@@ -20847,9 +21281,13 @@ learn about Common Lisp, some books stand out:
 
 [7334]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpar.htm "DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
+[7341]: #SB-ALIEN:SIGNED%20DREF:FOREIGN-TYPE "SB-ALIEN:SIGNED DREF:FOREIGN-TYPE"
+
 [738e]: #SB-PROFILE:UNPROFILE%20MGL-PAX:MACRO "SB-PROFILE:UNPROFILE MGL-PAX:MACRO"
 
 [739b]: #SB-MANUAL:@EXIT%20MGL-PAX:SECTION "Exit"
+
+[7413]: #SB-ALIEN:LONG-LONG%20DREF:FOREIGN-TYPE "SB-ALIEN:LONG-LONG DREF:FOREIGN-TYPE"
 
 [7426]: #SB-MANUAL:@LOCAL-SELF-RECURSIVE-CALL%20MGL-PAX:SECTION "Local Self-recursive Call"
 
@@ -20957,6 +21395,8 @@ learn about Common Lisp, some books stand out:
 
 [83e1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cnd.htm "CONDITION (MGL-PAX:CLHS CONDITION)"
 
+[8424]: #SB-EXT:WORD%20DREF:FOREIGN-TYPE "SB-EXT:WORD DREF:FOREIGN-TYPE"
+
 [8459]: #SB-MANUAL:@SOURCE-OPTIMIZATION%20MGL-PAX:SECTION "Source Optimization"
 
 [848f]: #CLOSE%20GENERIC-FUNCTION "CLOSE GENERIC-FUNCTION"
@@ -20972,6 +21412,8 @@ learn about Common Lisp, some books stand out:
 [8679]: #SB-EXT:START-BLOCK%20DECLARATION "SB-EXT:START-BLOCK DECLARATION"
 
 [8690]: #SB-MANUAL:@OPERATION-EFFICIENCY-NOTES%20MGL-PAX:SECTION "Operation Efficiency Notes"
+
+[86be]: #SB-POSIX:SYSCALL-ERROR%20CONDITION "SB-POSIX:SYSCALL-ERROR CONDITION"
 
 [86d8]: http://www.lispworks.com/documentation/HyperSpec/Body/t_base_s.htm "BASE-STRING (MGL-PAX:CLHS TYPE)"
 
@@ -21213,6 +21655,10 @@ learn about Common Lisp, some books stand out:
 
 [a79d]: http://www.lispworks.com/documentation/HyperSpec/Body/t_member.htm "MEMBER (MGL-PAX:CLHS TYPE)"
 
+[a812]: #SB-MANUAL:@ASDF%20MGL-PAX:SECTION "ASDF"
+
+[a814]: #INTEGER%20DREF:FOREIGN-TYPE "INTEGER DREF:FOREIGN-TYPE"
+
 [a820]: #SB-MANUAL:@SBCL-REPOSITORY%20MGL-PAX:SECTION "SBCL Repository"
 
 [a837]: #SB-MANUAL:@RANDOM-NUMBER-GENERATION%20MGL-PAX:SECTION "Random Number Generation"
@@ -21369,7 +21815,11 @@ learn about Common Lisp, some books stand out:
 
 [bd70]: #SB-THREAD:CONDITION-BROADCAST%20FUNCTION "SB-THREAD:CONDITION-BROADCAST FUNCTION"
 
+[be3b]: #BOOLEAN%20DREF:FOREIGN-TYPE "BOOLEAN DREF:FOREIGN-TYPE"
+
 [be8f]: #SB-MANUAL:@HIGHLIGHTS%20MGL-PAX:SECTION "Highlights"
+
+[bfb2]: #SB-ALIEN:STRUCT%20DREF:FOREIGN-TYPE "SB-ALIEN:STRUCT DREF:FOREIGN-TYPE"
 
 [bfc5]: http://www.lispworks.com/documentation/HyperSpec/Body/t_ban.htm "BOOLEAN (MGL-PAX:CLHS TYPE)"
 
@@ -21467,6 +21917,8 @@ learn about Common Lisp, some books stand out:
 
 [ca58]: #SB-MANUAL:@SB-POSIX-TYPES%20MGL-PAX:SECTION "Types"
 
+[cab3]: #SB-ALIEN:ENUM%20DREF:FOREIGN-TYPE "SB-ALIEN:ENUM DREF:FOREIGN-TYPE"
+
 [cac1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_er.htm "SIMPLE-ERROR (MGL-PAX:CLHS CONDITION)"
 
 [cb60]: #SB-CONCURRENCY:QUEUE%20STRUCTURE "SB-CONCURRENCY:QUEUE STRUCTURE"
@@ -21476,6 +21928,8 @@ learn about Common Lisp, some books stand out:
 [ccb5]: #SB-MANUAL:@INFORMATION-COMMANDS%20MGL-PAX:SECTION "Information Commands"
 
 [ccc7]: #SB-ALIEN:NULL-ALIEN%20FUNCTION "SB-ALIEN:NULL-ALIEN FUNCTION"
+
+[cd51]: #SB-ALIEN:INT%20DREF:FOREIGN-TYPE "SB-ALIEN:INT DREF:FOREIGN-TYPE"
 
 [cd68]: http://www.lispworks.com/documentation/HyperSpec/Body/t_ratio.htm "RATIO (MGL-PAX:CLHS CLASS)"
 
@@ -21749,6 +22203,8 @@ learn about Common Lisp, some books stand out:
 
 [f275]: http://www.lispworks.com/documentation/HyperSpec/Body/f_list_.htm "LIST* (MGL-PAX:CLHS FUNCTION)"
 
+[f2cd]: #SINGLE-FLOAT%20DREF:FOREIGN-TYPE "SINGLE-FLOAT DREF:FOREIGN-TYPE"
+
 [f2e5]: http://www.lispworks.com/documentation/HyperSpec/Body/s_go.htm "GO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [f2ea]: #SB-MANUAL:@OPERATIONS-SUPPORTING-TIMEOUTS-AND-DEADLINES%20MGL-PAX:SECTION "Operations Supporting Timeouts and Deadlines"
@@ -21756,6 +22212,8 @@ learn about Common Lisp, some books stand out:
 [f2f5]: http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_cn.htm "SIMPLE-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [f3cc]: #SB-INTROSPECT:FIND-DEFINITION-SOURCES-BY-NAME%20FUNCTION "SB-INTROSPECT:FIND-DEFINITION-SOURCES-BY-NAME FUNCTION"
+
+[f423]: #UNION%20DREF:FOREIGN-TYPE "UNION DREF:FOREIGN-TYPE"
 
 [f432]: #SB-MANUAL:@COERCING-FOREIGN-VALUES%20MGL-PAX:SECTION "Coercing Foreign Values"
 
@@ -21789,6 +22247,8 @@ learn about Common Lisp, some books stand out:
 
 [f7d2]: #SB-MANUAL:@FILES-DICTIONARY%20MGL-PAX:SECTION "Files Dictionary"
 
+[f81d]: #SB-MD5:UPDATE-MD5-STATE%20FUNCTION "SB-MD5:UPDATE-MD5-STATE FUNCTION"
+
 [f942]: #SB-MANUAL:@SB-INTROSPECT%20MGL-PAX:SECTION "sb-introspect"
 
 [fab2]: #SB-MANUAL:@INTERNET-COMMUNITY%20MGL-PAX:SECTION "Internet Community"
@@ -21810,6 +22270,8 @@ learn about Common Lisp, some books stand out:
 [fd3d]: #SB-MANUAL:@SPECIALIZED-ARRAYS%20MGL-PAX:SECTION "Specialized Arrays"
 
 [fd8a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pl.htm "+ (MGL-PAX:CLHS FUNCTION)"
+
+[fdf7]: #SB-ALIEN:C-STRING%20DREF:FOREIGN-TYPE "SB-ALIEN:C-STRING DREF:FOREIGN-TYPE"
 
 [fe40]: #SB-GRAY:STREAM-READ-CHAR-NO-HANG%20GENERIC-FUNCTION "SB-GRAY:STREAM-READ-CHAR-NO-HANG GENERIC-FUNCTION"
 

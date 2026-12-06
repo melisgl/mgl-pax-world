@@ -1611,7 +1611,7 @@ of elements from binary <code>stream</code>. Return <code>mat</code>. Also see
 being broken. This is almost always caused by an operation that
 mispecifies the <code>direction</code> argument of <a href="cube-manual.html#MGL-CUBE:WITH-FACET%20MGL-PAX:MACRO" title="MGL-CUBE:WITH-FACET MGL-PAX:MACRO"><code>with-facet</code></a>. For example, the
 matrix argument of <a href="#MGL-MAT:SCAL%21%20FUNCTION" title="MGL-MAT:SCAL! FUNCTION"><code>scal!</code></a> should be accessed with direciton <code>:io</code>. But
-if it's <code>:input</code> instead, then subsequent access to the <code>array</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_array.htm" title="ARRAY (MGL-PAX:CLHS CLASS)"><code>0</code></a> <a href="#ARRAY%20MGL-CUBE:FACET-NAME" title="ARRAY MGL-CUBE:FACET-NAME"><code>1</code></a>) facet
+if it's <code>:input</code> instead, then subsequent access to the <code>array</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_array.htm" title="ARRAY (MGL-PAX:CLHS CLASS)"><code>0</code></a> <a href="#ARRAY%20MGL-CUBE:FACET-NAME" title="ARRAY MGL-CUBE:FACET-NAME"><code>1</code></a> <a href="sbcl-manual.html#ARRAY%20DREF:FOREIGN-TYPE" title="ARRAY DREF:FOREIGN-TYPE"><code>2</code></a>) facet
 will not see the changes made by <a href="#MGL-MAT:AXPY%21%20FUNCTION" title="MGL-MAT:AXPY! FUNCTION"><code>axpy!</code></a>, and if it's <code>:output</code>, then
 any changes made to the <code>array</code> facet since the last update of the
 <a href="#MGL-MAT:CUDA-ARRAY%20MGL-CUBE:FACET-NAME" title="MGL-MAT:CUDA-ARRAY MGL-CUBE:FACET-NAME"><code>cuda-array</code></a> facet will not be copied and from the wrong input <code>scal!</code>
@@ -2170,7 +2170,7 @@ the return type is not declared.</p>
 but one function is defined for each ctype in <code>ctypes</code> by transforming
 types, constants and code by substituting them with their ctype
 equivalents. Currently this means that one needs to write only one
-kernel for <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>single-float</code></a> and <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>double-float</code></a>. All such functions get the
+kernel for <code>single-float</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>0</code></a> <a href="sbcl-manual.html#SINGLE-FLOAT%20DREF:FOREIGN-TYPE" title="SINGLE-FLOAT DREF:FOREIGN-TYPE"><code>1</code></a>) and <code>double-float</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>0</code></a> <a href="sbcl-manual.html#DOUBLE-FLOAT%20DREF:FOREIGN-TYPE" title="DOUBLE-FLOAT DREF:FOREIGN-TYPE"><code>1</code></a>). All such functions get the
 declaration from <a href="#MGL-MAT:*DEFAULT-LISP-KERNEL-DECLARATIONS*%20VARIABLE" title="MGL-MAT:*DEFAULT-LISP-KERNEL-DECLARATIONS* VARIABLE"><code>*default-lisp-kernel-declarations*</code></a>.</p>
 Finally, a dispatcher function with <code>name</code> is defined which determines
 the ctype of the <code>mat</code> objects passed for <code>:mat</code> typed parameters. It's
@@ -2772,7 +2772,7 @@ instead.</p>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-06T15:53:05Z]</h6>
+<h6>[Generated 2026-12-06T17:53:57Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

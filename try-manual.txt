@@ -948,6 +948,8 @@ Check Restarts.
 
 - [reader] trial trial-event (:trial)
 
+    The trial object associated with this event.
+
 - [condition] trial-start trial-event
 
     trial-start is signalled when a test function
@@ -1244,9 +1246,17 @@ dropped.
 
 - [reader] nested-condition unhandled-error (:condition = 'nil)
 
+    The unhandled condition.
+
 - [reader] backtrace-of unhandled-error (:backtrace = 'nil)
 
+    A string if *gather-backtrace* was true when this
+    event was signalled, nil otherwise.
+
 - [reader] debugger-invoked-p unhandled-error (:debugger-invoked-p = 'nil)
+
+    True if nested-condition was caught by a trial's
+    *debugger-hook*, nil if it was caught by its error handler.
 
 - [variable] *gather-backtrace* t
 

@@ -1515,7 +1515,7 @@ case-sensitive. Examples:</p>
 
 <ul>
 <li><p><code>pri&lt;TAB&gt;</code> invokes the usual client completion.</p></li>
-<li><p><code>print &lt;TAB&gt;</code> (note the space) lists <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>function</code></a> and (<code>pax:clhs</code>
+<li><p><code>print &lt;TAB&gt;</code> (note the space) lists <code>function</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FUNCTION%20DREF:FOREIGN-TYPE" title="FUNCTION DREF:FOREIGN-TYPE"><code>1</code></a>) and (<code>pax:clhs</code>
   <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION MGL-PAX:CLHS"><code>function</code></a>) as locatives.</p></li>
 <li><p><code>class dref:&lt;TAB&gt;</code> lists <code>dref:xref</code>(<a href="dref-manual.html#DREF:XREF%20CLASS" title="DREF:XREF CLASS"><code>0</code></a> <a href="dref-manual.html#DREF:XREF%20FUNCTION" title="DREF:XREF FUNCTION"><code>1</code></a>) and <code>dref:dref</code>(<a href="dref-manual.html#DREF:DREF%20CLASS" title="DREF:DREF CLASS"><code>0</code></a> <a href="dref-manual.html#DREF:DREF%20FUNCTION" title="DREF:DREF FUNCTION"><code>1</code></a>) (all the classes
   in the package <code>dref</code>).</p></li>
@@ -2149,7 +2149,7 @@ docstrings.</p>
 <li><p><code>print (or variable function)</code> matches all variables and functions
   with <code>print</code> in their names.</p></li>
 <li><p><code>array (or type (not class))</code> matches <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_deftp.htm" title="DEFTYPE (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>deftype</code></a>s and but not <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_class.htm" title="CLASS (MGL-PAX:CLHS CLASS)"><code>class</code></a>es
-  with the string <code>array</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_array.htm" title="ARRAY (MGL-PAX:CLHS CLASS)"><code>0</code></a> <a href="mat-manual.html#ARRAY%20MGL-CUBE:FACET-NAME" title="ARRAY MGL-CUBE:FACET-NAME"><code>1</code></a>) in their names.</p></li>
+  with the string <code>array</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_array.htm" title="ARRAY (MGL-PAX:CLHS CLASS)"><code>0</code></a> <a href="mat-manual.html#ARRAY%20MGL-CUBE:FACET-NAME" title="ARRAY MGL-CUBE:FACET-NAME"><code>1</code></a> <a href="sbcl-manual.html#ARRAY%20DREF:FOREIGN-TYPE" title="ARRAY DREF:FOREIGN-TYPE"><code>2</code></a>) in their names.</p></li>
 <li><p>&nbsp;<code>pax:section</code> (note the leading space) matches all PAX
   sections (<code>external-only</code> <code>nil</code> is necessary to see many of them).</p></li>
 <li><p><code>print dref:pseudo</code> matches definitions with <a href="dref-manual.html#DREF:PSEUDO-LOCATIVE-TYPES%20FUNCTION" title="DREF:PSEUDO-LOCATIVE-TYPES FUNCTION"><code>pseudo-locative-types</code></a>
@@ -2982,7 +2982,7 @@ generated link will go to a disambiguation page that lists the
 definition in the Lisp and in the HyperSpec.</p>
 
 <p>Locatives work as expected (see <a href="#MGL-PAX:*DOCUMENT-LINK-CODE*%20VARIABLE" title="MGL-PAX:*DOCUMENT-LINK-CODE* VARIABLE"><code>*document-link-code*</code></a>): <code>find-if</code>
-links to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_find_.htm" title="FIND-IF (MGL-PAX:CLHS FUNCTION)"><code>find-if</code></a>, <code>function</code> links to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>function</code></a>, and
+links to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_find_.htm" title="FIND-IF (MGL-PAX:CLHS FUNCTION)"><code>find-if</code></a>, <code>function</code> links to <code>function</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FUNCTION%20DREF:FOREIGN-TYPE" title="FUNCTION DREF:FOREIGN-TYPE"><code>1</code></a>), and
 <code>[FUNCTION][type]</code> links to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_fn.htm" title="FUNCTION (MGL-PAX:CLHS CLASS)"><code>function</code></a>.</p>
 
 <p><a href="#MGL-PAX:@UNSPECIFIC-AUTOLINK%20MGL-PAX:SECTION" title="Unspecific Autolink">Unspecific Autolink</a>ing to <code>t</code> and <code>nil</code> is suppressed. If desired, use
@@ -6377,7 +6377,7 @@ A string or <code>nil</code>.</li>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-06T15:53:05Z]</h6>
+<h6>[Generated 2026-12-06T17:53:57Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

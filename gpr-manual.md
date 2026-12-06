@@ -435,7 +435,7 @@ literal lists.
     Defines how the symbol [`name`][12f5] in the function
     position of a list can be combined arguments: how many and of what
     types. The following defines `+` as an operator that
-    adds two [`float`][eee2]s:
+    adds two `float`([`0`][eee2] [`1`][1fee])s:
 
         (make-instance 'operator 
                        :name '+
@@ -826,6 +826,8 @@ Neighborhood Search][1].
 [1602]: #MGL-GPR:POPULATION%20%28MGL-PAX:ACCESSOR%20MGL-GPR:EVOLUTIONARY-ALGORITHM%29 "MGL-GPR:POPULATION (MGL-PAX:ACCESSOR MGL-GPR:EVOLUTIONARY-ALGORITHM)"
 
 [1c33]: #MGL-GPR:CREATE-INDIVIDUAL-FN%20%28MGL-PAX:READER%20MGL-GPR:DIFFERENTIAL-EVOLUTION%29 "MGL-GPR:CREATE-INDIVIDUAL-FN (MGL-PAX:READER MGL-GPR:DIFFERENTIAL-EVOLUTION)"
+
+[1fee]: sbcl-manual.md#FLOAT%20DREF:FOREIGN-TYPE "FLOAT DREF:FOREIGN-TYPE"
 
 [2e8a]: #MGL-GPR:@GPR-BACKGROUND%20MGL-PAX:SECTION "Background"
 

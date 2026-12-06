@@ -982,7 +982,7 @@ definitions as in
 - \[function\] **locative-types**
 
     Return a list of non-[alias][94d1] locative types.
-    This is the [`union`][d6c7] of [`lisp-locative-types`][30ad] and [`pseudo-locative-types`][c340],
+    This is the `union`([`0`][d6c7] [`1`][f423]) of [`lisp-locative-types`][30ad] and [`pseudo-locative-types`][c340],
     which is the set of constituents of the `dtype` [`top`][3301].
 
     This list is in [reverse definition order][9bf9].
@@ -1335,7 +1335,7 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
 
     - Direct locative subtypes: [structure-accessor][090c], [setf-generic-function][ab5e]
 
-    Refers to a global [`function`][a51f] with a [setf function name][867c].
+    Refers to a global `function`([`0`][a51f] [`1`][3824]) with a [setf function name][867c].
 
     ```common-lisp
     (defun (setf ooh) ())
@@ -1503,7 +1503,7 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
 
     Note that there is no portable way to detect structure accessors,
     and on some platforms, `(locate #'my-accessor)`, [`definitions`][e196] and
-    [`dref-apropos`][65b4] will return [`function`][a51f] references instead. On such
+    [`dref-apropos`][65b4] will return `function`([`0`][a51f] [`1`][3824]) references instead. On such
     platforms, `structure-accessor` references do not [`resolve`][63b4].
 
 <a id="x-28DREF-3ADEFSTRUCT-2A-20MGL-PAX-3AMACRO-29"></a>
@@ -3264,6 +3264,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [36e9]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
+[3824]: sbcl-manual.md#FUNCTION%20DREF:FOREIGN-TYPE "FUNCTION DREF:FOREIGN-TYPE"
+
 [38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
 
 [38e4]: http://www.lispworks.com/documentation/HyperSpec/Body/t_rst.htm "RESTART (MGL-PAX:CLHS CLASS)"
@@ -3679,6 +3681,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 [f17f]: sbcl-manual.md#SB-ALIEN:DEFINE-ALIEN-TYPE%20MGL-PAX:MACRO "SB-ALIEN:DEFINE-ALIEN-TYPE MGL-PAX:MACRO"
 
 [f3cc]: #MGL-PAX:MACRO%20MGL-PAX:LOCATIVE "MGL-PAX:MACRO MGL-PAX:LOCATIVE"
+
+[f423]: sbcl-manual.md#UNION%20DREF:FOREIGN-TYPE "UNION DREF:FOREIGN-TYPE"
 
 [f472]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 

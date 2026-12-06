@@ -1373,7 +1373,7 @@ The largest class of bugs has to do with synchronization of facets
 being broken. This is almost always caused by an operation that
 mispecifies the `direction` argument of [`with-facet`][0706]. For example, the
 matrix argument of [`scal!`][3f21] should be accessed with direciton `:io`. But
-if it's `:input` instead, then subsequent access to the `array`([`0`][1f99] [`1`][cb94]) facet
+if it's `:input` instead, then subsequent access to the `array`([`0`][1f99] [`1`][cb94] [`2`][5ef5]) facet
 will not see the changes made by [`axpy!`][7408], and if it's `:output`, then
 any changes made to the `array` facet since the last update of the
 [`cuda-array`][7a7a] facet will not be copied and from the wrong input `scal!`
@@ -1884,7 +1884,7 @@ a foreign function in, for instance, BLAS, CUBLAS, CURAND.
     but one function is defined for each ctype in `ctypes` by transforming
     types, constants and code by substituting them with their ctype
     equivalents. Currently this means that one needs to write only one
-    kernel for [`single-float`][31a6] and [`double-float`][0d57]. All such functions get the
+    kernel for `single-float`([`0`][31a6] [`1`][f2cd]) and `double-float`([`0`][0d57] [`1`][6e98]). All such functions get the
     declaration from [`*default-lisp-kernel-declarations*`][6a5e].
 
     Finally, a dispatcher function with `name` is defined which determines
@@ -2223,6 +2223,8 @@ instead.
 
 [5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
 
+[5ef5]: sbcl-manual.md#ARRAY%20DREF:FOREIGN-TYPE "ARRAY DREF:FOREIGN-TYPE"
+
 [62f5]: #MGL-MAT:MAT-CTYPE%20%28MGL-PAX:READER%20MGL-MAT:MAT%29 "MGL-MAT:MAT-CTYPE (MGL-PAX:READER MGL-MAT:MAT)"
 
 [64f7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_realpa.htm "REALPART (MGL-PAX:CLHS FUNCTION)"
@@ -2234,6 +2236,8 @@ instead.
 [6c28]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ar_dim.htm "ARRAY-DIMENSION (MGL-PAX:CLHS FUNCTION)"
 
 [6d14]: #MGL-MAT:MAT%20CLASS "MGL-MAT:MAT CLASS"
+
+[6e98]: sbcl-manual.md#DOUBLE-FLOAT%20DREF:FOREIGN-TYPE "DOUBLE-FLOAT DREF:FOREIGN-TYPE"
 
 [6ead]: #MGL-MAT:COERCE-TO-CTYPE%20FUNCTION "MGL-MAT:COERCE-TO-CTYPE FUNCTION"
 
@@ -2362,6 +2366,8 @@ instead.
 [ecf9]: http://www.lispworks.com/documentation/HyperSpec/Body/e_storag.htm "STORAGE-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [f0db]: #MGL-MAT:WRITE-MAT%20GENERIC-FUNCTION "MGL-MAT:WRITE-MAT GENERIC-FUNCTION"
+
+[f2cd]: sbcl-manual.md#SINGLE-FLOAT%20DREF:FOREIGN-TYPE "SINGLE-FLOAT DREF:FOREIGN-TYPE"
 
 [f5be]: #MGL-MAT:MAT-DISPLACEMENT%20%28MGL-PAX:READER%20MGL-MAT:MAT%29 "MGL-MAT:MAT-DISPLACEMENT (MGL-PAX:READER MGL-MAT:MAT)"
 

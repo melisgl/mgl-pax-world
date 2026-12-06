@@ -2279,24 +2279,28 @@ uses the <em>insert</em> replay strategy (see <a href="#JOURNAL:@THE-REPLAY-STRA
 <a id="JOURNAL:REPLAY-FAILURE-NEW-EVENT%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29"></a></p>
 
 <ul>
-<li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L3957" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#JOURNAL:REPLAY-FAILURE-NEW-EVENT%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29" >replay-failure-new-event</a></span></span> <span class="arglist">
-<a href="#JOURNAL:REPLAY-FAILURE%20CONDITION" title="JOURNAL:REPLAY-FAILURE CONDITION">replay-failure</a> (:new-event)</span></span></li>
+<li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L3957" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#JOURNAL:REPLAY-FAILURE-NEW-EVENT%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29" >replay-failure-new-event</a></span></span> <span class="arglist">
+<a href="#JOURNAL:REPLAY-FAILURE%20CONDITION" title="JOURNAL:REPLAY-FAILURE CONDITION">replay-failure</a> (:new-event)</span></span></p>
+The event being generated.</li>
 </ul>
 
 <p><a id="x-28JOURNAL-3AREPLAY-FAILURE-REPLAY-EVENT-20-28MGL-PAX-3AREADER-20JOURNAL-3AREPLAY-FAILURE-29-29"></a>
 <a id="JOURNAL:REPLAY-FAILURE-REPLAY-EVENT%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29"></a></p>
 
 <ul>
-<li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L3957" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#JOURNAL:REPLAY-FAILURE-REPLAY-EVENT%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29" >replay-failure-replay-event</a></span></span> <span class="arglist">
-<a href="#JOURNAL:REPLAY-FAILURE%20CONDITION" title="JOURNAL:REPLAY-FAILURE CONDITION">replay-failure</a> (:replay-event)</span></span></li>
+<li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L3957" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#JOURNAL:REPLAY-FAILURE-REPLAY-EVENT%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29" >replay-failure-replay-event</a></span></span> <span class="arglist">
+<a href="#JOURNAL:REPLAY-FAILURE%20CONDITION" title="JOURNAL:REPLAY-FAILURE CONDITION">replay-failure</a> (:replay-event)</span></span></p>
+The event read from the replay journal.</li>
 </ul>
 
 <p><a id="x-28JOURNAL-3AREPLAY-FAILURE-REPLAY-JOURNAL-20-28MGL-PAX-3AREADER-20JOURNAL-3AREPLAY-FAILURE-29-29"></a>
 <a id="JOURNAL:REPLAY-FAILURE-REPLAY-JOURNAL%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29"></a></p>
 
 <ul>
-<li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L3957" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#JOURNAL:REPLAY-FAILURE-REPLAY-JOURNAL%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29" >replay-failure-replay-journal</a></span></span> <span class="arglist">
-<a href="#JOURNAL:REPLAY-FAILURE%20CONDITION" title="JOURNAL:REPLAY-FAILURE CONDITION">replay-failure</a> (= '(replay-journal))</span></span></li>
+<li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L3957" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#JOURNAL:REPLAY-FAILURE-REPLAY-JOURNAL%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29" >replay-failure-replay-journal</a></span></span> <span class="arglist">
+<a href="#JOURNAL:REPLAY-FAILURE%20CONDITION" title="JOURNAL:REPLAY-FAILURE CONDITION">replay-failure</a> (= '(replay-journal))</span></span></p>
+The <a href="#JOURNAL:REPLAY-JOURNAL%20FUNCTION" title="JOURNAL:REPLAY-JOURNAL FUNCTION"><code>replay-journal</code></a> in effect at the time of
+signalling the error.</li>
 </ul>
 
 <p><a id="x-28JOURNAL-3AREPLAY-NAME-MISMATCH-20CONDITION-29"></a>
@@ -4521,7 +4525,7 @@ be readable.</li>
 
 <ul>
 <li><p>↩ <em>d</em>: <a href="#JOURNAL:@MATCHING-OUT-EVENTS%20MGL-PAX:SECTION" title="Matching out-events">Matching out-events</a>, <a href="#JOURNAL:@REPLAY-EVENT%20MGL-PAX:GLOSSARY-TERM" title="replay event">replay event</a></p></li>
-<li><p>↩ <em>f</em>: <a href="#JOURNAL:JOURNAL-REPLAY-MISMATCH%20%28MGL-PAX:READER%20JOURNAL:JOURNAL%29" title="JOURNAL:JOURNAL-REPLAY-MISMATCH (MGL-PAX:READER JOURNAL:JOURNAL)"><code>journal-replay-mismatch</code></a>, <a href="#JOURNAL:PEEK-REPLAY-EVENT%20FUNCTION" title="JOURNAL:PEEK-REPLAY-EVENT FUNCTION"><code>peek-replay-event</code></a>, <a href="#JOURNAL:WITH-BUNDLE%20MGL-PAX:MACRO" title="JOURNAL:WITH-BUNDLE MGL-PAX:MACRO"><code>with-bundle</code></a>, <a href="#JOURNAL:WITH-REPLAY-STREAMLET%20MGL-PAX:MACRO" title="JOURNAL:WITH-REPLAY-STREAMLET MGL-PAX:MACRO"><code>with-replay-streamlet</code></a></p></li>
+<li><p>↩ <em>f</em>: <a href="#JOURNAL:JOURNAL-REPLAY-MISMATCH%20%28MGL-PAX:READER%20JOURNAL:JOURNAL%29" title="JOURNAL:JOURNAL-REPLAY-MISMATCH (MGL-PAX:READER JOURNAL:JOURNAL)"><code>journal-replay-mismatch</code></a>, <a href="#JOURNAL:PEEK-REPLAY-EVENT%20FUNCTION" title="JOURNAL:PEEK-REPLAY-EVENT FUNCTION"><code>peek-replay-event</code></a>, <a href="#JOURNAL:REPLAY-FAILURE-REPLAY-JOURNAL%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29" title="JOURNAL:REPLAY-FAILURE-REPLAY-JOURNAL (MGL-PAX:READER JOURNAL:REPLAY-FAILURE)"><code>replay-failure-replay-journal</code></a>, <a href="#JOURNAL:WITH-BUNDLE%20MGL-PAX:MACRO" title="JOURNAL:WITH-BUNDLE MGL-PAX:MACRO"><code>with-bundle</code></a>, <a href="#JOURNAL:WITH-REPLAY-STREAMLET%20MGL-PAX:MACRO" title="JOURNAL:WITH-REPLAY-STREAMLET MGL-PAX:MACRO"><code>with-replay-streamlet</code></a></p></li>
 <li><p>↩ <em>t</em>: <a href="#JOURNAL:JOURNALING-FAILURE%20CONDITION" title="JOURNAL:JOURNALING-FAILURE CONDITION"><code>journaling-failure</code></a>, <a href="#JOURNAL:PPRINT-JOURNAL%20CLASS" title="JOURNAL:PPRINT-JOURNAL CLASS"><code>pprint-journal</code></a>, <a href="#JOURNAL:REPLAY-INCOMPLETE%20CONDITION" title="JOURNAL:REPLAY-INCOMPLETE CONDITION"><code>replay-incomplete</code></a></p></li>
 </ul></li>
 <li><p><a href="#JOURNAL:REPLAYED%20MGL-PAX:MACRO" title="JOURNAL:REPLAYED MGL-PAX:MACRO"><code>replayed</code></a> <em>(macro)</em></p>
@@ -4949,7 +4953,7 @@ be readable.</li>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-06T15:53:05Z]</h6>
+<h6>[Generated 2026-12-06T17:53:57Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

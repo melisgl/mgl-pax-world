@@ -2197,15 +2197,22 @@ process failed hard without unwinding properly, or when an
 
 - \[reader\] **replay-failure-new-event** *[replay-failure][2e9b] (:new-event)*
 
+    The event being generated.
+
 <a id="x-28JOURNAL-3AREPLAY-FAILURE-REPLAY-EVENT-20-28MGL-PAX-3AREADER-20JOURNAL-3AREPLAY-FAILURE-29-29"></a>
 <a id="JOURNAL:REPLAY-FAILURE-REPLAY-EVENT%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29"></a>
 
 - \[reader\] **replay-failure-replay-event** *[replay-failure][2e9b] (:replay-event)*
 
+    The event read from the replay journal.
+
 <a id="x-28JOURNAL-3AREPLAY-FAILURE-REPLAY-JOURNAL-20-28MGL-PAX-3AREADER-20JOURNAL-3AREPLAY-FAILURE-29-29"></a>
 <a id="JOURNAL:REPLAY-FAILURE-REPLAY-JOURNAL%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29"></a>
 
 - \[reader\] **replay-failure-replay-journal** *[replay-failure][2e9b] (= '(replay-journal))*
+
+    The [`replay-journal`][838b] in effect at the time of
+    signalling the error.
 
 <a id="x-28JOURNAL-3AREPLAY-NAME-MISMATCH-20CONDITION-29"></a>
 <a id="JOURNAL:REPLAY-NAME-MISMATCH%20CONDITION"></a>

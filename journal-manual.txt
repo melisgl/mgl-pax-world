@@ -1741,9 +1741,16 @@ unexpected outcome triggered the transition to journal-state
 
 - [reader] replay-failure-new-event replay-failure (:new-event)
 
+    The event being generated.
+
 - [reader] replay-failure-replay-event replay-failure (:replay-event)
 
+    The event read from the replay journal.
+
 - [reader] replay-failure-replay-journal replay-failure (= '(replay-journal))
+
+    The replay-journal in effect at the time of
+    signalling the error.
 
 - [condition] replay-name-mismatch replay-failure
 

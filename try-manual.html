@@ -1347,8 +1347,9 @@ A <code>trial-event</code> is either a <a href="#TRY:TRIAL-START%20CONDITION" ti
 <a id="TRY:TRIAL%20%28MGL-PAX:READER%20TRY:TRIAL-EVENT%29"></a></p>
 
 <ul>
-<li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/trial-event.lisp#L16" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:TRIAL%20%28MGL-PAX:READER%20TRY:TRIAL-EVENT%29" >trial</a></span></span> <span class="arglist">
-<a href="#TRY:TRIAL-EVENT%20CONDITION" title="TRY:TRIAL-EVENT CONDITION">trial-event</a> (:trial)</span></span></li>
+<li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/trial-event.lisp#L16" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:TRIAL%20%28MGL-PAX:READER%20TRY:TRIAL-EVENT%29" >trial</a></span></span> <span class="arglist">
+<a href="#TRY:TRIAL-EVENT%20CONDITION" title="TRY:TRIAL-EVENT CONDITION">trial-event</a> (:trial)</span></span></p>
+The <code>trial</code> object associated with this event.</li>
 </ul>
 
 <p><a id="x-28TRY-3ATRIAL-START-20CONDITION-29"></a>
@@ -1767,24 +1768,29 @@ debugger the list of available restarts in the debugger.</li>
 <a id="TRY:NESTED-CONDITION%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a></p>
 
 <ul>
-<li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/error.lisp#L19" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:NESTED-CONDITION%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" >nested-condition</a></span></span> <span class="arglist">
-<a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION">unhandled-error</a> (:condition = 'nil)</span></span></li>
+<li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/error.lisp#L19" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:NESTED-CONDITION%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" >nested-condition</a></span></span> <span class="arglist">
+<a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION">unhandled-error</a> (:condition = 'nil)</span></span></p>
+The unhandled condition.</li>
 </ul>
 
 <p><a id="x-28TRY-3ABACKTRACE-OF-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 <a id="TRY:BACKTRACE-OF%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a></p>
 
 <ul>
-<li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/error.lisp#L19" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:BACKTRACE-OF%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" >backtrace-of</a></span></span> <span class="arglist">
-<a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION">unhandled-error</a> (:backtrace = 'nil)</span></span></li>
+<li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/error.lisp#L19" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:BACKTRACE-OF%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" >backtrace-of</a></span></span> <span class="arglist">
+<a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION">unhandled-error</a> (:backtrace = 'nil)</span></span></p>
+A string if <a href="#TRY:*GATHER-BACKTRACE*%20VARIABLE" title="TRY:*GATHER-BACKTRACE* VARIABLE"><code>*gather-backtrace*</code></a> was true when this
+event was signalled, <code>nil</code> otherwise.</li>
 </ul>
 
 <p><a id="x-28TRY-3ADEBUGGER-INVOKED-P-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 <a id="TRY:DEBUGGER-INVOKED-P%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a></p>
 
 <ul>
-<li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/error.lisp#L19" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:DEBUGGER-INVOKED-P%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" >debugger-invoked-p</a></span></span> <span class="arglist">
-<a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION">unhandled-error</a> (:debugger-invoked-p = 'nil)</span></span></li>
+<li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/error.lisp#L19" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#TRY:DEBUGGER-INVOKED-P%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" >debugger-invoked-p</a></span></span> <span class="arglist">
+<a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION">unhandled-error</a> (:debugger-invoked-p = 'nil)</span></span></p>
+True if <a href="#TRY:NESTED-CONDITION%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" title="TRY:NESTED-CONDITION (MGL-PAX:READER TRY:UNHANDLED-ERROR)"><code>nested-condition</code></a> was caught by a trial's
+<a href="http://www.lispworks.com/documentation/HyperSpec/Body/v_debugg.htm" title="*DEBUGGER-HOOK* (MGL-PAX:CLHS VARIABLE)"><code>*debugger-hook*</code></a>, <code>nil</code> if it was caught by its <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_error.htm" title="ERROR (MGL-PAX:CLHS NIL)"><code>error</code></a> handler.</li>
 </ul>
 
 <p><a id="x-28TRY-3A-2AGATHER-BACKTRACE-2A-20VARIABLE-29"></a>
@@ -2740,9 +2746,9 @@ than <code>max-diff-in-value</code>, then they are considered equal.</p>
 floats (ULP, unit in the last place) between them is less than
 <code>max-diff-in-ulp</code>, then they are considered equal.</p>
 If neither <code>x</code> nor <code>y</code> is a float, then the comparison is done with <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm" title="= (MGL-PAX:CLHS FUNCTION)"><code>=</code></a>.
-If one of them is a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>double-float</code></a>, then the other is converted to a
+If one of them is a <code>double-float</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>0</code></a> <a href="sbcl-manual.html#DOUBLE-FLOAT%20DREF:FOREIGN-TYPE" title="DOUBLE-FLOAT DREF:FOREIGN-TYPE"><code>1</code></a>), then the other is converted to a
 double float, and the comparison takes place in double-float space.
-Else, both are converted to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>single-float</code></a> and the comparison takes
+Else, both are converted to <code>single-float</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm" title="SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"><code>0</code></a> <a href="sbcl-manual.html#SINGLE-FLOAT%20DREF:FOREIGN-TYPE" title="SINGLE-FLOAT DREF:FOREIGN-TYPE"><code>1</code></a>) and the comparison takes
 place in single-float space.</li>
 </ul>
 
@@ -4185,7 +4191,12 @@ first nlx will not continue.</p>
 <li><p><a href="#TRY:MATCH-VALUES%20MGL-PAX:MACRO" title="TRY:MATCH-VALUES MGL-PAX:MACRO"><code>match-values</code></a> <em>(macro)</em> ↩ <em>d</em>: <a href="#TRY:@AUTOMATIC-CAPTURES%20MGL-PAX:SECTION" title="Automatic Captures">Automatic Captures</a>, <a href="#TRY:@IS%20MGL-PAX:SECTION" title="The `is` Macro">The <code>is</code> Macro</a>, <a href="#TRY:@TUTORIAL%20MGL-PAX:SECTION" title="Tutorial">Tutorial</a></p></li>
 <li><p><a href="#TRY:MISMATCH%25%20FUNCTION" title="TRY:MISMATCH% FUNCTION"><code>mismatch%</code></a> <em>(fn)</em></p></li>
 <li><p><a href="#TRY:N-RETRIES%20%28MGL-PAX:READER%20TRY:TRIAL%29" title="TRY:N-RETRIES (MGL-PAX:READER TRY:TRIAL)"><code>n-retries</code></a> <em>(reader trial)</em> ↩ <em>f</em>: <a href="#TRY:RETRY-TRIAL%20FUNCTION" title="TRY:RETRY-TRIAL FUNCTION"><code>retry-trial</code></a></p></li>
-<li><p><a href="#TRY:NESTED-CONDITION%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" title="TRY:NESTED-CONDITION (MGL-PAX:READER TRY:UNHANDLED-ERROR)"><code>nested-condition</code></a> <em>(reader unhandled-error)</em> ↩ <em>t</em>: <a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION"><code>unhandled-error</code></a></p></li>
+<li><p><a href="#TRY:NESTED-CONDITION%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" title="TRY:NESTED-CONDITION (MGL-PAX:READER TRY:UNHANDLED-ERROR)"><code>nested-condition</code></a> <em>(reader unhandled-error)</em></p>
+
+<ul>
+<li><p>↩ <em>f</em>: <a href="#TRY:DEBUGGER-INVOKED-P%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" title="TRY:DEBUGGER-INVOKED-P (MGL-PAX:READER TRY:UNHANDLED-ERROR)"><code>debugger-invoked-p</code></a></p></li>
+<li><p>↩ <em>t</em>: <a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION"><code>unhandled-error</code></a></p></li>
+</ul></li>
 <li><p><a href="#TRY:ON-VALUES%20MGL-PAX:MACRO" title="TRY:ON-VALUES MGL-PAX:MACRO"><code>on-values</code></a> <em>(macro)</em> ↩ <em>f</em>: <a href="#TRY:MATCH-VALUES%20MGL-PAX:MACRO" title="TRY:MATCH-VALUES MGL-PAX:MACRO"><code>match-values</code></a></p></li>
 <li><p><a href="#TRY:PASSEDP%20FUNCTION" title="TRY:PASSEDP FUNCTION"><code>passedp</code></a> <em>(fn)</em></p></li>
 <li><p><a href="#TRY:RECENT-TRIAL%20FUNCTION" title="TRY:RECENT-TRIAL FUNCTION"><code>recent-trial</code></a> <em>(fn)</em></p></li>
@@ -4342,7 +4353,12 @@ first nlx will not continue.</p>
 <li><p>↩ <em>v</em>: <a href="#TRY:*DEFER-DESCRIBE*%20VARIABLE" title="TRY:*DEFER-DESCRIBE* VARIABLE"><code>*defer-describe*</code></a>, <a href="#TRY:*TRY-DESCRIBE*%20VARIABLE" title="TRY:*TRY-DESCRIBE* VARIABLE"><code>*try-describe*</code></a></p></li>
 </ul></li>
 <li><p><a href="#TRY:*EVENT-PRINT-BINDINGS*%20VARIABLE" title="TRY:*EVENT-PRINT-BINDINGS* VARIABLE"><code>*event-print-bindings*</code></a> <em>(var)</em></p></li>
-<li><p><a href="#TRY:*GATHER-BACKTRACE*%20VARIABLE" title="TRY:*GATHER-BACKTRACE* VARIABLE"><code>*gather-backtrace*</code></a> <em>(var)</em> ↩ <em>v</em>: <a href="#TRY:*PRINT-BACKTRACE*%20VARIABLE" title="TRY:*PRINT-BACKTRACE* VARIABLE"><code>*print-backtrace*</code></a></p></li>
+<li><p><a href="#TRY:*GATHER-BACKTRACE*%20VARIABLE" title="TRY:*GATHER-BACKTRACE* VARIABLE"><code>*gather-backtrace*</code></a> <em>(var)</em></p>
+
+<ul>
+<li><p>↩ <em>f</em>: <a href="#TRY:BACKTRACE-OF%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29" title="TRY:BACKTRACE-OF (MGL-PAX:READER TRY:UNHANDLED-ERROR)"><code>backtrace-of</code></a></p></li>
+<li><p>↩ <em>v</em>: <a href="#TRY:*PRINT-BACKTRACE*%20VARIABLE" title="TRY:*PRINT-BACKTRACE* VARIABLE"><code>*print-backtrace*</code></a></p></li>
+</ul></li>
 <li><p><a href="#TRY:*IN-TIME-ELAPSED-SECONDS*%20VARIABLE" title="TRY:*IN-TIME-ELAPSED-SECONDS* VARIABLE"><code>*in-time-elapsed-seconds*</code></a> <em>(var)</em></p></li>
 <li><p><a href="#TRY:*IS-CAPTURES*%20VARIABLE" title="TRY:*IS-CAPTURES* VARIABLE"><code>*is-captures*</code></a> <em>(var)</em> ↩ <em>f</em>: <a href="#TRY:IS%20MGL-PAX:MACRO" title="TRY:IS MGL-PAX:MACRO"><code>is</code></a></p></li>
 <li><p><a href="#TRY:*IS-FORM*%20VARIABLE" title="TRY:*IS-FORM* VARIABLE"><code>*is-form*</code></a> <em>(var)</em></p></li>
@@ -4713,7 +4729,7 @@ first nlx will not continue.</p>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-06T15:53:04Z]</h6>
+<h6>[Generated 2026-12-06T17:53:56Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

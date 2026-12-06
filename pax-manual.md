@@ -1470,7 +1470,7 @@ case-sensitive. Examples:
 
 - `pri<TAB>` invokes the usual client completion.
 
-- `print <TAB>` (note the space) lists [`function`][a51f] and (`pax:clhs`
+- `print <TAB>` (note the space) lists `function`([`0`][a51f] [`1`][3824]) and (`pax:clhs`
   [`function`][aeb6]) as locatives.
 
 - `class dref:<TAB>` lists `dref:xref`([`0`][1538] [`1`][cda7]) and `dref:dref`([`0`][d930] [`1`][7e92]) (all the classes
@@ -2082,7 +2082,7 @@ After the name pattern, `string` may contain a
   with `print` in their names.
 
 - `array (or type (not class))` matches [`deftype`][7f9a]s and but not [`class`][1f37]es
-  with the string `array`([`0`][1f99] [`1`][cb94]) in their names.
+  with the string `array`([`0`][1f99] [`1`][cb94] [`2`][5ef5]) in their names.
 
 - &nbsp;`pax:section` (note the leading space) matches all PAX
   sections (`external-only` `nil` is necessary to see many of them).
@@ -2819,7 +2819,7 @@ This renders as `document`. Alternatively, the
     definition in the Lisp and in the HyperSpec.
 
     Locatives work as expected (see [`*document-link-code*`][d9ee]): `find-if`
-    links to [`find-if`][5884], `function` links to [`function`][a51f], and
+    links to [`find-if`][5884], `function` links to `function`([`0`][a51f] [`1`][3824]), and
     `[FUNCTION][type]` links to [`function`][119e].
 
     [Unspecific Autolink][e2a4]ing to `t` and `nil` is suppressed. If desired, use
@@ -5727,6 +5727,8 @@ they are presented.
 
 [3808]: http://www.lispworks.com/documentation/HyperSpec/Body/f_terpri.htm "FRESH-LINE (MGL-PAX:CLHS FUNCTION)"
 
+[3824]: sbcl-manual.md#FUNCTION%20DREF:FOREIGN-TYPE "FUNCTION DREF:FOREIGN-TYPE"
+
 [3831]: http://www.lispworks.com/documentation/HyperSpec/Body/v_sl_sls.htm "/// (MGL-PAX:CLHS VARIABLE)"
 
 [38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
@@ -5836,6 +5838,8 @@ they are presented.
 [5cd7]: #MGL-PAX:INCLUDE%20MGL-PAX:LOCATIVE "MGL-PAX:INCLUDE MGL-PAX:LOCATIVE"
 
 [5ed1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pkg.htm "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
+
+[5ef5]: sbcl-manual.md#ARRAY%20DREF:FOREIGN-TYPE "ARRAY DREF:FOREIGN-TYPE"
 
 [5fac]: #MGL-PAX:SECTION%20CLASS "MGL-PAX:SECTION CLASS"
 
