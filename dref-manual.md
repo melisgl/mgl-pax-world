@@ -193,14 +193,13 @@ Finally, existing definitions can be queried with [`definitions`][e196] and
 ==> (#<DREF ARGLIST* GENERIC-FUNCTION>
 -->  #<DREF ARGLIST* (METHOD (CLASS-DREF))>
 -->  #<DREF ARGLIST* (METHOD (COMPILER-MACRO-DREF))>
+-->  #<DREF ARGLIST* (METHOD (FOREIGN-TYPE-DREF))>
 -->  #<DREF ARGLIST* (METHOD (FUNCTION-DREF))>
 -->  #<DREF ARGLIST* (METHOD (LAMBDA-DREF))>
 -->  #<DREF ARGLIST* (METHOD (MACRO-DREF))>
 -->  #<DREF ARGLIST* (METHOD (METHOD-DREF))>
 -->  #<DREF ARGLIST* (METHOD (SETF-DREF))>
--->  #<DREF ARGLIST* (METHOD (TYPE-DREF))>
--->  #<DREF ARGLIST* (METHOD (FOREIGN-TYPE-DREF))>
--->  #<DREF ARGLIST* (METHOD (DREF))>
+-->  #<DREF ARGLIST* (METHOD (TYPE-DREF))> #<DREF ARGLIST* (METHOD (DREF))>
 -->  #<DREF ARGLIST* (METHOD (MGL-PAX::GO-DREF))>
 -->  #<DREF ARGLIST* (METHOD (T))>
 -->  #<DREF ARGLIST* (UNKNOWN
@@ -2963,6 +2962,20 @@ They are exported to make it possible to go beyond the
 
     [`dref-ext:dref-class`][25be] of [`class`][2060].
 
+<a id="x-28DREF-EXT-3ASTRUCTURE-DREF-20CLASS-29"></a>
+<a id="DREF-EXT:STRUCTURE-DREF%20CLASS"></a>
+
+- \[class\] **structure-dref** *[class-dref][b3a7]*
+
+    [`dref-ext:dref-class`][25be] of [`structure`][da65].
+
+<a id="x-28DREF-EXT-3AFOREIGN-TYPE-DREF-20CLASS-29"></a>
+<a id="DREF-EXT:FOREIGN-TYPE-DREF%20CLASS"></a>
+
+- \[class\] **foreign-type-dref** *[dref][d930]*
+
+    [`dref-ext:dref-class`][25be] of [`dref:foreign-type`][1b43].
+
 <a id="x-28DREF-EXT-3ADECLARATION-DREF-20CLASS-29"></a>
 <a id="DREF-EXT:DECLARATION-DREF%20CLASS"></a>
 
@@ -3209,6 +3222,8 @@ the details, see the Elisp function `slime-goto-source-location`.
 [19f6]: #DREF:SETF-FUNCTION%20MGL-PAX:LOCATIVE "DREF:SETF-FUNCTION MGL-PAX:LOCATIVE"
 
 [1a03]: #DREF:SETF-METHOD%20MGL-PAX:LOCATIVE "DREF:SETF-METHOD MGL-PAX:LOCATIVE"
+
+[1b43]: #DREF:FOREIGN-TYPE%20MGL-PAX:LOCATIVE "DREF:FOREIGN-TYPE MGL-PAX:LOCATIVE"
 
 [1d1d]: #DREF:@BASIC-LOCATIVE-TYPES%20MGL-PAX:SECTION "Basic Locative Types"
 

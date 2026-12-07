@@ -105,14 +105,13 @@ dref-apropos:
     ==> (#<DREF ARGLIST* GENERIC-FUNCTION>
     -->  #<DREF ARGLIST* (METHOD (CLASS-DREF))>
     -->  #<DREF ARGLIST* (METHOD (COMPILER-MACRO-DREF))>
+    -->  #<DREF ARGLIST* (METHOD (FOREIGN-TYPE-DREF))>
     -->  #<DREF ARGLIST* (METHOD (FUNCTION-DREF))>
     -->  #<DREF ARGLIST* (METHOD (LAMBDA-DREF))>
     -->  #<DREF ARGLIST* (METHOD (MACRO-DREF))>
     -->  #<DREF ARGLIST* (METHOD (METHOD-DREF))>
     -->  #<DREF ARGLIST* (METHOD (SETF-DREF))>
-    -->  #<DREF ARGLIST* (METHOD (TYPE-DREF))>
-    -->  #<DREF ARGLIST* (METHOD (FOREIGN-TYPE-DREF))>
-    -->  #<DREF ARGLIST* (METHOD (DREF))>
+    -->  #<DREF ARGLIST* (METHOD (TYPE-DREF))> #<DREF ARGLIST* (METHOD (DREF))>
     -->  #<DREF ARGLIST* (METHOD (MGL-PAX::GO-DREF))>
     -->  #<DREF ARGLIST* (METHOD (T))>
     -->  #<DREF ARGLIST* (UNKNOWN
@@ -2195,6 +2194,14 @@ for Types and Declarations
 - [class] class-dref type-dref
 
     dref-ext:dref-class of class.
+
+- [class] structure-dref class-dref
+
+    dref-ext:dref-class of structure.
+
+- [class] foreign-type-dref dref
+
+    dref-ext:dref-class of dref:foreign-type.
 
 - [class] declaration-dref dref
 
