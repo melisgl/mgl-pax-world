@@ -61,7 +61,8 @@
       (when (member :pdf formats)
         (delete-all "pdf"))))
   (time
-   (let ((pax:*document-downcase-uppercase-code* t))
+   (let ((pax:*document-downcase-uppercase-code* t)
+         (pax:*document-hyperspec-root* '(:metaspec "https://metaspec.dev/")))
      (handler-bind ((pax:transcription-error #'continue))
        (pax:update-pax-world :dir dir :formats formats
                              :update-css-p t :style :charter)))))
