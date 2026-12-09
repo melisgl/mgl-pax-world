@@ -363,7 +363,7 @@ PAX is built on top of the [DRef library][5225]. See <https://github.com/melisgl
 
 - \[system\] **"mgl-pax"**
 
-    - *Version:* 0.6
+    - *Version:* 0.6.1
 
     - *Description:* Documentation system, browser, generator. See the
     [PAX Manual][2415].
@@ -1208,8 +1208,8 @@ in the context of [Generating Documentation][2c93]).
     issue summaries in the Common Lisp HyperSpec. These have no source
     location so [`M-.`][cb15] will not work. What works is linking in
     documentation, including [Browsing Live Documentation][a595]. The generated
-    links are relative to [`*document-hyperspec-root*`][f585] and work even if
-    [`*document-link-to-hyperspec*`][875e] is `nil`. All matching is
+    links are relative to [`*document-hyperspec-root*`][f585]. Explicit `clhs` links
+    are not subject to [`*document-link-to-hyperspec*`][875e]. All matching is
     case-insensitive.
 
     - *definitions*: These are typically unnecessary as [`document`][432c] will
@@ -1220,22 +1220,36 @@ in the context of [Generating Documentation][2c93]).
       everything is linkable, so using the `clhs` link bypasses the page
       with the definition in the running Lisp.
 
-        - *unambiguous definition*: `[pprint][clhs]` ([pprint][6af6])
+        - *fully specified locative* links to the only definition in the
+           HyperSpec if any:
 
-        - *disambiguation page*: `[function][clhs]` ([function][aeb6])
+            `[FUNCTION][(clhs class)]` *renders as* [`function`][119e]
 
-        - *specific*: `[function][(clhs class)]` ([function][119e])
+        - *plain `clhs` locatives with exactly one matching definition* in
+           the HyperSpec link to that definition:
+
+            `[PPRINT][clhs]` *renders as* [`pprint`][6af6]
+
+        - *plain `clhs` locatives with 0 or more than 1 definition* in the
+           HyperSpec do not link:
+
+            `[FUNCTION][clhs]` *renders as* [`function`][aeb6]
+
+            This link is ambiguous because `function` names a [special
+            operator][81f7] and a [system
+            class][119e] among other things.
 
     - *glossary terms*:
 
-        - `[lambda list][(clhs glossary-term)]`
-          ([lambda list][98ff])
+        - `[lambda list][(clhs glossary-term)]` *renders as*
+          [lambda list][98ff]
 
     - *issues*:
 
-        - `[ISSUE:AREF-1D][clhs]` ([ISSUE:AREF-1D][63ef])
+        - `[ISSUE:AREF-1D][clhs]` *renders as* [ISSUE:AREF-1D][63ef]
 
-        - `[ISSUE:AREF-1D][(clhs section)]` ([ISSUE:AREF-1D][63ef])
+        - `[ISSUE:AREF-1D][(clhs section)]` *renders as*
+          [ISSUE:AREF-1D][63ef]
 
     - *issue summaries*: These render
        as ([SUMMARY:CHARACTER-PROPOSAL:2-6-5][935f]):
@@ -2840,12 +2854,17 @@ This renders as `document`. Alternatively, the
 
 - \[variable\] **\*document-hyperspec-root\*** *"http://www.lispworks.com/documentation/HyperSpec/"*
 
-    A URL to the Common Lisp HyperSpec.
-    The URL may not have a scheme, in which case `file` is assumed.
+    The URL to the Common Lisp HyperSpec or the Metaspec. The URL may
+    not have a scheme, in which case `file` is assumed.
+
+    In its full form, this is either `(:hyperspec <url>)` or `(:metaspec
+    <url>)`. If a string, then `:hyperspec` is assumed.
+
+    To use the Metaspec, set this to e.g. `(:metaspec "https://metaspec.dev/")`.
 
     The default value is the canonical location. When [invoked from
     Emacs][a595], the Elisp variable
-    `common-lisp-hyperspec-root` is in effect.
+    `mgl-pax-hyperspec-root` is in effect.
 
 <a id="x-28MGL-PAX-3A-40LINKING-TO-SECTIONS-20MGL-PAX-3ASECTION-29"></a>
 <a id="MGL-PAX:@LINKING-TO-SECTIONS%20MGL-PAX:SECTION"></a>
@@ -3000,7 +3019,10 @@ documented (and thus among the links).
 
 4. Non-[linkable][7eb5] definitions are removed.
 
-5. If the definitions include a [`generic-function`][5875], then
+5. If there is a definition with a non-[`setf`][d83a] locative, then all
+definitions with a [`setf`][d83a] locative are filtered out.
+
+6. If the definitions include a [`generic-function`][5875], then
 all definitions with `locative-type` [`method`][172e],
 [`accessor`][00d4], [`reader`][cc04] and [`writer`][e548] are
 removed to avoid linking to a possibly large number of methods.
@@ -5978,6 +6000,8 @@ they are presented.
 [8106]: #MGL-PAX:@M-.-MINIBUFFER-SYNTAX%20MGL-PAX:SECTION "`M-.` Minibuffer Syntax"
 
 [81b3]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhr.htm "\"2.4.8.18\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+
+[81f7]: http://www.lispworks.com/documentation/HyperSpec/Body/s_fn.htm "FUNCTION (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [8251]: #MGL-PAX:GLOSSARY-TERM%20CLASS "MGL-PAX:GLOSSARY-TERM CLASS"
 
