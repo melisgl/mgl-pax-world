@@ -124,7 +124,7 @@ by code for unused features (and their transitive dependencies).</p>
 <p>Users could load the relevant systems manually when they need them,
 but that would be quite disruptive and they would need to remember
 what system to load. Also, code whose dependencies may not be loaded
-needs to jump through hoops (e.g. <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a> + <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_intern.htm" title="INTERN (MGL-PAX:CLHS FUNCTION)"><code>intern</code></a>) or rely on
+needs to jump through hoops (e.g. <a href="https://metaspec.dev/f_funcall.html" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a> + <a href="https://metaspec.dev/f_intern.html" title="INTERN (MGL-PAX:CLHS FUNCTION)"><code>intern</code></a>) or rely on
 forward declarations. Autoload takes care of these issues: you can
 factor out code that isn't always necessary into some
 sub-asdf-system along with its dependencies. This removes the
@@ -239,7 +239,7 @@ in deployment):</p>
   binding even in the presence of local bindings.</p></li>
 <li><p>Multiple <a href="#AUTOLOAD:@PACKAGES%20MGL-PAX:SECTION" title="Packages">Packages</a> can have their final states and
   interdependencies reconstructed before loading their systems even
-  if they were mutated by operations like <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_import.htm" title="IMPORT (MGL-PAX:CLHS FUNCTION)"><code>import</code></a> and <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_export.htm" title="EXPORT (MGL-PAX:CLHS FUNCTION)"><code>export</code></a>.</p></li>
+  if they were mutated by operations like <a href="https://metaspec.dev/f_import.html" title="IMPORT (MGL-PAX:CLHS FUNCTION)"><code>import</code></a> and <a href="https://metaspec.dev/f_export.html" title="EXPORT (MGL-PAX:CLHS FUNCTION)"><code>export</code></a>.</p></li>
 </ul>
 
 <p><a id="x-28AUTOLOAD-3A-40BASICS-20MGL-PAX-3ASECTION-29"></a>
@@ -267,7 +267,7 @@ or may not <a href="#AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX:SECTION" title="Loading
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/autoload/blob/f81f44fcde569ab202052c09a8ccaab308ae66ed/src/autoload.lisp#L26" title="View definition">[glossary-term]</a></span> <span class="dref-name"> <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" >autodef</a></span></span></span></p>
 An autodef (e.g. <code>(defun/auto name ...)</code>) performs the job of its
-plain counterpart (<a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>). In addition, it marks the definition (of
+plain counterpart (<a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>). In addition, it marks the definition (of
 <code>name</code> as a function) for <a href="#AUTOLOAD:@AUTOMATIC-LOADDEFS%20MGL-PAX:SECTION" title="Automatically Generating Loaddefs">Automatically Generating Loaddefs</a> and, at the time of the
 first such autodef, it signals an <a href="#AUTOLOAD:AUTOLOAD-WARNING%20CONDITION" title="AUTOLOAD:AUTOLOAD-WARNING CONDITION"><code>autoload-warning</code></a> if <code>name</code> has not
 been declared as a <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a> (has never been <a href="#AUTOLOAD:LOADDEF-FUNCTION-P%20FUNCTION" title="AUTOLOAD:LOADDEF-FUNCTION-P FUNCTION"><code>loaddef-function-p</code></a>). See
@@ -287,13 +287,13 @@ dependencies (which may be declared in <a href="#AUTOLOAD:SYSTEM-AUTO-DEPENDS-ON
 to be circular. The rules for loading are as follows.</p>
 
 <ol>
-<li><p>It is an <a href="#AUTOLOAD:AUTOLOAD-ERROR%20CONDITION" title="AUTOLOAD:AUTOLOAD-ERROR CONDITION"><code>autoload-error</code></a> if loading is triggered during <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile
-   time</a> or during a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_load.htm" title="LOAD (MGL-PAX:CLHS FUNCTION)"><code>load</code></a> of either a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#source_file" title="&quot;source file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">source file</a> or a
-   <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compiled_file" title="&quot;compiled file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compiled file</a>. This is to prevent infinite autoload
+<li><p>It is an <a href="#AUTOLOAD:AUTOLOAD-ERROR%20CONDITION" title="AUTOLOAD:AUTOLOAD-ERROR CONDITION"><code>autoload-error</code></a> if loading is triggered during <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile
+   time</a> or during a <a href="https://metaspec.dev/f_load.html" title="LOAD (MGL-PAX:CLHS FUNCTION)"><code>load</code></a> of either a <a href="https://metaspec.dev/chap-26.html#gl_s.htm#source_file" title="&quot;source file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">source file</a> or a
+   <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compiled_file" title="&quot;compiled file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compiled file</a>. This is to prevent infinite autoload
    recursion.</p></li>
 <li><p>It is an <code>autoload-error</code> if the system does not exist.</p></li>
 <li><p>The system is loaded under <a href="sbcl-manual.html#WITH-COMPILATION-UNIT%20MGL-PAX:MACRO" title="WITH-COMPILATION-UNIT MGL-PAX:MACRO"><code>with-compilation-unit</code></a> <code>:override</code> <code>t</code> and
-   <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_w_std_.htm" title="WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>with-standard-io-syntax</code></a> but with <a href="http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_rda.htm" title="*PRINT-READABLY* (MGL-PAX:CLHS VARIABLE)"><code>*print-readably*</code></a> <code>nil</code>. Other
+   <a href="https://metaspec.dev/m_with-standard-io-syntax.html" title="WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>with-standard-io-syntax</code></a> but with <a href="https://metaspec.dev/v_stprint-readablyst.html" title="*PRINT-READABLY* (MGL-PAX:CLHS VARIABLE)"><code>*print-readably*</code></a> <code>nil</code>. Other
    non-portable measures may be taken to standardize the dynamic
    environment. Errors signalled during the load are not handled or
    resignalled by the Autoload library.</p></li>
@@ -314,7 +314,7 @@ to be circular. The rules for loading are as follows.</p>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/autoload/blob/f81f44fcde569ab202052c09a8ccaab308ae66ed/src/autoload.lisp#L197" title="View definition">[condition]</a></span> <span class="dref-name"> <a href="#AUTOLOAD:AUTOLOAD-ERROR%20CONDITION" >autoload-error</a></span></span> <span class="arglist">
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm" title="ERROR (MGL-PAX:CLHS CONDITION)">error</a></span></span></p>
+<a href="https://metaspec.dev/t_error.html" title="ERROR (MGL-PAX:CLHS CONDITION)">error</a></span></span></p>
 Signalled for some failures during <a href="#AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX:SECTION" title="Loading Systems">Loading Systems</a>.</li>
 </ul>
 
@@ -323,7 +323,7 @@ Signalled for some failures during <a href="#AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/autoload/blob/f81f44fcde569ab202052c09a8ccaab308ae66ed/src/autoload.lisp#L181" title="View definition">[condition]</a></span> <span class="dref-name"> <a href="#AUTOLOAD:AUTOLOAD-WARNING%20CONDITION" >autoload-warning</a></span></span> <span class="arglist">
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_wa.htm" title="SIMPLE-WARNING (MGL-PAX:CLHS CONDITION)">simple-warning</a></span></span></p>
+<a href="https://metaspec.dev/t_simple-warning.html" title="SIMPLE-WARNING (MGL-PAX:CLHS CONDITION)">simple-warning</a></span></span></p>
 See <a href="#AUTOLOAD:AUTOLOAD%20MGL-PAX:MACRO" title="AUTOLOAD:AUTOLOAD MGL-PAX:MACRO"><code>autoload</code></a>, <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a> and <a href="#AUTOLOAD:SYSTEM-AUTO-DEPENDS-ON%20%28MGL-PAX:READER%20AUTOLOAD:AUTOLOAD-SYSTEM%29" title="AUTOLOAD:SYSTEM-AUTO-DEPENDS-ON (MGL-PAX:READER AUTOLOAD:AUTOLOAD-SYSTEM)"><code>:auto-depends-on</code></a> for
 when this is signalled.</li>
 </ul>
@@ -345,19 +345,19 @@ name system-name &amp;key arglist docstring</span></span></p>
 <p><em>This is the <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a> for <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a> <a href="#AUTOLOAD:DEFUN%2FAUTO%20MGL-PAX:MACRO" title="AUTOLOAD:DEFUN/AUTO MGL-PAX:MACRO"><code>defun/auto</code></a>.</em></p>
 
 <p>Define a function stub with <code>name</code> and return <code>name</code>. The arguments are
-not evaluated. If <code>name</code> has an <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_fdefin.htm" title="FDEFINITION (MGL-PAX:CLHS FUNCTION)"><code>fdefinition</code></a> and it is not
+not evaluated. If <code>name</code> has an <a href="https://metaspec.dev/f_fdefinition.html" title="FDEFINITION (MGL-PAX:CLHS FUNCTION)"><code>fdefinition</code></a> and it is not
 <a href="#AUTOLOAD:LOADDEF-FUNCTION-P%20FUNCTION" title="AUTOLOAD:LOADDEF-FUNCTION-P FUNCTION"><code>loaddef-function-p</code></a>, then this does nothing and returns <code>nil</code>.</p>
 
-<p>The stub first <a href="#AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX:SECTION" title="Loading Systems">loads</a> <code>system-name</code>, then it <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_apply.htm" title="APPLY (MGL-PAX:CLHS FUNCTION)"><code>apply</code></a>s
+<p>The stub first <a href="#AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX:SECTION" title="Loading Systems">loads</a> <code>system-name</code>, then it <a href="https://metaspec.dev/f_apply.html" title="APPLY (MGL-PAX:CLHS FUNCTION)"><code>apply</code></a>s
 the function <code>name</code> to the arguments originally provided to the stub.</p>
 
-<p>The stub is not defined at <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a>, which matches the
-required semantics of <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>. <code>name</code> is <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_declai.htm" title="DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>declaim</code></a>ed with <a href="http://www.lispworks.com/documentation/HyperSpec/Body/d_ftype.htm" title="FTYPE (MGL-PAX:CLHS DECLARATION)"><code>ftype</code></a>
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_fn.htm" title="FUNCTION (MGL-PAX:CLHS CLASS)"><code>function</code></a> and <a href="http://www.lispworks.com/documentation/HyperSpec/Body/d_inline.htm" title="NOTINLINE (MGL-PAX:CLHS DECLARATION)"><code>notinline</code></a>.</p>
+<p>The stub is not defined at <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a>, which matches the
+required semantics of <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>. <code>name</code> is <a href="https://metaspec.dev/m_declaim.html" title="DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>declaim</code></a>ed with <a href="https://metaspec.dev/d_ftype.html" title="FTYPE (MGL-PAX:CLHS DECLARATION)"><code>ftype</code></a>
+<a href="https://metaspec.dev/t_function.html" title="FUNCTION (MGL-PAX:CLHS CLASS)"><code>function</code></a> and <a href="https://metaspec.dev/d_inline.html" title="NOTINLINE (MGL-PAX:CLHS DECLARATION)"><code>notinline</code></a>.</p>
 
 <ul>
 <li><p>If specified, <code>arglist</code> is what introspective facilities should show
-  for the stub (which has a simple <a href="http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm" title="&quot;3.4.1&quot; (MGL-PAX:CLHS MGL-PAX:SECTION)"><code>&amp;rest</code></a> arglist in reality). For
+  for the stub (which has a simple <a href="https://metaspec.dev/chap-3.html#sec_3_4_1" title="&quot;3.4.1&quot; (MGL-PAX:CLHS MGL-PAX:SECTION)"><code>&amp;rest</code></a> arglist in reality). For
   example, <code>arglist</code> will be shown by <a href="https://slime.common-lisp.dev/doc/html/slime_002dautodoc_002dmode.html#slime_002dautodoc_002dmode" title="SLIME autodoc">SLIME autodoc</a> and returned by
   <a href="dref-manual.html#DREF:ARGLIST%20FUNCTION" title="DREF:ARGLIST FUNCTION"><code>dref:arglist</code></a> if modifying this metadata is supported by the
   platform (currently only SBCL).</p>
@@ -381,8 +381,8 @@ not among those declared in <a href="#AUTOLOAD:SYSTEM-AUTO-DEPENDS-ON%20%28MGL-P
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/autoload/blob/f81f44fcde569ab202052c09a8ccaab308ae66ed/src/autoload.lisp#L335" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#AUTOLOAD:LOADDEF-FUNCTION-P%20FUNCTION" >loaddef-function-p</a></span></span> <span class="arglist">
 name</span></span></p>
 See if an <a href="#AUTOLOAD:AUTOLOAD%20MGL-PAX:MACRO" title="AUTOLOAD:AUTOLOAD MGL-PAX:MACRO"><code>autoload</code></a> for <code>name</code> was established, and since then it has
-not been redefined (e.g. with <a href="#AUTOLOAD:DEFUN%2FAUTO%20MGL-PAX:MACRO" title="AUTOLOAD:DEFUN/AUTO MGL-PAX:MACRO"><code>defun/auto</code></a>, <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>) or made
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_fmakun.htm" title="FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"><code>fmakunbound</code></a>.</li>
+not been redefined (e.g. with <a href="#AUTOLOAD:DEFUN%2FAUTO%20MGL-PAX:MACRO" title="AUTOLOAD:DEFUN/AUTO MGL-PAX:MACRO"><code>defun/auto</code></a>, <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>) or made
+<a href="https://metaspec.dev/f_fmakunbound.html" title="FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"><code>fmakunbound</code></a>.</li>
 </ul>
 
 <p><a id="x-28AUTOLOAD-3ADEFUN-2FAUTO-20MGL-PAX-3AMACRO-29"></a>
@@ -394,7 +394,7 @@ name lambda-list &amp;body body</span></span></p>
 
 <p><em>This is the <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a> for the <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a> <a href="#AUTOLOAD:AUTOLOAD%20MGL-PAX:MACRO" title="AUTOLOAD:AUTOLOAD MGL-PAX:MACRO"><code>autoload</code></a>.</em></p>
 
-<p>Like <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>, but also silence redefinition warnings. <code>name</code> may be of
+<p>Like <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>, but also silence redefinition warnings. <code>name</code> may be of
 the form <code>(definer name)</code>. In that case, instead of <code>defun</code>, <code>definer</code>
 is used to establish the underlying function binding.</p>
 <strong>Loaddef:</strong> The corresponding <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a> is an <code>autoload</code> form.
@@ -424,15 +424,15 @@ A shorthand for <code>(</code> <a href="#AUTOLOAD:DEFUN%2FAUTO%20MGL-PAX:MACRO" 
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/autoload/blob/f81f44fcde569ab202052c09a8ccaab308ae66ed/src/autoload.lisp#L417" title="View definition">[macro]</a></span> <span class="dref-name"> <a href="#AUTOLOAD:AUTOLOAD-CLASS%20MGL-PAX:MACRO" >autoload-class</a></span></span> <span class="arglist">
-class-name system-name &amp;key docstring (metaclass '<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_std_cl.htm" title="STANDARD-CLASS (MGL-PAX:CLHS CLASS)">standard-class</a>)</span></span></p>
+class-name system-name &amp;key docstring (metaclass '<a href="https://metaspec.dev/t_standard-class.html" title="STANDARD-CLASS (MGL-PAX:CLHS CLASS)">standard-class</a>)</span></span></p>
 
 <p><em>This is the <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a> for <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a> <a href="#AUTOLOAD:DEFCLASS%2FAUTO%20MGL-PAX:MACRO" title="AUTOLOAD:DEFCLASS/AUTO MGL-PAX:MACRO"><code>defclass/auto</code></a>.</em></p>
 
 <p>Define a dummy class with <code>class-name</code> and arrange for <code>system-name</code> to
 be <a href="#AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX:SECTION" title="Loading Systems">loaded</a> when the class or any of its
-subclasses are <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ins.htm" title="MAKE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)">instantiated</a>. Returns the
+subclasses are <a href="https://metaspec.dev/f_make-instance.html" title="MAKE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)">instantiated</a>. Returns the
 class object. The arguments are not evaluated. If <code>class-name</code>
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_find_c.htm" title="FIND-CLASS (MGL-PAX:CLHS FUNCTION)">denotes</a> a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_class.htm" title="CLASS (MGL-PAX:CLHS CLASS)"><code>class</code></a> and it is not <a href="#AUTOLOAD:LOADDEF-CLASS-P%20FUNCTION" title="AUTOLOAD:LOADDEF-CLASS-P FUNCTION"><code>loaddef-class-p</code></a>,
+<a href="https://metaspec.dev/f_find-class.html" title="FIND-CLASS (MGL-PAX:CLHS FUNCTION)">denotes</a> a <a href="https://metaspec.dev/t_class.html" title="CLASS (MGL-PAX:CLHS CLASS)"><code>class</code></a> and it is not <a href="#AUTOLOAD:LOADDEF-CLASS-P%20FUNCTION" title="AUTOLOAD:LOADDEF-CLASS-P FUNCTION"><code>loaddef-class-p</code></a>,
 then it does nothing and returns <code>nil</code>.</p>
 
 <p>When <code>autoload-class</code> is macroexpanded during the compilation or
@@ -444,7 +444,7 @@ loading of an <a href="#AUTOLOAD:AUTOLOAD-SYSTEM%20CLASS" title="AUTOLOAD:AUTOLO
   a generic docstring that says what system it autoloads will be
   used.</p></li>
 <li><p><code>metaclass</code> is the metaclass of the autoloaded definition. It must
-  be a symbol denoting <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_std_cl.htm" title="STANDARD-CLASS (MGL-PAX:CLHS CLASS)"><code>standard-class</code></a> or a subclass of it. The dummy
+  be a symbol denoting <a href="https://metaspec.dev/t_standard-class.html" title="STANDARD-CLASS (MGL-PAX:CLHS CLASS)"><code>standard-class</code></a> or a subclass of it. The dummy
   class is defined with this metaclass to make redefinition with the
   autoloaded class possible.</p>
 
@@ -454,14 +454,14 @@ from standard classes. In MOP terms,
 an instance of <code>metaclass</code> and an instance of <code>standard-class</code>.</p></li>
 </ul>
 
-<p>The dummy class is also defined at <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a> to
-approximate the semantics of <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defcla.htm" title="DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defclass</code></a>. It has <code>metaclass</code> with a
+<p>The dummy class is also defined at <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a> to
+approximate the semantics of <a href="https://metaspec.dev/m_defclass.html" title="DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defclass</code></a>. It has <code>metaclass</code> with a
 single superclass and no slots. These are visible through
 introspection (e.g. via <code>closer-mop:class-direct-superclasses</code>), which
 does not trigger autoloading.</p>
 
 <blockquote>
-<p><em>Note</em>: <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_init_i.htm" title="INITIALIZE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"><code>initialize-instance</code></a> <code>:around</code> methods specialized on a
+<p><em>Note</em>: <a href="https://metaspec.dev/f_initialize-instance.html" title="INITIALIZE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"><code>initialize-instance</code></a> <code>:around</code> methods specialized on a
 subclass of <code>class-name</code> may run twice in the context of the
 <code>make-instance</code> that triggers autoloading.</p>
 </blockquote></li>
@@ -474,7 +474,7 @@ subclass of <code>class-name</code> may run twice in the context of the
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/autoload/blob/f81f44fcde569ab202052c09a8ccaab308ae66ed/src/autoload.lisp#L508" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#AUTOLOAD:LOADDEF-CLASS-P%20FUNCTION" >loaddef-class-p</a></span></span> <span class="arglist">
 name</span></span></p>
 See if an <a href="#AUTOLOAD:AUTOLOAD-CLASS%20MGL-PAX:MACRO" title="AUTOLOAD:AUTOLOAD-CLASS MGL-PAX:MACRO"><code>autoload-class</code></a> for <code>name</code> was established, and since then
-it has not been redefined (e.g. with <a href="#AUTOLOAD:DEFCLASS%2FAUTO%20MGL-PAX:MACRO" title="AUTOLOAD:DEFCLASS/AUTO MGL-PAX:MACRO"><code>defclass/auto</code></a>, <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defcla.htm" title="DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defclass</code></a>) or
+it has not been redefined (e.g. with <a href="#AUTOLOAD:DEFCLASS%2FAUTO%20MGL-PAX:MACRO" title="AUTOLOAD:DEFCLASS/AUTO MGL-PAX:MACRO"><code>defclass/auto</code></a>, <a href="https://metaspec.dev/m_defclass.html" title="DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defclass</code></a>) or
 deleted (with <code>(setf (find-class ...) nil)</code>). Subclasses do not
 inherit this property.</li>
 </ul>
@@ -488,7 +488,7 @@ name direct-superclasses direct-slots &amp;rest options</span></span></p>
 
 <p><em>This is the <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a> for the <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a> <a href="#AUTOLOAD:AUTOLOAD-CLASS%20MGL-PAX:MACRO" title="AUTOLOAD:AUTOLOAD-CLASS MGL-PAX:MACRO"><code>autoload-class</code></a>.</em></p>
 
-<p>Like <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defcla.htm" title="DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defclass</code></a>. <code>name</code> may be of the form <code>(definer name)</code>. In that
+<p>Like <a href="https://metaspec.dev/m_defclass.html" title="DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defclass</code></a>. <code>name</code> may be of the form <code>(definer name)</code>. In that
 case, instead of <code>defclass</code>, <code>definer</code> is used to establish the
 underlying class definition.</p>
 <strong>Loaddef:</strong> The corresponding <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a> is an <code>autoload-class</code> form.
@@ -523,7 +523,7 @@ var &amp;optional val doc</span></span></p>
 
 <p><em>This is an <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a> with no public <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a>. See below.</em></p>
 
-<p>Unlike <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defpar.htm" title="DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defvar</code></a>, this works with the <em>global</em> binding on Lisps that
+<p>Unlike <a href="https://metaspec.dev/m_defparameter.html" title="DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defvar</code></a>, this works with the <em>global</em> binding on Lisps that
 support it (currently Allegro, CCL, ECL, SBCL). This is to handle
 the case when a system that uses <code>defvar</code> with a default value is
 autoloaded while that variable is locally bound:</p>
@@ -542,7 +542,7 @@ the variable special and maybe sets its initial value and docstring.
 If the initial value form in <code>defvar/auto</code> is detected as a simple
 constant form, then it is evaluated and its value is assigned to the
 variable as in <code>defvar</code>. Simple constant forms are strings, numbers,
-characters, keywords, constants in the CL package, and <a href="http://www.lispworks.com/documentation/HyperSpec/Body/s_quote.htm" title="QUOTE (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>quote</code></a>d nested
+characters, keywords, constants in the CL package, and <a href="https://metaspec.dev/s_quote.html" title="QUOTE (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>quote</code></a>d nested
 lists containing any of the previous or any symbol from the <code>cl</code>
 package and other packages for which loaddefs have been generated in
 the same <a href="#AUTOLOAD:EXTRACT-LOADDEFS%20FUNCTION" title="AUTOLOAD:EXTRACT-LOADDEFS FUNCTION"><code>extract-loaddefs</code></a> call (see <a href="#AUTOLOAD:DEFPACKAGE%2FAUTO%20MGL-PAX:MACRO" title="AUTOLOAD:DEFPACKAGE/AUTO MGL-PAX:MACRO"><code>defpackage/auto</code></a>)).</p>
@@ -578,11 +578,11 @@ name &amp;rest options</span></span></p>
 
 <p><em>This is an <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a> with no public <a href="#AUTOLOAD:@LOADDEF%20MGL-PAX:GLOSSARY-TERM" title="loaddef">loaddef</a>. See below.</em></p>
 
-<p>Unlike <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defpkg.htm" title="DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defpackage</code></a>, if the package is already defined,
+<p>Unlike <a href="https://metaspec.dev/m_defpackage.html" title="DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defpackage</code></a>, if the package is already defined,
 <code>defpackage/auto</code> extends it additively. The additivity means that
 instead of replacing the package definition or signalling errors on
 redefinition, it expands into individual package-altering operations
-such as <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_shadow.htm" title="SHADOW (MGL-PAX:CLHS FUNCTION)"><code>shadow</code></a>, <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_use_pk.htm" title="USE-PACKAGE (MGL-PAX:CLHS FUNCTION)"><code>use-package</code></a> and <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_export.htm" title="EXPORT (MGL-PAX:CLHS FUNCTION)"><code>export</code></a>. This allows the package
+such as <a href="https://metaspec.dev/f_shadow.html" title="SHADOW (MGL-PAX:CLHS FUNCTION)"><code>shadow</code></a>, <a href="https://metaspec.dev/f_use-package.html" title="USE-PACKAGE (MGL-PAX:CLHS FUNCTION)"><code>use-package</code></a> and <a href="https://metaspec.dev/f_export.html" title="EXPORT (MGL-PAX:CLHS FUNCTION)"><code>export</code></a>. This allows the package
 state to be built incrementally, but it also means that
 the <code>(definer name)</code> syntax cannot be supported. <code>defpackage/auto</code> is
 idempotent.</p>
@@ -608,10 +608,10 @@ following ways.</p>
   modifications after the <code>defpackage/auto</code> definition (e.g. by
   additional <code>export</code>s) are reflected in the loaddef.</p></li>
 <li><p>To handle circular dependencies, the loaddefs of all <a href="#AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM" title="autodef">autodef</a>
-  packages and those passed in the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_pkg.htm" title="PACKAGE (MGL-PAX:CLHS CLASS)"><code>packages</code></a> argument to
+  packages and those passed in the <a href="https://metaspec.dev/t_package.html" title="PACKAGE (MGL-PAX:CLHS CLASS)"><code>packages</code></a> argument to
   <a href="#AUTOLOAD:EXTRACT-LOADDEFS%20FUNCTION" title="AUTOLOAD:EXTRACT-LOADDEFS FUNCTION"><code>extract-loaddefs</code></a> are generated in an interleaved manner. First,
   all packages are created, then their state is reconstructed in
-  phases following <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_defpkg.htm" title="DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defpackage</code></a>.</p></li>
+  phases following <a href="https://metaspec.dev/m_defpackage.html" title="DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defpackage</code></a>.</p></li>
 <li><p>Any reference to non-existent packages (e.g. in <code>:use</code>) or symbols
   in non-existent packages (e.g. <code>:import-from</code>) is silently skipped
   when the loaddef is evaluated.</p></li>
@@ -718,7 +718,7 @@ list of the form</p>
 <ul>
 <li><p><code>loaddefs-file</code> designates the pathname where <a href="#AUTOLOAD:RECORD-LOADDEFS%20FUNCTION" title="AUTOLOAD:RECORD-LOADDEFS FUNCTION"><code>record-loaddefs</code></a> writes the <a href="#AUTOLOAD:EXTRACT-LOADDEFS%20FUNCTION" title="AUTOLOAD:EXTRACT-LOADDEFS FUNCTION">extracted loaddefs</a>.
   The pathname is relative to <code>asdf:system-source-directory</code> of
-  <code>system</code> and is <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_open.htm" title="OPEN (MGL-PAX:CLHS FUNCTION)"><code>open</code></a>ed with <code>:if-exists</code> <code>:supersede</code>.</p></li>
+  <code>system</code> and is <a href="https://metaspec.dev/f_open.html" title="OPEN (MGL-PAX:CLHS FUNCTION)"><code>open</code></a>ed with <code>:if-exists</code> <code>:supersede</code>.</p></li>
 <li><p><code>process-arglist</code>, <code>process-docstring</code> and <code>packages</code>
   are passed on by <code>record-loaddefs</code> to <code>extract-loaddefs</code>.</p></li>
 <li><p>If <code>test</code>, then <a href="#AUTOLOAD:CHECK-LOADDEFS%20FUNCTION" title="AUTOLOAD:CHECK-LOADDEFS FUNCTION"><code>check-loaddefs</code></a> is run by <code>asdf:test-system</code>.</p></li>
@@ -810,7 +810,7 @@ must be written manually.</li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/autoload/blob/f81f44fcde569ab202052c09a8ccaab308ae66ed/src/autoload.lisp#L1326" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#AUTOLOAD:WRITE-LOADDEFS%20FUNCTION" >write-loaddefs</a></span></span> <span class="arglist">
 loaddefs stream</span></span></p>
-Write <code>loaddefs</code> to <code>stream</code> so they can be <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_load.htm" title="LOAD (MGL-PAX:CLHS FUNCTION)"><code>load</code></a>ed or included in an
+Write <code>loaddefs</code> to <code>stream</code> so they can be <a href="https://metaspec.dev/f_load.html" title="LOAD (MGL-PAX:CLHS FUNCTION)"><code>load</code></a>ed or included in an
 <code>asdf:defsystem</code>.</li>
 </ul>
 
@@ -830,7 +830,7 @@ occur that go away once the generated loaddefs are in place. The
 easiest way to trigger this is to call <code>record-loaddefs</code> before these
 dependencies have been loaded. In this case, temporarily emptying
 the loaddefs file and fixing these warnings is recommended.</p>
-<code>record-loaddefs</code> may also be used as a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#condition_handler" title="&quot;condition handler&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">condition handler</a>, in
+<code>record-loaddefs</code> may also be used as a <a href="https://metaspec.dev/chap-26.html#gl_c.htm#condition_handler" title="&quot;condition handler&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">condition handler</a>, in
 which case it invokes the <a href="#AUTOLOAD:RECORD-LOADDEFS%20RESTART" title="AUTOLOAD:RECORD-LOADDEFS RESTART"><code>record-loaddefs</code></a> restart.</li>
 </ul>
 
@@ -1070,7 +1070,7 @@ restart.</li>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-09T15:53:08Z]</h6>
+<h6>[Generated 2026-12-09T16:52:59Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

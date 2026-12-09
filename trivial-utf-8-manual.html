@@ -52,7 +52,7 @@
 
 <p>Trivial UTF-8 is a small library for doing UTF-8-based in- and
 output on a Lisp implementation that already supports Unicode -
-meaning <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_char_c.htm" title="CHAR-CODE (MGL-PAX:CLHS FUNCTION)"><code>char-code</code></a> and <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_code_c.htm" title="CODE-CHAR (MGL-PAX:CLHS FUNCTION)"><code>code-char</code></a> deal with Unicode character codes.</p>
+meaning <a href="https://metaspec.dev/f_char-code.html" title="CHAR-CODE (MGL-PAX:CLHS FUNCTION)"><code>char-code</code></a> and <a href="https://metaspec.dev/f_code-char.html" title="CODE-CHAR (MGL-PAX:CLHS FUNCTION)"><code>code-char</code></a> deal with Unicode character codes.</p>
 
 <p>The rationale for the existence of this library is that while
 Unicode-enabled implementations usually do provide some kind of
@@ -136,10 +136,10 @@ encoding starts with <code>byte</code>. May signal <a href="#TRIVIAL-UTF-8:UTF-8
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://gitlab.common-lisp.net/trivial-utf-8/trivial-utf-8/-/blob/a017cfabbbec69e06c68ae5655fac50e4dc921cb/trivial-utf-8.lisp#L194" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#TRIVIAL-UTF-8:UTF-8-BYTES-TO-STRING%20FUNCTION" >utf-8-bytes-to-string</a></span></span> <span class="arglist">
-bytes &amp;key (start 0) (end (<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_length.htm" title="LENGTH (MGL-PAX:CLHS FUNCTION)">length</a> <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_by_by.htm" title="BYTE (MGL-PAX:CLHS FUNCTION)">bytes</a>))</span></span></p>
+bytes &amp;key (start 0) (end (<a href="https://metaspec.dev/f_length.html" title="LENGTH (MGL-PAX:CLHS FUNCTION)">length</a> <a href="https://metaspec.dev/f_byte.html" title="BYTE (MGL-PAX:CLHS FUNCTION)">bytes</a>))</span></span></p>
 Convert the <code>start</code>, <code>end</code> subsequence of the array of <code>bytes</code> containing
-UTF-8 encoded characters to a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_string.htm" title="STRING (MGL-PAX:CLHS CLASS)"><code>string</code></a>. The element type of
-<code>bytes</code> may be anything as long as it can be <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_coerce.htm" title="COERCE (MGL-PAX:CLHS FUNCTION)"><code>coerce</code></a>d into
+UTF-8 encoded characters to a <a href="https://metaspec.dev/t_string.html" title="STRING (MGL-PAX:CLHS CLASS)"><code>string</code></a>. The element type of
+<code>bytes</code> may be anything as long as it can be <a href="https://metaspec.dev/f_coerce.html" title="COERCE (MGL-PAX:CLHS FUNCTION)"><code>coerce</code></a>d into
 an <code>(unsigned-bytes 8)</code> array. May signal <a href="#TRIVIAL-UTF-8:UTF-8-DECODING-ERROR%20CONDITION" title="TRIVIAL-UTF-8:UTF-8-DECODING-ERROR CONDITION"><code>utf-8-decoding-error</code></a>.</li>
 </ul>
 
@@ -152,7 +152,7 @@ input &amp;key null-terminated stop-at-eof (char-length -1) (byte-length -1)</sp
 Read UTF-8 encoded data from <code>input</code>, a byte stream, and construct a
 string with the characters found. When <code>null-terminated</code> is given,
 stop reading at a null character. If <code>stop-at-eof</code>, then stop at
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/e_end_of.htm" title="END-OF-FILE (MGL-PAX:CLHS CONDITION)"><code>end-of-file</code></a> without raising an error. The <code>char-length</code> and
+<a href="https://metaspec.dev/t_end-of-file.html" title="END-OF-FILE (MGL-PAX:CLHS CONDITION)"><code>end-of-file</code></a> without raising an error. The <code>char-length</code> and
 <code>byte-length</code> parameters can be used to specify the max amount of
 characters or bytes to read, where -1 means no limit. May signal
 <a href="#TRIVIAL-UTF-8:UTF-8-DECODING-ERROR%20CONDITION" title="TRIVIAL-UTF-8:UTF-8-DECODING-ERROR CONDITION"><code>utf-8-decoding-error</code></a>.</li>
@@ -173,7 +173,7 @@ Write <code>string</code> to <code>byte-stream</code>, encoding it as UTF-8. If
 
 <ul>
 <li><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://gitlab.common-lisp.net/trivial-utf-8/trivial-utf-8/-/blob/a017cfabbbec69e06c68ae5655fac50e4dc921cb/trivial-utf-8.lisp#L122" title="View definition">[condition]</a></span> <span class="dref-name"> <a href="#TRIVIAL-UTF-8:UTF-8-DECODING-ERROR%20CONDITION" >utf-8-decoding-error</a></span></span> <span class="arglist">
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_er.htm" title="SIMPLE-ERROR (MGL-PAX:CLHS CONDITION)">simple-error</a></span></span></li>
+<a href="https://metaspec.dev/t_simple-error.html" title="SIMPLE-ERROR (MGL-PAX:CLHS CONDITION)">simple-error</a></span></span></li>
 </ul>
 
 <p><a id="Indices"></a>
@@ -252,7 +252,7 @@ Write <code>string</code> to <code>byte-stream</code>, encoding it as UTF-8. If
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-09T15:53:08Z]</h6>
+<h6>[Generated 2026-12-09T16:52:59Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

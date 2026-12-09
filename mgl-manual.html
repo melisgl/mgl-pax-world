@@ -315,9 +315,9 @@ object</span></span></li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type">[function]</span> <span class="dref-name"> <a href="#MGL-COMMON:NAME%3D%20FUNCTION" >name=</a></span></span> <span class="arglist">
 x y</span></span></p>
-Return <code>t</code> if X and Y are <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)"><code>eql</code></a> or if they are structured components whose
-elements are <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a>. Strings and bit-vectors are <code>equal</code> if they are the same
-length and have identical components. Other arrays must be <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm" title="EQ (MGL-PAX:CLHS FUNCTION)"><code>eq</code></a> to be <code>equal</code>.</li>
+Return <code>t</code> if X and Y are <a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)"><code>eql</code></a> or if they are structured components whose
+elements are <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a>. Strings and bit-vectors are <code>equal</code> if they are the same
+length and have identical components. Other arrays must be <a href="https://metaspec.dev/f_eq.html" title="EQ (MGL-PAX:CLHS FUNCTION)"><code>eq</code></a> to be <code>equal</code>.</li>
 </ul>
 
 <p><a id="x-28MGL-COMMON-3ASIZE-20GENERIC-FUNCTION-29"></a>
@@ -391,7 +391,7 @@ object</span></span></li>
 <p>An instance can often be any kind of object of the user's choice.
 It is typically represented by a set of numbers which is called a
 feature vector or by a structure holding the feature vector, the
-label, etc. A dataset is a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_seq.htm" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a> of such instances or a
+label, etc. A dataset is a <a href="https://metaspec.dev/t_sequence.html" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a> of such instances or a
 <a href="#MGL-DATASET:@MGL-SAMPLER%20MGL-PAX:SECTION" title="Samplers">Samplers</a> object that produces instances.</p>
 
 <p><a id="x-28MGL-DATASET-3AMAP-DATASET-20FUNCTION-29"></a>
@@ -620,7 +620,7 @@ Shuffle <code>seq</code> using Fisher-Yates algorithm.</li>
 <h3><a href="#MGL-RESAMPLE:@MGL-RESAMPLE-PARTITIONS%20MGL-PAX:SECTION">4.2 Partitions</a></h3>
 
 <p>The following functions partition a dataset (currently only
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_seq.htm" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a>s are supported) into a number of partitions. For each
+<a href="https://metaspec.dev/t_sequence.html" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a>s are supported) into a number of partitions. For each
 element in the original dataset there is exactly one partition that
 contains it.</p>
 
@@ -658,7 +658,7 @@ have the same weight.</p>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L112" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:STRATIFY%20FUNCTION" >stratify</a></span></span> <span class="arglist">
-seq &amp;key (key #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>)</span></span></p>
+seq &amp;key (key #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>)</span></span></p>
 
 <p>Return the list of strata of <code>seq</code>. <code>seq</code> is a sequence of elements for
 which the function <code>key</code> returns the class they belong to. Such
@@ -674,7 +674,7 @@ stratum is a sequence of elements with the same (under <code>test</code>) <code>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L156" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:FRACTURE-STRATIFIED%20FUNCTION" >fracture-stratified</a></span></span> <span class="arglist">
-fractions seq &amp;key (key #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) weight</span></span></p>
+fractions seq &amp;key (key #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) weight</span></span></p>
 
 <p>Similar to <a href="#MGL-RESAMPLE:FRACTURE%20FUNCTION" title="MGL-RESAMPLE:FRACTURE FUNCTION"><code>fracture</code></a>, but also makes sure that keys are evenly
 distributed among the partitions (see <a href="#MGL-RESAMPLE:STRATIFY%20FUNCTION" title="MGL-RESAMPLE:STRATIFY FUNCTION"><code>stratify</code></a>). It can be useful
@@ -770,7 +770,7 @@ function is suitable as the <code>split-fn</code> argument of <a href="#MGL-RESA
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L284" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:SPLIT-STRATIFIED%20FUNCTION" >split-stratified</a></span></span> <span class="arglist">
-seq fold n-folds &amp;key (key #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) weight</span></span></p>
+seq fold n-folds &amp;key (key #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) weight</span></span></p>
 Split <code>seq</code> into <code>n-folds</code> partitions (as in <a href="#MGL-RESAMPLE:FRACTURE-STRATIFIED%20FUNCTION" title="MGL-RESAMPLE:FRACTURE-STRATIFIED FUNCTION"><code>fracture-stratified</code></a>).
 Return the partition of index <code>fold</code> as the first value, and the
 concatenation of the rest as the second value. This function is
@@ -790,7 +790,7 @@ as a closure with <code>key</code>, <code>test</code>, <code>weight</code> bound
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L304" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:BAG%20FUNCTION" >bag</a></span></span> <span class="arglist">
-seq fn &amp;key (ratio 1) n weight (replacement t) key (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) (random-state <a href="http://www.lispworks.com/documentation/HyperSpec/Body/v_rnd_st.htm" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
+seq fn &amp;key (ratio 1) n weight (replacement t) key (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) (random-state <a href="https://metaspec.dev/v_strandom-statest.html" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
 Sample from <code>seq</code> with <a href="#MGL-RESAMPLE:SAMPLE-FROM%20FUNCTION" title="MGL-RESAMPLE:SAMPLE-FROM FUNCTION"><code>sample-from</code></a> (passing <code>ratio</code>, <code>weight</code>,
 <code>replacement</code>), or <a href="#MGL-RESAMPLE:SAMPLE-STRATIFIED%20FUNCTION" title="MGL-RESAMPLE:SAMPLE-STRATIFIED FUNCTION"><code>sample-stratified</code></a> if <code>key</code> is not <code>nil</code>. Call <code>fn</code> with
 the sample. If <code>n</code> is <code>nil</code> then keep repeating this until <code>fn</code> performs a
@@ -805,7 +805,7 @@ examples.</li>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L326" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:SAMPLE-FROM%20FUNCTION" >sample-from</a></span></span> <span class="arglist">
-ratio seq &amp;key weight replacement (random-state <a href="http://www.lispworks.com/documentation/HyperSpec/Body/v_rnd_st.htm" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
+ratio seq &amp;key weight replacement (random-state <a href="https://metaspec.dev/v_strandom-statest.html" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
 
 <p>Return a sequence constructed by sampling with or without
 <code>replacement</code> from <code>seq</code>. The sum of weights in the result sequence will
@@ -839,7 +839,7 @@ sampled multiple times):</p>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L410" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:SAMPLE-STRATIFIED%20FUNCTION" >sample-stratified</a></span></span> <span class="arglist">
-ratio seq &amp;key weight replacement (key #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) (random-state <a href="http://www.lispworks.com/documentation/HyperSpec/Body/v_rnd_st.htm" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
+ratio seq &amp;key weight replacement (key #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) (random-state <a href="https://metaspec.dev/v_strandom-statest.html" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
 Like <a href="#MGL-RESAMPLE:SAMPLE-FROM%20FUNCTION" title="MGL-RESAMPLE:SAMPLE-FROM FUNCTION"><code>sample-from</code></a> but makes sure that the weighted proportion of
 classes in the result is approximately the same as the proportion in
 <code>seq</code>. See <a href="#MGL-RESAMPLE:STRATIFY%20FUNCTION" title="MGL-RESAMPLE:STRATIFY FUNCTION"><code>stratify</code></a> for the description of <code>key</code> and <code>test</code>.</li>
@@ -857,7 +857,7 @@ classes in the result is approximately the same as the proportion in
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L431" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:BAG-CV%20FUNCTION" >bag-cv</a></span></span> <span class="arglist">
-data fn &amp;key n (n-folds 5) (folds (alexandria:iota n-folds)) (split-fn #'<a href="#MGL-RESAMPLE:SPLIT-FOLD%2FMOD%20FUNCTION" title="MGL-RESAMPLE:SPLIT-FOLD/MOD FUNCTION">split-fold/mod</a>) pass-fold (random-state <a href="http://www.lispworks.com/documentation/HyperSpec/Body/v_rnd_st.htm" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
+data fn &amp;key n (n-folds 5) (folds (alexandria:iota n-folds)) (split-fn #'<a href="#MGL-RESAMPLE:SPLIT-FOLD%2FMOD%20FUNCTION" title="MGL-RESAMPLE:SPLIT-FOLD/MOD FUNCTION">split-fold/mod</a>) pass-fold (random-state <a href="https://metaspec.dev/v_strandom-statest.html" title="*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)">*random-state*</a>)</span></span></p>
 
 <p>Perform cross-validation on different shuffles of <code>data</code> <code>n</code> times and
 collect the results. Since <a href="#MGL-RESAMPLE:CROSS-VALIDATE%20FUNCTION" title="MGL-RESAMPLE:CROSS-VALIDATE FUNCTION"><code>cross-validate</code></a> collects the return values
@@ -895,7 +895,7 @@ estimate for each example which gets refined by further CVs.</li>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/resample.lisp#L472" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-RESAMPLE:SPREAD-STRATA%20FUNCTION" >spread-strata</a></span></span> <span class="arglist">
-seq &amp;key (key #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>)</span></span></p>
+seq &amp;key (key #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>)</span></span></p>
 
 <p>Return a sequence that's a reordering of <code>seq</code> such that elements
 belonging to different strata (under <code>key</code> and <code>test</code>, see <a href="#MGL-RESAMPLE:STRATIFY%20FUNCTION" title="MGL-RESAMPLE:STRATIFY FUNCTION"><code>stratify</code></a>) are
@@ -928,7 +928,7 @@ seqs &amp;key result-type</span></span></p>
 <p>Make a single sequence out of the sequences in <code>seqs</code> so that in the
 returned sequence indices of elements belonging to the same source
 sequence are spread evenly across the whole range. The result is a
-list is <code>result-type</code> is <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_list.htm" title="LIST (MGL-PAX:CLHS NIL)"><code>list</code></a>, it's a vector if <code>result-type</code> is <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_vector.htm" title="VECTOR (MGL-PAX:CLHS NIL)"><code>vector</code></a>.
+list is <code>result-type</code> is <a href="https://metaspec.dev/x_list.html" title="LIST (MGL-PAX:CLHS NIL)"><code>list</code></a>, it's a vector if <code>result-type</code> is <a href="https://metaspec.dev/x_vector.html" title="VECTOR (MGL-PAX:CLHS NIL)"><code>vector</code></a>.
 If <code>result-type</code> is <code>nil</code>, then it's determined by the type of the first
 sequence in <code>seqs</code>.</p>
 
@@ -968,8 +968,8 @@ Load weights of <code>object</code> from <code>filename</code>. Return <code>obj
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/core.lisp#L26" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:SAVE-STATE%20FUNCTION" >save-state</a></span></span> <span class="arglist">
 filename object &amp;key (if-exists :error) (ensure t)</span></span></p>
 Save weights of <code>object</code> to <code>filename</code>. If <code>ensure</code>, then
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_ensu_1.htm" title="ENSURE-DIRECTORIES-EXIST (MGL-PAX:CLHS FUNCTION)"><code>ensure-directories-exist</code></a> is called on <code>filename</code>. <code>if-exists</code> is passed
-on to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_open.htm" title="OPEN (MGL-PAX:CLHS FUNCTION)"><code>open</code></a>. Return <code>object</code>.</li>
+<a href="https://metaspec.dev/f_ensure-directories-exist.html" title="ENSURE-DIRECTORIES-EXIST (MGL-PAX:CLHS FUNCTION)"><code>ensure-directories-exist</code></a> is called on <code>filename</code>. <code>if-exists</code> is passed
+on to <a href="https://metaspec.dev/f_open.html" title="OPEN (MGL-PAX:CLHS FUNCTION)"><code>open</code></a>. Return <code>object</code>.</li>
 </ul>
 
 <p><a id="x-28MGL-CORE-3AREAD-STATE-20FUNCTION-29"></a>
@@ -1001,7 +1001,7 @@ Write weight of <code>object</code> to the bivalent <code>stream</code>. Return 
 object stream context</span></span></p>
 This is the extension point for <a href="#MGL-CORE:READ-STATE%20FUNCTION" title="MGL-CORE:READ-STATE FUNCTION"><code>read-state</code></a>. It is
 guaranteed that primary <code>read-state*</code> methods will be called only once
-for each <code>object</code> (under <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm" title="EQ (MGL-PAX:CLHS FUNCTION)"><code>eq</code></a>). <code>context</code> is an opaque object and must be
+for each <code>object</code> (under <a href="https://metaspec.dev/f_eq.html" title="EQ (MGL-PAX:CLHS FUNCTION)"><code>eq</code></a>). <code>context</code> is an opaque object and must be
 passed on to any recursive <code>read-state*</code> calls.</li>
 </ul>
 
@@ -1013,7 +1013,7 @@ passed on to any recursive <code>read-state*</code> calls.</li>
 object stream context</span></span></p>
 This is the extension point for <a href="#MGL-CORE:WRITE-STATE%20FUNCTION" title="MGL-CORE:WRITE-STATE FUNCTION"><code>write-state</code></a>. It is
 guaranteed that primary <code>write-state*</code> methods will be called only
-once for each <code>object</code> (under <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm" title="EQ (MGL-PAX:CLHS FUNCTION)"><code>eq</code></a>). <code>context</code> is an opaque object and must
+once for each <code>object</code> (under <a href="https://metaspec.dev/f_eq.html" title="EQ (MGL-PAX:CLHS FUNCTION)"><code>eq</code></a>). <code>context</code> is an opaque object and must
 be passed on to any recursive <code>write-state*</code> calls.</li>
 </ul>
 
@@ -1062,7 +1062,7 @@ capable of dealing simultaneously. </li>
 max-n-stripes object</span></span></p>
 Allocate the necessary stuff to allow for
 <code>max-n-stripes</code> number of stripes to be worked with simultaneously in
-<code>object</code>. This is called when <code>max-n-stripes</code> is <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a>'ed.</li>
+<code>object</code>. This is called when <code>max-n-stripes</code> is <a href="https://metaspec.dev/m_setf.html" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a>'ed.</li>
 </ul>
 
 <p><a id="x-28MGL-CORE-3AN-STRIPES-20GENERIC-FUNCTION-29"></a>
@@ -1083,7 +1083,7 @@ This is at most <a href="#MGL-CORE:MAX-N-STRIPES%20GENERIC-FUNCTION" title="MGL-
 n-stripes object</span></span></p>
 Set the number of stripes (out of <a href="#MGL-CORE:MAX-N-STRIPES%20GENERIC-FUNCTION" title="MGL-CORE:MAX-N-STRIPES GENERIC-FUNCTION"><code>max-n-stripes</code></a>)
 that are in use in <code>object</code>. This is called when <code>n-stripes</code> is
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a>'ed.</li>
+<a href="https://metaspec.dev/m_setf.html" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a>'ed.</li>
 </ul>
 
 <p><a id="x-28MGL-CORE-3AWITH-STRIPES-20MGL-PAX-3AMACRO-29"></a>
@@ -1141,8 +1141,8 @@ array or matrix of <code>object</code>.</li>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/core.lisp#L167" title="View definition">[generic-function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:SET-INPUT%20GENERIC-FUNCTION" >set-input</a></span></span> <span class="arglist">
 instances model</span></span></p>
 Set <code>instances</code> as inputs in <code>model</code>. <code>instances</code> is
-always a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_seq.htm" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a> of instances even for models not capable of batch
-operation. It sets <a href="#MGL-CORE:N-STRIPES%20GENERIC-FUNCTION" title="MGL-CORE:N-STRIPES GENERIC-FUNCTION"><code>n-stripes</code></a> to (<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_length.htm" title="LENGTH (MGL-PAX:CLHS FUNCTION)"><code>length</code></a> <code>instances</code>) in a <code>:before</code>
+always a <a href="https://metaspec.dev/t_sequence.html" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a> of instances even for models not capable of batch
+operation. It sets <a href="#MGL-CORE:N-STRIPES%20GENERIC-FUNCTION" title="MGL-CORE:N-STRIPES GENERIC-FUNCTION"><code>n-stripes</code></a> to (<a href="https://metaspec.dev/f_length.html" title="LENGTH (MGL-PAX:CLHS FUNCTION)"><code>length</code></a> <code>instances</code>) in a <code>:before</code>
 method.</li>
 </ul>
 
@@ -1256,7 +1256,7 @@ instance cache</span></span></p>
 Return the parameters for an executor able to
 handle <code>instance</code>. Called by <a href="#MGL-CORE:MAP-OVER-EXECUTORS%20GENERIC-FUNCTION" title="MGL-CORE:MAP-OVER-EXECUTORS GENERIC-FUNCTION"><code>map-over-executors</code></a> on <code>cache</code> (that's a
 <a href="#MGL-CORE:PARAMETERIZED-EXECUTOR-CACHE-MIXIN%20CLASS" title="MGL-CORE:PARAMETERIZED-EXECUTOR-CACHE-MIXIN CLASS"><code>parameterized-executor-cache-mixin</code></a>). The returned parameters are
-keys in an <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> parameters-&gt;executor hash table.</li>
+keys in an <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> parameters-&gt;executor hash table.</li>
 </ul>
 
 <p><a id="x-28MGL-CORE-3A-40MGL-MONITORING-20MGL-PAX-3ASECTION-29"></a>
@@ -1317,7 +1317,7 @@ accessor:</p>
 
 <p>Note that the monitor we push can be anything as long as
 <a href="#MGL-CORE:APPLY-MONITOR%20GENERIC-FUNCTION" title="MGL-CORE:APPLY-MONITOR GENERIC-FUNCTION"><code>apply-monitor</code></a> is implemented on it with the appropriate signature.
-Also note that the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_zerop.htm" title="ZEROP (MGL-PAX:CLHS FUNCTION)"><code>zerop</code></a> + <a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_mod.htm" title="MOD (MGL-PAX:CLHS NIL)"><code>mod</code></a> logic is fragile, so you will likely
+Also note that the <a href="https://metaspec.dev/f_zerop.html" title="ZEROP (MGL-PAX:CLHS FUNCTION)"><code>zerop</code></a> + <a href="https://metaspec.dev/x_mod.html" title="MOD (MGL-PAX:CLHS NIL)"><code>mod</code></a> logic is fragile, so you will likely
 want to use <a href="#MGL-OPT:MONITOR-OPTIMIZATION-PERIODICALLY%20FUNCTION" title="MGL-OPT:MONITOR-OPTIMIZATION-PERIODICALLY FUNCTION"><code>mgl-opt:monitor-optimization-periodically</code></a> instead of
 doing the above.</p>
 
@@ -1344,7 +1344,7 @@ is how an event is fired.</li>
 monitor &amp;rest arguments</span></span></p>
 Apply <code>monitor</code> to <code>arguments</code>. This sound fairly
 generic, because it is. <code>monitor</code> can be anything, even a simple
-function or symbol, in which case this is just <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_apply.htm" title="APPLY (MGL-PAX:CLHS FUNCTION)"><code>cl:apply</code></a>. See
+function or symbol, in which case this is just <a href="https://metaspec.dev/f_apply.html" title="APPLY (MGL-PAX:CLHS FUNCTION)"><code>cl:apply</code></a>. See
 <a href="#MGL-CORE:@MGL-MONITOR%20MGL-PAX:SECTION" title="Monitors">Monitors</a> for more.</li>
 </ul>
 
@@ -1584,7 +1584,7 @@ Values may be padded according to an enclosing
 (attributeds) &amp;body body</span></span></p>
 
 <p>Note the width of values for each attribute key which is the number
-of characters in the value's <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_to_.htm" title="PRINC-TO-STRING (MGL-PAX:CLHS FUNCTION)"><code>princ-to-string</code></a>'ed representation. In
+of characters in the value's <a href="https://metaspec.dev/f_write-to-string.html" title="PRINC-TO-STRING (MGL-PAX:CLHS FUNCTION)"><code>princ-to-string</code></a>'ed representation. In
 <code>body</code>, if attributes with they same key are printed they are forced
 to be at least this wide. This allows for nice, table-like output:</p>
 
@@ -1607,7 +1607,7 @@ to be at least this wide. This allows for nice, table-like output:</p>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/counter.lisp#L159" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:LOG-PADDED%20FUNCTION" >log-padded</a></span></span> <span class="arglist">
 attributeds</span></span></p>
-Log (see <a href="#MGL-LOG:LOG-MSG%20FUNCTION" title="MGL-LOG:LOG-MSG FUNCTION"><code>log-msg</code></a>) <code>attributeds</code> non-escaped (as in <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm" title="PRINC (MGL-PAX:CLHS FUNCTION)"><code>princ</code></a> or ~A) with
+Log (see <a href="#MGL-LOG:LOG-MSG%20FUNCTION" title="MGL-LOG:LOG-MSG FUNCTION"><code>log-msg</code></a>) <code>attributeds</code> non-escaped (as in <a href="https://metaspec.dev/f_write.html" title="PRINC (MGL-PAX:CLHS FUNCTION)"><code>princ</code></a> or ~A) with
 the output being as table-like as possible.</li>
 </ul>
 
@@ -1630,7 +1630,7 @@ the output being as table-like as possible.</li>
 
 <p>A simple counter whose <a href="#MGL-CORE:ADD-TO-COUNTER%20GENERIC-FUNCTION" title="MGL-CORE:ADD-TO-COUNTER GENERIC-FUNCTION"><code>add-to-counter</code></a> takes two
 additional parameters: an increment to the internal sums of called
-the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_numera.htm" title="NUMERATOR (MGL-PAX:CLHS FUNCTION)"><code>numerator</code></a> and <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_numera.htm" title="DENOMINATOR (MGL-PAX:CLHS FUNCTION)"><code>denominator</code></a>. <a href="#MGL-CORE:COUNTER-VALUES%20GENERIC-FUNCTION" title="MGL-CORE:COUNTER-VALUES GENERIC-FUNCTION"><code>counter-values</code></a> returns two
+the <a href="https://metaspec.dev/f_numerator.html" title="NUMERATOR (MGL-PAX:CLHS FUNCTION)"><code>numerator</code></a> and <a href="https://metaspec.dev/f_numerator.html" title="DENOMINATOR (MGL-PAX:CLHS FUNCTION)"><code>denominator</code></a>. <a href="#MGL-CORE:COUNTER-VALUES%20GENERIC-FUNCTION" title="MGL-CORE:COUNTER-VALUES GENERIC-FUNCTION"><code>counter-values</code></a> returns two
 values:</p>
 
 <ul>
@@ -1690,7 +1690,7 @@ sequences.</p>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/counter.lisp#L250" title="View definition">[reader]</a></span> <span class="dref-name"> <a href="#MGL-CORE:CONCATENATION-TYPE%20%28MGL-PAX:READER%20MGL-CORE:CONCAT-COUNTER%29" >concatenation-type</a></span></span> <span class="arglist">
 <a href="#MGL-CORE:CONCAT-COUNTER%20CLASS" title="MGL-CORE:CONCAT-COUNTER CLASS">concat-counter</a> (:concatenation-type = 'list)</span></span></p>
 A type designator suitable as the RESULT-TYPE
-argument to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_concat.htm" title="CONCATENATE (MGL-PAX:CLHS FUNCTION)"><code>concatenate</code></a>.</li>
+argument to <a href="https://metaspec.dev/f_concatenate.html" title="CONCATENATE (MGL-PAX:CLHS FUNCTION)"><code>concatenate</code></a>.</li>
 </ul>
 
 <p><a id="x-28MGL-CORE-3A-40MGL-CLASSIFICATION-20MGL-PAX-3ASECTION-29"></a>
@@ -1856,7 +1856,7 @@ behind <a href="#MGL-CORE:@MGL-CLASSIFICATION-MONITOR%20MGL-PAX:SECTION" title="
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/classification.lisp#L151" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:MEASURE-CLASSIFICATION-ACCURACY%20FUNCTION" >measure-classification-accuracy</a></span></span> <span class="arglist">
-truths predictions &amp;key (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) truth-key prediction-key weight</span></span></p>
+truths predictions &amp;key (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) truth-key prediction-key weight</span></span></p>
 
 <p>Return the number of correct classifications and as the second
 value the number of instances (equal to length of <code>truths</code> in the
@@ -1867,7 +1867,7 @@ is non-nil, then it is a function that returns the weight of an
 element of <code>truths</code>. Weighted cases add their weight to both
 counts (returned as the first and second values) instead of 1 as in
 the non-weighted case.</p>
-Note how the returned values are suitable for <a href="http://www.lispworks.com/documentation/HyperSpec/Body/s_multip.htm" title="MULTIPLE-VALUE-CALL (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>multiple-value-call</code></a>
+Note how the returned values are suitable for <a href="https://metaspec.dev/s_multiple-value-call.html" title="MULTIPLE-VALUE-CALL (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>multiple-value-call</code></a>
 with #'<a href="#MGL-CORE:ADD-TO-COUNTER%20GENERIC-FUNCTION" title="MGL-CORE:ADD-TO-COUNTER GENERIC-FUNCTION"><code>add-to-counter</code></a> and a <a href="#MGL-CORE:CLASSIFICATION-ACCURACY-COUNTER%20CLASS" title="MGL-CORE:CLASSIFICATION-ACCURACY-COUNTER CLASS"><code>classification-accuracy-counter</code></a>.</li>
 </ul>
 
@@ -1883,7 +1883,7 @@ the same index of <code>truths</code> and <code>predictions</code>. <code>truth-
 that's when applied to an element of <code>truths</code> returns a sequence
 representing some kind of discrete target distribution (P in the
 definition below). <code>truth-key</code> may be <code>nil</code> which is equivalent to the
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)"><code>identity</code></a> function. <code>prediction-key</code> is the same kind of key for
+<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)"><code>identity</code></a> function. <code>prediction-key</code> is the same kind of key for
 <code>predictions</code>, but the sequence it returns represents a distribution
 that approximates (Q below) the true one.</p>
 
@@ -1926,7 +1926,7 @@ in the distribution sequences to a list of two elements:</p>
     1 (0.35667497 1)
     0 (0.0 0))
 </code></pre>
-Note how the returned values are suitable for <a href="http://www.lispworks.com/documentation/HyperSpec/Body/s_multip.htm" title="MULTIPLE-VALUE-CALL (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>multiple-value-call</code></a>
+Note how the returned values are suitable for <a href="https://metaspec.dev/s_multiple-value-call.html" title="MULTIPLE-VALUE-CALL (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>multiple-value-call</code></a>
 with #'<a href="#MGL-CORE:ADD-TO-COUNTER%20GENERIC-FUNCTION" title="MGL-CORE:ADD-TO-COUNTER GENERIC-FUNCTION"><code>add-to-counter</code></a> and a <a href="#MGL-CORE:CROSS-ENTROPY-COUNTER%20CLASS" title="MGL-CORE:CROSS-ENTROPY-COUNTER CLASS"><code>cross-entropy-counter</code></a>.</li>
 </ul>
 
@@ -1935,7 +1935,7 @@ with #'<a href="#MGL-CORE:ADD-TO-COUNTER%20GENERIC-FUNCTION" title="MGL-CORE:ADD
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/classification.lisp#L264" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:MEASURE-ROC-AUC%20FUNCTION" >measure-roc-auc</a></span></span> <span class="arglist">
-predictions pred &amp;key (key #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) weight</span></span></p>
+predictions pred &amp;key (key #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>) weight</span></span></p>
 
 <p>Return the area under the ROC curve for <code>predictions</code> representing
 predictions for a binary classification problem. <code>pred</code> is a predicate
@@ -1965,7 +1965,7 @@ sorted by scores.</li>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/classification.lisp#L324" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:MEASURE-CONFUSION%20FUNCTION" >measure-confusion</a></span></span> <span class="arglist">
-truths predictions &amp;key (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) truth-key prediction-key weight</span></span></p>
+truths predictions &amp;key (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>) truth-key prediction-key weight</span></span></p>
 
 <p>Create a <a href="#MGL-CORE:CONFUSION-MATRIX%20CLASS" title="MGL-CORE:CONFUSION-MATRIX CLASS"><code>confusion-matrix</code></a> from <code>truths</code> and <code>predictions</code>.
 <code>truths</code> (keyed by <code>truth-key</code>) is a sequence of class labels compared
@@ -1991,7 +1991,7 @@ Note how the returned confusion matrix can be added to another with
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/classification.lisp#L352" title="View definition">[class]</a></span> <span class="dref-name"> <a href="#MGL-CORE:CLASSIFICATION-ACCURACY-COUNTER%20CLASS" >classification-accuracy-counter</a></span></span> <span class="arglist">
 <a href="#MGL-CORE:BASIC-COUNTER%20CLASS" title="MGL-CORE:BASIC-COUNTER CLASS">basic-counter</a></span></span></p>
 A <a href="#MGL-CORE:BASIC-COUNTER%20CLASS" title="MGL-CORE:BASIC-COUNTER CLASS"><code>basic-counter</code></a> with &quot;acc.&quot; as its <code>:type</code>
-attribute and a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_pr_obj.htm" title="PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"><code>print-object</code></a> method that prints percentages.</li>
+attribute and a <a href="https://metaspec.dev/f_print-object.html" title="PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"><code>print-object</code></a> method that prints percentages.</li>
 </ul>
 
 <p><a id="x-28MGL-CORE-3ACROSS-ENTROPY-COUNTER-20CLASS-29"></a>
@@ -2026,7 +2026,7 @@ classifier is called</code>prediction'.</li>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/classification.lisp#L437" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:MAKE-CONFUSION-MATRIX%20FUNCTION" >make-confusion-matrix</a></span></span> <span class="arglist">
-&amp;key (test #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm" title="EQL (MGL-PAX:CLHS NIL)">eql</a>)</span></span></p>
+&amp;key (test #'<a href="https://metaspec.dev/x_eql.html" title="EQL (MGL-PAX:CLHS NIL)">eql</a>)</span></span></p>
 Classes are compared with <code>test</code>.</li>
 </ul>
 
@@ -2064,7 +2064,7 @@ matrix target prediction</span></span></li>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/classification.lisp#L463" title="View definition">[generic-function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:MAP-CONFUSION-MATRIX%20GENERIC-FUNCTION" >map-confusion-matrix</a></span></span> <span class="arglist">
 fn matrix</span></span></p>
 Call <code>fn</code> with <code>target</code>, <code>prediction</code>,
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_countc.htm" title="COUNT (MGL-PAX:CLHS FUNCTION)"><code>count</code></a> paramaters for each cell in the confusion matrix. Cells with a
+<a href="https://metaspec.dev/f_count.html" title="COUNT (MGL-PAX:CLHS FUNCTION)"><code>count</code></a> paramaters for each cell in the confusion matrix. Cells with a
 zero count may be ommitted.</li>
 </ul>
 
@@ -2142,7 +2142,7 @@ Add <code>matrix</code> into <code>result-matrix</code>.</li>
 
 <h3><a href="#MGL-CORE:@MGL-FEATURE-SELECTION%20MGL-PAX:SECTION">8.1 Feature Selection</a></h3>
 
-<p>The following <em>scoring functions</em> all return an <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table
+<p>The following <em>scoring functions</em> all return an <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table
 that maps features to scores.</p>
 
 <p><a id="x-28MGL-CORE-3ACOUNT-FEATURES-20FUNCTION-29"></a>
@@ -2150,9 +2150,9 @@ that maps features to scores.</p>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/feature.lisp#L16" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:COUNT-FEATURES%20FUNCTION" >count-features</a></span></span> <span class="arglist">
-documents mapper &amp;key (key #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>)</span></span></p>
+documents mapper &amp;key (key #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)">identity</a>)</span></span></p>
 
-<p>Return scored features as an <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table whose keys are
+<p>Return scored features as an <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table whose keys are
 features of <code>documents</code> and values are counts of occurrences of
 features. <code>mapper</code> takes a function and a document and calls function
 with features of the document.</p>
@@ -2173,7 +2173,7 @@ with features of the document.</p>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/feature.lisp#L58" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:FEATURE-LLRS%20FUNCTION" >feature-llrs</a></span></span> <span class="arglist">
 documents mapper class-fn &amp;key (classes (all-document-classes <a href="pax-manual.html#MGL-PAX:DOCUMENT%20FUNCTION" title="MGL-PAX:DOCUMENT FUNCTION">documents</a> class-fn))</span></span></p>
 
-<p>Return scored features as an <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table whose keys are
+<p>Return scored features as an <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table whose keys are
 features of <code>documents</code> and values are their log likelihood ratios.
 <code>mapper</code> takes a function and a document and calls function with
 features of the document.</p>
@@ -2196,7 +2196,7 @@ features of the document.</p>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/feature.lisp#L121" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-CORE:FEATURE-DISAMBIGUITIES%20FUNCTION" >feature-disambiguities</a></span></span> <span class="arglist">
 documents mapper class-fn &amp;key (classes (all-document-classes <a href="pax-manual.html#MGL-PAX:DOCUMENT%20FUNCTION" title="MGL-PAX:DOCUMENT FUNCTION">documents</a> class-fn))</span></span></p>
 
-<p>Return scored features as an <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table whose keys are
+<p>Return scored features as an <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash table whose keys are
 features of <code>documents</code> and values are their <em>disambiguities</em>. <code>mapper</code>
 takes a function and a document and calls function with features of
 the document.</p>
@@ -2235,7 +2235,7 @@ encoder decoded</span></span></p>
 generic enough to be almost meaningless. See <a href="#MGL-CORE:ENCODER%2FDECODER%20CLASS" title="MGL-CORE:ENCODER/DECODER CLASS"><code>encoder/decoder</code></a> for a
 simple, <a href="#MGL-NLP:BAG-OF-WORDS-ENCODER%20CLASS" title="MGL-NLP:BAG-OF-WORDS-ENCODER CLASS"><code>mgl-nlp:bag-of-words-encoder</code></a> for a slightly more involved
 example.</p>
-If <code>encoder</code> is a function designator, then it's simply <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a>ed
+If <code>encoder</code> is a function designator, then it's simply <a href="https://metaspec.dev/f_funcall.html" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a>ed
 with <code>decoded</code>.</li>
 </ul>
 
@@ -2249,7 +2249,7 @@ decoder encoded</span></span></p>
 <p>Decode <code>encoded</code> with <code>encoder</code>. For an <code>decoder</code> /
 <code>encoder</code> pair, <code>(decode decoder (encode encoder object))</code> must be
 equal in some sense to <code>object</code>.</p>
-If <code>decoder</code> is a function designator, then it's simply <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a>ed
+If <code>decoder</code> is a function designator, then it's simply <a href="https://metaspec.dev/f_funcall.html" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a>ed
 with <code>encoded</code>.</li>
 </ul>
 
@@ -2260,7 +2260,7 @@ with <code>encoded</code>.</li>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/feature.lisp#L230" title="View definition">[class]</a></span> <span class="dref-name"> <a href="#MGL-CORE:ENCODER%2FDECODER%20CLASS" >encoder/decoder</a></span></span></span></p>
 
 <p>Implements O(1) <a href="#MGL-CORE:ENCODE%20GENERIC-FUNCTION" title="MGL-CORE:ENCODE GENERIC-FUNCTION"><code>encode</code></a> and <a href="#MGL-CORE:DECODE%20GENERIC-FUNCTION" title="MGL-CORE:DECODE GENERIC-FUNCTION"><code>decode</code></a> by having an
-internal decoded-to-encoded and an encoded-to-decoded <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash
+internal decoded-to-encoded and an encoded-to-decoded <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a> hash
 table. <code>encoder/decoder</code> objects can be saved and loaded (see
 <a href="#MGL-CORE:@MGL-PERSISTENCE%20MGL-PAX:SECTION" title="Persistence">Persistence</a>) as long as the elements in the hash tables have
 read/write consitency.</p>
@@ -2341,7 +2341,7 @@ environment.</p>
 
 <p>Optimization terminates if <code>dataset</code> is a sampler and it runs out or
 when some other condition met (see <a href="#MGL-OPT:TERMINATION%20%28MGL-PAX:ACCESSOR%20MGL-OPT:ITERATIVE-OPTIMIZER%29" title="MGL-OPT:TERMINATION (MGL-PAX:ACCESSOR MGL-OPT:ITERATIVE-OPTIMIZER)"><code>termination</code></a>, for example). If
-<code>dataset</code> is a <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_seq.htm" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a>, then it is reused over and over again.</p>
+<code>dataset</code> is a <a href="https://metaspec.dev/t_sequence.html" title="SEQUENCE (MGL-PAX:CLHS CLASS)"><code>sequence</code></a>, then it is reused over and over again.</p>
 Examples for various optimizers are provided in <a href="#MGL-GD:@MGL-GD%20MGL-PAX:SECTION" title="Gradient Descent">Gradient Descent</a> and
 <a href="#MGL-CG:@MGL-CG%20MGL-PAX:SECTION" title="Conjugate Gradient">Conjugate Gradient</a>.</li>
 </ul>
@@ -2484,7 +2484,7 @@ optimizer gradient-source</span></span></p>
 A utility that's often called at the start of
 optimization (from <a href="#MGL-OPT:ON-OPTIMIZATION-STARTED%20%28MGL-PAX:ACCESSOR%20MGL-OPT:ITERATIVE-OPTIMIZER%29" title="MGL-OPT:ON-OPTIMIZATION-STARTED (MGL-PAX:ACCESSOR MGL-OPT:ITERATIVE-OPTIMIZER)"><code>on-optimization-started</code></a>). The default
 implementation logs the description of <code>gradient-source</code> (as in
-<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_descri.htm" title="DESCRIBE (MGL-PAX:CLHS FUNCTION)"><code>describe</code></a>) and <code>optimizer</code> and calls <a href="#MGL-LOG:LOG-MAT-ROOM%20FUNCTION" title="MGL-LOG:LOG-MAT-ROOM FUNCTION"><code>log-mat-room</code></a>.</li>
+<a href="https://metaspec.dev/f_describe.html" title="DESCRIBE (MGL-PAX:CLHS FUNCTION)"><code>describe</code></a>) and <code>optimizer</code> and calls <a href="#MGL-LOG:LOG-MAT-ROOM%20FUNCTION" title="MGL-LOG:LOG-MAT-ROOM FUNCTION"><code>log-mat-room</code></a>.</li>
 </ul>
 
 <p><a id="x-28MGL-OPT-3A-40MGL-OPT-COST-20MGL-PAX-3ASECTION-29"></a>
@@ -2595,7 +2595,7 @@ function with respect to some of its parameters.</p>
 <span class="comment">;;; =&gt; A MAT with a single value of about 2.5.</span></span></code></pre>
 
 <p>We are going to see a number of accessors for optimizer paramaters.
-In general, it's allowed to <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a> real slot accessors (as opposed to
+In general, it's allowed to <a href="https://metaspec.dev/m_setf.html" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a> real slot accessors (as opposed to
 readers and writers) at any time during optimization and so is
 defining a method on an optimizer subclass that computes the value
 in any way. For example, to decay the learning rate on a per
@@ -3798,7 +3798,7 @@ sigmoid so it only needs to calculate the second term.</li>
 </ul>
 
 <p>In addition to the above, clumps also have to support <a href="#MGL-COMMON:SIZE%20GENERIC-FUNCTION" title="MGL-COMMON:SIZE GENERIC-FUNCTION"><code>size</code></a>,
-<a href="#MGL-CORE:N-STRIPES%20GENERIC-FUNCTION" title="MGL-CORE:N-STRIPES GENERIC-FUNCTION"><code>n-stripes</code></a>, <a href="#MGL-CORE:MAX-N-STRIPES%20GENERIC-FUNCTION" title="MGL-CORE:MAX-N-STRIPES GENERIC-FUNCTION"><code>max-n-stripes</code></a> (and the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a> methods of the latter two)
+<a href="#MGL-CORE:N-STRIPES%20GENERIC-FUNCTION" title="MGL-CORE:N-STRIPES GENERIC-FUNCTION"><code>n-stripes</code></a>, <a href="#MGL-CORE:MAX-N-STRIPES%20GENERIC-FUNCTION" title="MGL-CORE:MAX-N-STRIPES GENERIC-FUNCTION"><code>max-n-stripes</code></a> (and the <a href="https://metaspec.dev/m_setf.html" title="SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>setf</code></a> methods of the latter two)
 which can be accomplished just by inheriting from <a href="#MGL-BP:BPN%20CLASS" title="MGL-BP:BPN CLASS"><code>bpn</code></a>, <a href="#MGL-BP:FNN%20CLASS" title="MGL-BP:FNN CLASS"><code>fnn</code></a>, <a href="#MGL-BP:RNN%20CLASS" title="MGL-BP:RNN CLASS"><code>rnn</code></a>, or
 a <a href="#MGL-BP:LUMP%20CLASS" title="MGL-BP:LUMP CLASS"><code>lump</code></a>.</p>
 
@@ -3863,7 +3863,7 @@ most uses.</li>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/backprop.lisp#L236" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-BP:FIND-CLUMP%20FUNCTION" >find-clump</a></span></span> <span class="arglist">
 name bpn &amp;key (errorp t)</span></span></p>
 Find the clump with <code>name</code> among <a href="#MGL-BP:CLUMPS%20%28MGL-PAX:READER%20MGL-BP:BPN%29" title="MGL-BP:CLUMPS (MGL-PAX:READER MGL-BP:BPN)"><code>clumps</code></a> of <code>bpn</code>. As always, names are
-compared with <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a>. If not found, then return <code>nil</code> or signal and
+compared with <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a>. If not found, then return <code>nil</code> or signal and
 error depending on <code>errorp</code>.</li>
 </ul>
 
@@ -4006,7 +4006,7 @@ recurrent one, see <a href="#MGL-BP:RNN%20CLASS" title="MGL-BP:RNN CLASS"><code>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/backprop.lisp#L360" title="View definition">[macro]</a></span> <span class="dref-name"> <a href="#MGL-BP:BUILD-FNN%20MGL-PAX:MACRO" >build-fnn</a></span></span> <span class="arglist">
 (&amp;key fnn (class ''<a href="#MGL-BP:FNN%20CLASS" title="MGL-BP:FNN CLASS">fnn</a>) initargs max-n-stripes name) &amp;body clumps</span></span></p>
 
-<p>Syntactic sugar to assemble <code>fnn</code>s from <a href="#MGL-BP:CLUMP%20CLASS" title="MGL-BP:CLUMP CLASS"><code>clump</code></a>s. Like <a href="http://www.lispworks.com/documentation/HyperSpec/Body/s_let_l.htm" title="LET* (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>let*</code></a>, it is a
+<p>Syntactic sugar to assemble <code>fnn</code>s from <a href="#MGL-BP:CLUMP%20CLASS" title="MGL-BP:CLUMP CLASS"><code>clump</code></a>s. Like <a href="https://metaspec.dev/s_let.html" title="LET* (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>let*</code></a>, it is a
 sequence of bindings (of symbols to <code>clump</code>s). The names of the clumps
 created default to the symbol of the binding. In case a clump is not
 bound to a symbol (because it was created in a nested expression),
@@ -4774,7 +4774,7 @@ applied to the <a href="#MGL-BP:RNN%20CLASS" title="MGL-BP:RNN CLASS"><code>rnn<
 during training or prediction. To be able to easily switch between
 sets of monitors, in addition to a list of monitors this can be a
 symbol or a function, too. If it's a symbol, then its a designator
-for its <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_5.htm" title="SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"><code>symbol-value</code></a>. If it's a function, then it must have no
+for its <a href="https://metaspec.dev/f_symbol-value.html" title="SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"><code>symbol-value</code></a>. If it's a function, then it must have no
 arguments and it's a designator for its return value.</li>
 </ul>
 
@@ -5064,7 +5064,7 @@ their corresponding input <code>y_j</code>.</li>
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/lumps.lisp#L505" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-BP:-%3EACTIVATION%20FUNCTION" >-&gt;activation</a></span></span> <span class="arglist">
-inputs &amp;key (name (<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_gensym.htm" title="GENSYM (MGL-PAX:CLHS FUNCTION)">gensym</a>)) size peepholes (add-bias-p t)</span></span></p>
+inputs &amp;key (name (<a href="https://metaspec.dev/f_gensym.html" title="GENSYM (MGL-PAX:CLHS FUNCTION)">gensym</a>)) size peepholes (add-bias-p t)</span></span></p>
 
 <p>Create a subnetwork of class <a href="#MGL-BP:-%3EACTIVATION%20CLASS" title="MGL-BP:-&gt;ACTIVATION CLASS"><code>-&gt;activation</code></a> that computes the over
 activation from dense connection from lumps in <code>inputs</code>, and
@@ -5258,7 +5258,7 @@ persisted by <a href="#MGL-CORE:SAVE-STATE%20FUNCTION" title="MGL-CORE:SAVE-STAT
 
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/lumps.lisp#L967" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#MGL-BP:-%3EBATCH-NORMALIZED-ACTIVATION%20FUNCTION" >-&gt;batch-normalized-activation</a></span></span> <span class="arglist">
-inputs &amp;key (name (<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_gensym.htm" title="GENSYM (MGL-PAX:CLHS FUNCTION)">gensym</a>)) size peepholes batch-size variance-adjustment population-decay</span></span></p>
+inputs &amp;key (name (<a href="https://metaspec.dev/f_gensym.html" title="GENSYM (MGL-PAX:CLHS FUNCTION)">gensym</a>)) size peepholes batch-size variance-adjustment population-decay</span></span></p>
 
 <p>A utility functions that creates and wraps an <code>-&gt;activation</code>(<a href="#MGL-BP:-%3EACTIVATION%20CLASS" title="MGL-BP:-&gt;ACTIVATION CLASS"><code>0</code></a> <a href="#MGL-BP:-%3EACTIVATION%20FUNCTION" title="MGL-BP:-&gt;ACTIVATION FUNCTION"><code>1</code></a>) in
 <a href="#MGL-BP:-%3EBATCH-NORMALIZED%20CLASS" title="MGL-BP:-&gt;BATCH-NORMALIZED CLASS"><code>-&gt;batch-normalized</code></a> and with its <a href="#MGL-BP:BATCH-NORMALIZATION%20%28MGL-PAX:READER%20MGL-BP:-%3EBATCH-NORMALIZED%29" title="MGL-BP:BATCH-NORMALIZATION (MGL-PAX:READER MGL-BP:-&gt;BATCH-NORMALIZED)"><code>batch-normalization</code></a> the two weight
@@ -5331,7 +5331,7 @@ See <a href="#MGL-BP:DROPOUT%20%28MGL-PAX:ACCESSOR%20MGL-BP:-%3EDROPOUT%29" titl
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/lumps.lisp#L1186" title="View definition">[class]</a></span> <span class="dref-name"> <a href="#MGL-BP:-%3ETANH%20CLASS" >-&gt;tanh</a></span></span> <span class="arglist">
 <a href="#MGL-BP:LUMP%20CLASS" title="MGL-BP:LUMP CLASS">lump</a></span></span></p>
-Applies the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_sinh_.htm" title="TANH (MGL-PAX:CLHS FUNCTION)"><code>tanh</code></a> function to its input in an
+Applies the <a href="https://metaspec.dev/f_sinh.html" title="TANH (MGL-PAX:CLHS FUNCTION)"><code>tanh</code></a> function to its input in an
 elementwise manner. The <a href="#MGL-COMMON:SIZE%20GENERIC-FUNCTION" title="MGL-COMMON:SIZE GENERIC-FUNCTION"><code>size</code></a> of this lump is the size of its input
 which is determined automatically.</li>
 </ul>
@@ -5349,7 +5349,7 @@ which is determined automatically.</li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/lumps.lisp#L1277" title="View definition">[class]</a></span> <span class="dref-name"> <a href="#MGL-BP:-%3ESCALED-TANH%20CLASS" >-&gt;scaled-tanh</a></span></span> <span class="arglist">
 <a href="#MGL-BP:LUMP%20CLASS" title="MGL-BP:LUMP CLASS">lump</a></span></span></p>
-Pretty much like <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_sinh_.htm" title="TANH (MGL-PAX:CLHS FUNCTION)"><code>tanh</code></a> but its input and output is
+Pretty much like <a href="https://metaspec.dev/f_sinh.html" title="TANH (MGL-PAX:CLHS FUNCTION)"><code>tanh</code></a> but its input and output is
 scaled in such a way that the variance of its output is close to 1
 if the variance of its input is close to 1 which is a nice property
 to combat vanishing gradients. The actual function is <code>1.7159 *
@@ -5430,7 +5430,7 @@ The number of inputs in each group.</li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/lumps.lisp#L1580" title="View definition">[class]</a></span> <span class="dref-name"> <a href="#MGL-BP:-%3EMIN%20CLASS" >-&gt;min</a></span></span> <span class="arglist">
 <a href="#MGL-BP:LUMP%20CLASS" title="MGL-BP:LUMP CLASS">lump</a></span></span></p>
-Same as <a href="#MGL-BP:-%3EMAX%20CLASS" title="MGL-BP:-&gt;MAX CLASS"><code>-&gt;max</code></a>, but it computes the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_max_m.htm" title="MIN (MGL-PAX:CLHS FUNCTION)"><code>min</code></a> of groups.
+Same as <a href="#MGL-BP:-%3EMAX%20CLASS" title="MGL-BP:-&gt;MAX CLASS"><code>-&gt;max</code></a>, but it computes the <a href="https://metaspec.dev/f_max.html" title="MIN (MGL-PAX:CLHS FUNCTION)"><code>min</code></a> of groups.
 Rarely useful.</li>
 </ul>
 
@@ -5586,7 +5586,7 @@ s_i = {softmax}(x_1, x_2, ..., x_g) =
 \]
 
 <p>In other words, in the forward phase this lump takes input <code>x</code>,
-computes its elementwise <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_exp_e.htm" title="EXP (MGL-PAX:CLHS FUNCTION)"><code>exp</code></a>, normalizes each group of
+computes its elementwise <a href="https://metaspec.dev/f_exp.html" title="EXP (MGL-PAX:CLHS FUNCTION)"><code>exp</code></a>, normalizes each group of
 <a href="#MGL-COMMON:GROUP-SIZE%20%28MGL-PAX:READER%20MGL-BP:-%3ESOFTMAX-XE-LOSS%29" title="MGL-COMMON:GROUP-SIZE (MGL-PAX:READER MGL-BP:-&gt;SOFTMAX-XE-LOSS)"><code>group-size</code></a> elements to sum to 1 to get
 the softmax which is the result that goes into <a href="#MGL-COMMON:NODES%20GENERIC-FUNCTION" title="MGL-COMMON:NODES GENERIC-FUNCTION"><code>nodes</code></a>. In the
 backward phase, there are two sources of gradients: the lumps that
@@ -5943,7 +5943,7 @@ the size of its inputs. Either input can be a <a href="#MGL-BP:-%3EWEIGHT%20CLAS
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/mgl/blob/629c5cfbcacf28bbd9025bb374a0c073926d6faf/src/lumps.lisp#L2754" title="View definition">[class]</a></span> <span class="dref-name"> <a href="#MGL-BP:-%3ESIN%20CLASS" >-&gt;sin</a></span></span> <span class="arglist">
 <a href="#MGL-BP:LUMP%20CLASS" title="MGL-BP:LUMP CLASS">lump</a></span></span></p>
-Applies the <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_sin_c.htm" title="SIN (MGL-PAX:CLHS FUNCTION)"><code>sin</code></a> function to its input in an
+Applies the <a href="https://metaspec.dev/f_sin.html" title="SIN (MGL-PAX:CLHS FUNCTION)"><code>sin</code></a> function to its input in an
 elementwise manner. The <a href="#MGL-COMMON:SIZE%20GENERIC-FUNCTION" title="MGL-COMMON:SIZE GENERIC-FUNCTION"><code>size</code></a> of this lump is the size of its input
 which is determined automatically.</li>
 </ul>
@@ -6025,7 +6025,7 @@ stands for the initial state of the value cell (<code>c_{-1}</code>). <code>cell
 being <code>nil</code> is equivalent to the state of all zeros.</p>
 <code>activation-fn</code> defaults to <code>-&gt;activation</code>(<a href="#MGL-BP:-%3EACTIVATION%20CLASS" title="MGL-BP:-&gt;ACTIVATION CLASS"><code>0</code></a> <a href="#MGL-BP:-%3EACTIVATION%20FUNCTION" title="MGL-BP:-&gt;ACTIVATION FUNCTION"><code>1</code></a>), but it can be for example
 <a href="#MGL-BP:-%3EBATCH-NORMALIZED-ACTIVATION%20FUNCTION" title="MGL-BP:-&gt;BATCH-NORMALIZED-ACTIVATION FUNCTION"><code>-&gt;batch-normalized-activation</code></a>. In general, functions like the
-aforementioned two with signature like (<code>inputs</code> <a href="http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm" title="&quot;3.4.1&quot; (MGL-PAX:CLHS MGL-PAX:SECTION)"><code>&amp;key</code></a> <code>name</code> <code>size</code>
+aforementioned two with signature like (<code>inputs</code> <a href="https://metaspec.dev/chap-3.html#sec_3_4_1" title="&quot;3.4.1&quot; (MGL-PAX:CLHS MGL-PAX:SECTION)"><code>&amp;key</code></a> <code>name</code> <code>size</code>
 <code>peepholes</code>) can be passed as <code>activation-fn</code>.</li>
 </ul>
 
@@ -6175,7 +6175,7 @@ to human reference translations.</p>
 
 <p><code>candidates</code> (keyed by <code>candidate-key</code>) and <code>references</code> (keyed by
 <code>reference-key</code>) are sequences of sentences. A sentence is a sequence
-of words. Words are compared with <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a>, and may be any kind of
+of words. Words are compared with <a href="https://metaspec.dev/f_equal.html" title="EQUAL (MGL-PAX:CLHS FUNCTION)"><code>equal</code></a>, and may be any kind of
 object (not necessarily strings).</p>
 
 <p>Currently there is no support for multiple reference translations. <code>n</code>
@@ -7009,7 +7009,7 @@ t</span></span></li>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-09T15:53:08Z]</h6>
+<h6>[Generated 2026-12-09T16:52:59Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

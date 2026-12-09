@@ -3865,7 +3865,7 @@ SBCL.
 
 [0321]: #TRY:ERROR*%20CONDITION "TRY:ERROR* CONDITION"
 
-[03c7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm "FUNCALL (MGL-PAX:CLHS FUNCTION)"
+[03c7]: https://metaspec.dev/f_funcall.html "FUNCALL (MGL-PAX:CLHS FUNCTION)"
 
 [03ec]: #TRY:@CATEGORIES%20MGL-PAX:SECTION "Categories"
 
@@ -3881,37 +3881,37 @@ SBCL.
 
 [0c39]: #TRY:*TRY-COLLECT*%20VARIABLE "TRY:*TRY-COLLECT* VARIABLE"
 
-[0d57]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"
+[0d57]: https://metaspec.dev/t_short-float.html "DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"
 
 [0d7a]: #TRY:@TRYVAR%20MGL-PAX:GLOSSARY-TERM "Try var"
 
-[0e59]: http://www.lispworks.com/documentation/HyperSpec/Body/f_gensym.htm "GENSYM (MGL-PAX:CLHS FUNCTION)"
+[0e59]: https://metaspec.dev/f_gensym.html "GENSYM (MGL-PAX:CLHS FUNCTION)"
 
 [0f05]: #TRY:TRIAL%20%28MGL-PAX:READER%20TRY:TRIAL-EVENT%29 "TRY:TRIAL (MGL-PAX:READER TRY:TRIAL-EVENT)"
 
-[1013]: http://www.lispworks.com/documentation/HyperSpec/Body/f_not.htm "NOT (MGL-PAX:CLHS FUNCTION)"
+[1013]: https://metaspec.dev/f_not.html "NOT (MGL-PAX:CLHS FUNCTION)"
 
 [12ce]: #TRY:INVOKES-DEBUGGER%20MGL-PAX:MACRO "TRY:INVOKES-DEBUGGER MGL-PAX:MACRO"
 
-[1383]: http://www.lispworks.com/documentation/HyperSpec/Body/s_flet_.htm "MACROLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[1383]: https://metaspec.dev/s_flet.html "MACROLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [162a]: #TRY:MATCH-VALUES%20MGL-PAX:MACRO "TRY:MATCH-VALUES MGL-PAX:MACRO"
 
 [1720]: #TRY:@EXPLICIT-TRY%20MGL-PAX:SECTION "Explicit `try`"
 
-[1867]: http://www.lispworks.com/documentation/HyperSpec/Body/r_contin.htm "CONTINUE (MGL-PAX:CLHS RESTART)"
+[1867]: https://metaspec.dev/r_continue.html "CONTINUE (MGL-PAX:CLHS RESTART)"
 
 [18ff]: #TRY:*TRY-DEBUG*%20VARIABLE "TRY:*TRY-DEBUG* VARIABLE"
 
 [19f3]: #TRY:CAPTURE%20MGL-PAX:MACRO "TRY:CAPTURE MGL-PAX:MACRO"
 
-[1cdc]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debugg.htm "*DEBUGGER-HOOK* (MGL-PAX:CLHS VARIABLE)"
+[1cdc]: https://metaspec.dev/v_stdebugger-hookst.html "*DEBUGGER-HOOK* (MGL-PAX:CLHS VARIABLE)"
 
-[1d5a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_pkg.htm "PACKAGE (MGL-PAX:CLHS CLASS)"
+[1d5a]: https://metaspec.dev/t_package.html "PACKAGE (MGL-PAX:CLHS CLASS)"
 
 [1d97]: #TRY:WITH-EXPECTED-OUTCOME%20MGL-PAX:MACRO "TRY:WITH-EXPECTED-OUTCOME MGL-PAX:MACRO"
 
-[1eb3]: http://www.lispworks.com/documentation/HyperSpec/Body/f_1pl_1_.htm "1+ (MGL-PAX:CLHS FUNCTION)"
+[1eb3]: https://metaspec.dev/f_1pl.html "1+ (MGL-PAX:CLHS FUNCTION)"
 
 [20d8]: #TRY:@EXPLICIT-CAPTURES%20MGL-PAX:SECTION "Explicit Captures"
 
@@ -3927,7 +3927,7 @@ SBCL.
 
 [247c]: #TRY:ACT%20CONDITION "TRY:ACT CONDITION"
 
-[25f5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_null.htm "NULL (MGL-PAX:CLHS FUNCTION)"
+[25f5]: https://metaspec.dev/f_null.html "NULL (MGL-PAX:CLHS FUNCTION)"
 
 [2656]: #TRY:OUTCOME%20CONDITION "TRY:OUTCOME CONDITION"
 
@@ -3941,17 +3941,17 @@ SBCL.
 
 [30c9]: #TRY:EXPECTED-VERDICT-FAILURE%20CONDITION "TRY:EXPECTED-VERDICT-FAILURE CONDITION"
 
-[31a6]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"
+[31a6]: https://metaspec.dev/t_short-float.html "SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"
 
 [351f]: #TRY:CAPTURE-VALUES%20MGL-PAX:MACRO "TRY:CAPTURE-VALUES MGL-PAX:MACRO"
 
-[35ba]: http://www.lispworks.com/documentation/HyperSpec/Body/f_error.htm "ERROR (MGL-PAX:CLHS FUNCTION)"
+[35ba]: https://metaspec.dev/f_error.html "ERROR (MGL-PAX:CLHS FUNCTION)"
 
 [37c1]: #TRY:@MISC-CHECKS%20MGL-PAX:SECTION "Miscellaneous Checks"
 
 [38e8]: #TRY:*RERUN-CONTEXT*%20VARIABLE "TRY:*RERUN-CONTEXT* VARIABLE"
 
-[39df]: http://www.lispworks.com/documentation/HyperSpec/Body/m_w_std_.htm "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[39df]: https://metaspec.dev/m_with-standard-io-syntax.html "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3ace]: #TRY:BACKTRACE-OF%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29 "TRY:BACKTRACE-OF (MGL-PAX:READER TRY:UNHANDLED-ERROR)"
 
@@ -3965,9 +3965,9 @@ SBCL.
 
 [3eef]: #TRY:@IMPLEMENTATION-NOTES%20MGL-PAX:SECTION "Implementation Notes"
 
-[3eef7]: http://www.lispworks.com/documentation/HyperSpec/Body/s_ret_fr.htm "RETURN-FROM (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[3eef7]: https://metaspec.dev/s_return-from.html "RETURN-FROM (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[4444]: http://www.lispworks.com/documentation/HyperSpec/Body/m_mult_1.htm "MULTIPLE-VALUE-LIST (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[4444]: https://metaspec.dev/m_multiple-value-list.html "MULTIPLE-VALUE-LIST (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [47d5]: #TRY:SUB%20STRUCTURE "TRY:SUB STRUCTURE"
 
@@ -3977,7 +3977,7 @@ SBCL.
 
 [4c86]: #TRY:@EMACS%20MGL-PAX:SECTION "Emacs Integration"
 
-[4e46]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_.htm "FIND (MGL-PAX:CLHS FUNCTION)"
+[4e46]: https://metaspec.dev/f_find.html "FIND (MGL-PAX:CLHS FUNCTION)"
 
 [4f9f]: #TRY:ABORT-TRIAL%20FUNCTION "TRY:ABORT-TRIAL FUNCTION"
 
@@ -3993,7 +3993,7 @@ SBCL.
 
 [52e5]: #TRY:@COLLECT%20MGL-PAX:SECTION "Collecting Events"
 
-[5333]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "> (MGL-PAX:CLHS FUNCTION)"
+[5333]: https://metaspec.dev/f_eq_2.html "> (MGL-PAX:CLHS FUNCTION)"
 
 [5355]: #TRY:@TRIAL-RESTARTS%20MGL-PAX:SECTION "Trial Restarts"
 
@@ -4005,19 +4005,19 @@ SBCL.
 
 [5786]: #TRY:VERDICT-SKIP%20CONDITION "TRY:VERDICT-SKIP CONDITION"
 
-[59c3]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_h.htm#handle "\"handle\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[59c3]: https://metaspec.dev/chap-26.html#gl_h.htm#handle "\"handle\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
-[5b0b]: http://www.lispworks.com/documentation/HyperSpec/Body/m_return.htm "RETURN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[5b0b]: https://metaspec.dev/m_return.html "RETURN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [5d4a]: #TRY:RUNNINGP%20FUNCTION "TRY:RUNNINGP FUNCTION"
 
 [5e1a]: #TRY:@TRIAL-VERDICTS%20MGL-PAX:SECTION "Trial Verdicts"
 
-[5ed1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pkg.htm "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
+[5ed1]: https://metaspec.dev/v_stpackagest.html "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
 
-[609c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fmakun.htm "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
+[609c]: https://metaspec.dev/f_fmakunbound.html "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
 
 [609c7]: #TRY:EXPECTED-RESULT-SUCCESS%20CONDITION "TRY:EXPECTED-RESULT-SUCCESS CONDITION"
 
@@ -4025,17 +4025,17 @@ SBCL.
 
 [6300]: pax-manual.md#MGL-PAX:@TRANSCRIPTS%20MGL-PAX:SECTION "Transcripts"
 
-[6384]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRIN1 (MGL-PAX:CLHS FUNCTION)"
+[6384]: https://metaspec.dev/f_write.html "PRIN1 (MGL-PAX:CLHS FUNCTION)"
 
 [63db]: #TRY:*RERUN*%20VARIABLE "TRY:*RERUN* VARIABLE"
 
-[650d]: http://www.lispworks.com/documentation/HyperSpec/Body/a_lambda.htm "LAMBDA (MGL-PAX:CLHS NIL)"
+[650d]: https://metaspec.dev/x_lambda.html "LAMBDA (MGL-PAX:CLHS NIL)"
 
-[6651]: http://www.lispworks.com/documentation/HyperSpec/Body/f_descri.htm "DESCRIBE (MGL-PAX:CLHS FUNCTION)"
+[6651]: https://metaspec.dev/f_describe.html "DESCRIBE (MGL-PAX:CLHS FUNCTION)"
 
-[669b]: http://www.lispworks.com/documentation/HyperSpec/Body/a_error.htm "ERROR (MGL-PAX:CLHS NIL)"
+[669b]: https://metaspec.dev/x_error.html "ERROR (MGL-PAX:CLHS NIL)"
 
-[676d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRINC (MGL-PAX:CLHS FUNCTION)"
+[676d]: https://metaspec.dev/f_write.html "PRINC (MGL-PAX:CLHS FUNCTION)"
 
 [6910]: #TRY:WITH-TESTS-RUN%20MGL-PAX:MACRO "TRY:WITH-TESTS-RUN MGL-PAX:MACRO"
 
@@ -4073,17 +4073,17 @@ SBCL.
 
 [826a]: #TRY:ABORT-CHECK%20FUNCTION "TRY:ABORT-CHECK FUNCTION"
 
-[83e1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cnd.htm "CONDITION (MGL-PAX:CLHS CONDITION)"
+[83e1]: https://metaspec.dev/t_condition.html "CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [856d]: #TRY:*DEBUG*%20VARIABLE "TRY:*DEBUG* VARIABLE"
 
 [8620]: #TRY:EXPECTED-FAILURE%20TYPE "TRY:EXPECTED-FAILURE TYPE"
 
-[87a5]: http://www.lispworks.com/documentation/HyperSpec/Body/a_contin.htm "CONTINUE (MGL-PAX:CLHS NIL)"
+[87a5]: https://metaspec.dev/x_continue.html "CONTINUE (MGL-PAX:CLHS NIL)"
 
 [886e]: #TRY:@COUNT%20MGL-PAX:SECTION "Counting Events"
 
-[8aea]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_f.htm#function_designator "\"function designator\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[8aea]: https://metaspec.dev/chap-26.html#gl_f.htm#function_designator "\"function designator\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [8b69]: #TRY:REPLAY-EVENTS%20FUNCTION "TRY:REPLAY-EVENTS FUNCTION"
 
@@ -4091,13 +4091,13 @@ SBCL.
 
 [8ec3]: #TRY:ABORT*%20CONDITION "TRY:ABORT* CONDITION"
 
-[8f49]: http://www.lispworks.com/documentation/HyperSpec/Body/f_signal.htm "SIGNAL (MGL-PAX:CLHS FUNCTION)"
+[8f49]: https://metaspec.dev/f_signal.html "SIGNAL (MGL-PAX:CLHS FUNCTION)"
 
 [8f5d]: #TRY:WITH-TEST%20MGL-PAX:MACRO "TRY:WITH-TEST MGL-PAX:MACRO"
 
 [8f78]: #TRY:UNHANDLED-ERROR%20CONDITION "TRY:UNHANDLED-ERROR CONDITION"
 
-[8f7a]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_lev.htm "*PRINT-LENGTH* (MGL-PAX:CLHS VARIABLE)"
+[8f7a]: https://metaspec.dev/v_stprint-levelst.html "*PRINT-LENGTH* (MGL-PAX:CLHS VARIABLE)"
 
 [8f9f]: #TRY:*N-RECENT-TRIALS*%20VARIABLE "TRY:*N-RECENT-TRIALS* VARIABLE"
 
@@ -4107,13 +4107,13 @@ SBCL.
 
 [955d]: #TRY:EVENT%20CONDITION "TRY:EVENT CONDITION"
 
-[95bb]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fbound.htm "FBOUNDP (MGL-PAX:CLHS FUNCTION)"
+[95bb]: https://metaspec.dev/f_fboundp.html "FBOUNDP (MGL-PAX:CLHS FUNCTION)"
 
-[97ee]: http://www.lispworks.com/documentation/HyperSpec/Body/m_assert.htm "ASSERT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[97ee]: https://metaspec.dev/m_assert.html "ASSERT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [99d0]: #TRY:TRIAL%20CLASS "TRY:TRIAL CLASS"
 
-[9c9c]: http://www.lispworks.com/documentation/HyperSpec/Body/s_eval_w.htm "EVAL-WHEN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9c9c]: https://metaspec.dev/s_eval-when.html "EVAL-WHEN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [9fa9]: #TRY:@COMPARING-FLOATS%20MGL-PAX:SECTION "Comparing Floats"
 
@@ -4127,7 +4127,7 @@ SBCL.
 
 [aaf2]: #TRY:@EVENTS%20MGL-PAX:SECTION "Events"
 
-[ad78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_format.htm "FORMAT (MGL-PAX:CLHS FUNCTION)"
+[ad78]: https://metaspec.dev/f_format.html "FORMAT (MGL-PAX:CLHS FUNCTION)"
 
 [afb9]: #TRY:@PRINTING-EVENTS%20MGL-PAX:SECTION "Printing Events"
 
@@ -4153,33 +4153,33 @@ SBCL.
 
 [b72c]: #TRY:UNEXPECTED-RESULT-SUCCESS%20CONDITION "TRY:UNEXPECTED-RESULT-SUCCESS CONDITION"
 
-[b815]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_n.htm#non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b815]: https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [b949]: #TRY:@TUTORIAL%20MGL-PAX:SECTION "Tutorial"
 
-[b94a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mismat.htm "MISMATCH (MGL-PAX:CLHS FUNCTION)"
+[b94a]: https://metaspec.dev/f_mismatch.html "MISMATCH (MGL-PAX:CLHS FUNCTION)"
 
 [bb56]: #TRY:@CHECKS%20MGL-PAX:SECTION "Checks"
 
-[bba7]: http://www.lispworks.com/documentation/HyperSpec/Body/09_adbd.htm "\"9.1.4.2.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[bba7]: https://metaspec.dev/chap-9.html#sec_9_1_4_2_4 "\"9.1.4.2.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [c1f6]: #TRY:%25%25%20MACROLET "TRY:%% MACROLET"
 
-[c3a0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "< (MGL-PAX:CLHS FUNCTION)"
+[c3a0]: https://metaspec.dev/f_eq_2.html "< (MGL-PAX:CLHS FUNCTION)"
 
 [c759]: #TRY:@GLOSSARY%20MGL-PAX:SECTION "Glossary"
 
 [c864]: #TRY:*TRY-PRINTER*%20VARIABLE "TRY:*TRY-PRINTER* VARIABLE"
 
-[c8cb]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_cir.htm "*PRINT-CIRCLE* (MGL-PAX:CLHS VARIABLE)"
+[c8cb]: https://metaspec.dev/v_stprint-circlest.html "*PRINT-CIRCLE* (MGL-PAX:CLHS VARIABLE)"
 
-[c93f]: http://www.lispworks.com/documentation/HyperSpec/Body/s_unwind.htm "UNWIND-PROTECT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[c93f]: https://metaspec.dev/s_unwind-protect.html "UNWIND-PROTECT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [c96a]: #TRY:EXPECTED-SUCCESS%20TYPE "TRY:EXPECTED-SUCCESS TYPE"
 
 [cc23]: #TRY:*PRINT-PARENT*%20VARIABLE "TRY:*PRINT-PARENT* VARIABLE"
 
-[cdba]: http://www.lispworks.com/documentation/HyperSpec/Body/f_uninte.htm "UNINTERN (MGL-PAX:CLHS FUNCTION)"
+[cdba]: https://metaspec.dev/f_unintern.html "UNINTERN (MGL-PAX:CLHS FUNCTION)"
 
 [cdc3]: #TRY:@TESTABLES%20MGL-PAX:SECTION "Testables"
 
@@ -4189,15 +4189,15 @@ SBCL.
 
 [cfd3]: #TRY:*RUN-DEFTEST-WHEN*%20VARIABLE "TRY:*RUN-DEFTEST-WHEN* VARIABLE"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
-[d2d8]: http://www.lispworks.com/documentation/HyperSpec/Body/s_block.htm "BLOCK (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[d2d8]: https://metaspec.dev/s_block.html "BLOCK (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [d4ce]: #TRY:@EVENT-RESTARTS%20MGL-PAX:SECTION "Event Restarts"
 
-[d5a2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_car_c.htm "CAR (MGL-PAX:CLHS FUNCTION)"
+[d5a2]: https://metaspec.dev/f_car.html "CAR (MGL-PAX:CLHS FUNCTION)"
 
-[d5a9]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stream.htm "STREAM (MGL-PAX:CLHS CLASS)"
+[d5a9]: https://metaspec.dev/t_stream.html "STREAM (MGL-PAX:CLHS CLASS)"
 
 [d5ea]: #TRY:FAIL%20TYPE "TRY:FAIL TYPE"
 
@@ -4207,9 +4207,9 @@ SBCL.
 
 [daeb]: #TRY:UNEXPECTED-RESULT-FAILURE%20CONDITION "TRY:UNEXPECTED-RESULT-FAILURE CONDITION"
 
-[db03]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eql.htm "EQL (MGL-PAX:CLHS FUNCTION)"
+[db03]: https://metaspec.dev/f_eql.html "EQL (MGL-PAX:CLHS FUNCTION)"
 
-[dbd4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_vals_l.htm "VALUES-LIST (MGL-PAX:CLHS FUNCTION)"
+[dbd4]: https://metaspec.dev/f_values-list.html "VALUES-LIST (MGL-PAX:CLHS FUNCTION)"
 
 [dc28]: #TRY:@TESTS%20MGL-PAX:SECTION "Tests"
 
@@ -4223,17 +4223,17 @@ SBCL.
 
 [e514]: #TRY:@OUTCOMES%20MGL-PAX:SECTION "Outcomes"
 
-[e52f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "= (MGL-PAX:CLHS FUNCTION)"
+[e52f]: https://metaspec.dev/f_eq_2.html "= (MGL-PAX:CLHS FUNCTION)"
 
 [e6be]: #TRY:@TRIALS%20MGL-PAX:SECTION "Trials"
 
-[e760]: http://www.lispworks.com/documentation/HyperSpec/Body/s_throw.htm "THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[e760]: https://metaspec.dev/s_throw.html "THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [e7ca]: #TRY:DEFTEST%20MGL-PAX:MACRO "TRY:DEFTEST MGL-PAX:MACRO"
 
 [e80e]: #TRY:FAILS%20MGL-PAX:MACRO "TRY:FAILS MGL-PAX:MACRO"
 
-[e8d7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_endp.htm "ENDP (MGL-PAX:CLHS FUNCTION)"
+[e8d7]: https://metaspec.dev/f_endp.html "ENDP (MGL-PAX:CLHS FUNCTION)"
 
 [e949]: #TRY:*CATEGORIES*%20VARIABLE "TRY:*CATEGORIES* VARIABLE"
 
@@ -4247,15 +4247,15 @@ SBCL.
 
 [f45a]: #TRY:SKIP-TRIAL%20FUNCTION "TRY:SKIP-TRIAL FUNCTION"
 
-[f472]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f472]: https://metaspec.dev/m_defun.html "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[f4bf]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*QUERY-IO* (MGL-PAX:CLHS VARIABLE)"
+[f4bf]: https://metaspec.dev/v_stdebug-iost.html "*QUERY-IO* (MGL-PAX:CLHS VARIABLE)"
 
 [f58d]: #TRY:LEAF%20CONDITION "TRY:LEAF CONDITION"
 
 [f7f7]: #TRY:@CHECK-LIBRARY%20MGL-PAX:SECTION "Check Library"
 
-[f8bf]: http://www.lispworks.com/documentation/HyperSpec/Body/f_set_di.htm "SET-DIFFERENCE (MGL-PAX:CLHS FUNCTION)"
+[f8bf]: https://metaspec.dev/f_set-difference.html "SET-DIFFERENCE (MGL-PAX:CLHS FUNCTION)"
 
 [f92d]: #TRY:FAILURE%20CONDITION "TRY:FAILURE CONDITION"
 
@@ -4265,7 +4265,7 @@ SBCL.
 
 [fb53]: #TRY:*IS-CAPTURES*%20VARIABLE "TRY:*IS-CAPTURES* VARIABLE"
 
-[fd3c]: http://www.lispworks.com/documentation/HyperSpec/Body/m_handle.htm "HANDLER-BIND (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[fd3c]: https://metaspec.dev/m_handler-bind.html "HANDLER-BIND (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [fdf4]: #TRY:UNEXPECTED-VERDICT-FAILURE%20CONDITION "TRY:UNEXPECTED-VERDICT-FAILURE CONDITION"
 

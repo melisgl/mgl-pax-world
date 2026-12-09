@@ -2282,11 +2282,11 @@ code.
 
 [412f]: #LMDB:ENV%20CLASS "LMDB:ENV CLASS"
 
-[4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[4336]: https://metaspec.dev/chap-3.html#sec_3_4_1 "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [4437]: #LMDB:DROP-DB%20FUNCTION "LMDB:DROP-DB FUNCTION"
 
-[451a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_smp_ar.htm "SIMPLE-ARRAY (MGL-PAX:CLHS TYPE)"
+[451a]: https://metaspec.dev/t_simple-array.html "SIMPLE-ARRAY (MGL-PAX:CLHS TYPE)"
 
 [471b]: #LMDB:@LMDB%2FPOSITIONING-CURSORS%20MGL-PAX:SECTION "Positioning cursors"
 
@@ -2308,13 +2308,13 @@ code.
 
 [5902]: #LMDB:CURSOR-VALUE%20FUNCTION "LMDB:CURSOR-VALUE FUNCTION"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
 [5d07]: #LMDB:OCTETS-TO-UINT64%20FUNCTION "LMDB:OCTETS-TO-UINT64 FUNCTION"
 
 [5fe3]: #LMDB:CURSOR-PREV-DUP%20FUNCTION "LMDB:CURSOR-PREV-DUP FUNCTION"
 
-[6098]: http://www.lispworks.com/documentation/HyperSpec/Body/t_vector.htm "VECTOR (MGL-PAX:CLHS CLASS)"
+[6098]: https://metaspec.dev/t_vector.html "VECTOR (MGL-PAX:CLHS CLASS)"
 
 [60cd]: #LMDB:@LMDB%2FOVERRIDING-ENCODINGS%20MGL-PAX:SECTION "Overriding encodings"
 
@@ -2364,7 +2364,7 @@ code.
 
 [a14f]: #LMDB:@LMDB%2FTHE-UNNAMED-DATABASE%20MGL-PAX:SECTION "The unnamed database"
 
-[a237]: http://www.lispworks.com/documentation/HyperSpec/Body/t_cons.htm "CONS (MGL-PAX:CLHS CLASS)"
+[a237]: https://metaspec.dev/t_cons.html "CONS (MGL-PAX:CLHS CLASS)"
 
 [a56d]: #LMDB:CURSOR-PUT%20FUNCTION "LMDB:CURSOR-PUT FUNCTION"
 
@@ -2376,7 +2376,7 @@ code.
 
 [ad52]: #LMDB:RESET-TXN%20FUNCTION "LMDB:RESET-TXN FUNCTION"
 
-[af00]: http://www.lispworks.com/documentation/HyperSpec/Body/e_seriou.htm "SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"
+[af00]: https://metaspec.dev/t_serious-condition.html "SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [af06]: #LMDB:@LMDB%2FSAFETY%20MGL-PAX:SECTION "Safety"
 
@@ -2388,7 +2388,7 @@ code.
 
 [b473]: #LMDB:COMMIT-TXN%20FUNCTION "LMDB:COMMIT-TXN FUNCTION"
 
-[b93c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_string.htm "STRING (MGL-PAX:CLHS CLASS)"
+[b93c]: https://metaspec.dev/t_string.html "STRING (MGL-PAX:CLHS CLASS)"
 
 [b9c5]: #LMDB:OCTETS%20TYPE "LMDB:OCTETS TYPE"
 
@@ -2408,7 +2408,7 @@ code.
 
 [d0ca]: #LMDB:@LMDB%2FENVIRONMENTS%20MGL-PAX:SECTION "Environments"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
 [d4a7]: #LMDB:*KEY-DECODER*%20VARIABLE "LMDB:*KEY-DECODER* VARIABLE"
 
@@ -2416,7 +2416,7 @@ code.
 
 [d4f9]: #LMDB:CURSOR-NEXT%20FUNCTION "LMDB:CURSOR-NEXT FUNCTION"
 
-[d5a2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_car_c.htm "CAR (MGL-PAX:CLHS FUNCTION)"
+[d5a2]: https://metaspec.dev/f_car.html "CAR (MGL-PAX:CLHS FUNCTION)"
 
 [d66b]: #LMDB:@LMDB%2FMISC-ENV%20MGL-PAX:SECTION "Miscellaneous environment functions"
 
@@ -2424,7 +2424,7 @@ code.
 
 [d9f2]: trivial-utf-8-manual.md#%22trivial-utf-8%22%20ASDF%2FSYSTEM:SYSTEM "\"trivial-utf-8\" ASDF/SYSTEM:SYSTEM"
 
-[e012]: http://www.lispworks.com/documentation/HyperSpec/Body/f_car_c.htm "CDR (MGL-PAX:CLHS FUNCTION)"
+[e012]: https://metaspec.dev/f_car.html "CDR (MGL-PAX:CLHS FUNCTION)"
 
 [e274]: #LMDB:LMDB-TXN-READ-ONLY-ERROR%20CONDITION "LMDB:LMDB-TXN-READ-ONLY-ERROR CONDITION"
 

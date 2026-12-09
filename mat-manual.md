@@ -2139,17 +2139,17 @@ instead.
 
 [0706]: cube-manual.md#MGL-CUBE:WITH-FACET%20MGL-PAX:MACRO "MGL-CUBE:WITH-FACET MGL-PAX:MACRO"
 
-[0771]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sinh_.htm "SINH (MGL-PAX:CLHS FUNCTION)"
+[0771]: https://metaspec.dev/f_sinh.html "SINH (MGL-PAX:CLHS FUNCTION)"
 
 [0789]: #MGL-MAT:CUDA-HOST-ARRAY%20MGL-CUBE:FACET-NAME "MGL-MAT:CUDA-HOST-ARRAY MGL-CUBE:FACET-NAME"
 
 [086b]: #MGL-MAT:@MAT-BASICS%20MGL-PAX:SECTION "Basics"
 
-[0d57]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"
+[0d57]: https://metaspec.dev/t_short-float.html "DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"
 
 [0ecb]: #MGL-MAT:REPLACE%21%20FUNCTION "MGL-MAT:REPLACE! FUNCTION"
 
-[1023]: http://www.lispworks.com/documentation/HyperSpec/Body/f_elt.htm "ELT (MGL-PAX:CLHS FUNCTION)"
+[1023]: https://metaspec.dev/f_elt.html "ELT (MGL-PAX:CLHS FUNCTION)"
 
 [1354]: #MGL-MAT:CTYPE%20TYPE "MGL-MAT:CTYPE TYPE"
 
@@ -2161,11 +2161,11 @@ instead.
 
 [1f37]: #MGL-MAT:*PRINT-MAT*%20VARIABLE "MGL-MAT:*PRINT-MAT* VARIABLE"
 
-[1f99]: http://www.lispworks.com/documentation/HyperSpec/Body/t_array.htm "ARRAY (MGL-PAX:CLHS CLASS)"
+[1f99]: https://metaspec.dev/t_array.html "ARRAY (MGL-PAX:CLHS CLASS)"
 
 [1fda]: #MGL-MAT:BACKING-ARRAY%20MGL-CUBE:FACET-NAME "MGL-MAT:BACKING-ARRAY MGL-CUBE:FACET-NAME"
 
-[2053]: http://www.lispworks.com/documentation/HyperSpec/Body/f_row_ma.htm "ROW-MAJOR-AREF (MGL-PAX:CLHS FUNCTION)"
+[2053]: https://metaspec.dev/f_row-major-aref.html "ROW-MAJOR-AREF (MGL-PAX:CLHS FUNCTION)"
 
 [2cbb]: #MGL-MAT:@MAT-SHAPING-COMPARISON-TO-LISP%20MGL-PAX:SECTION "Comparison to Lisp Arrays"
 
@@ -2173,7 +2173,7 @@ instead.
 
 [3046]: #MGL-MAT:*DEFAULT-MAT-CTYPE*%20VARIABLE "MGL-MAT:*DEFAULT-MAT-CTYPE* VARIABLE"
 
-[31a6]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"
+[31a6]: https://metaspec.dev/t_short-float.html "SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"
 
 [3573]: #MGL-MAT:MAT-SIZE%20%28MGL-PAX:READER%20MGL-MAT:MAT%29 "MGL-MAT:MAT-SIZE (MGL-PAX:READER MGL-MAT:MAT)"
 
@@ -2203,7 +2203,7 @@ instead.
 
 [47eb]: #MGL-MAT:CUDA-ENABLED%20%28MGL-PAX:ACCESSOR%20MGL-MAT:MAT%29 "MGL-MAT:CUDA-ENABLED (MGL-PAX:ACCESSOR MGL-MAT:MAT)"
 
-[4821]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ar_tot.htm "ARRAY-TOTAL-SIZE (MGL-PAX:CLHS FUNCTION)"
+[4821]: https://metaspec.dev/f_array-total-size.html "ARRAY-TOTAL-SIZE (MGL-PAX:CLHS FUNCTION)"
 
 [4958]: #MGL-MAT:@MAT-BLAS%20MGL-PAX:SECTION "BLAS Operations"
 
@@ -2215,25 +2215,25 @@ instead.
 
 [5212]: #MGL-MAT:@MAT-CUDA%20MGL-PAX:SECTION "CUDA"
 
-[524a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sin_c.htm "TAN (MGL-PAX:CLHS FUNCTION)"
+[524a]: https://metaspec.dev/f_sin.html "TAN (MGL-PAX:CLHS FUNCTION)"
 
 [545d]: #MGL-MAT:@MAT-DESTRUCTIVE-API%20MGL-PAX:SECTION "Destructive API"
 
 [54ea]: #MGL-MAT:@MAT-LINKS%20MGL-PAX:SECTION "Links"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
 [5ef5]: sbcl-manual.md#ARRAY%20DREF:FOREIGN-TYPE "ARRAY DREF:FOREIGN-TYPE"
 
 [62f5]: #MGL-MAT:MAT-CTYPE%20%28MGL-PAX:READER%20MGL-MAT:MAT%29 "MGL-MAT:MAT-CTYPE (MGL-PAX:READER MGL-MAT:MAT)"
 
-[64f7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_realpa.htm "REALPART (MGL-PAX:CLHS FUNCTION)"
+[64f7]: https://metaspec.dev/f_realpart.html "REALPART (MGL-PAX:CLHS FUNCTION)"
 
 [69de]: cube-manual.md#MGL-CUBE:DIRECTION%20TYPE "MGL-CUBE:DIRECTION TYPE"
 
 [6a5e]: #MGL-MAT:*DEFAULT-LISP-KERNEL-DECLARATIONS*%20VARIABLE "MGL-MAT:*DEFAULT-LISP-KERNEL-DECLARATIONS* VARIABLE"
 
-[6c28]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ar_dim.htm "ARRAY-DIMENSION (MGL-PAX:CLHS FUNCTION)"
+[6c28]: https://metaspec.dev/f_array-dimension.html "ARRAY-DIMENSION (MGL-PAX:CLHS FUNCTION)"
 
 [6d14]: #MGL-MAT:MAT%20CLASS "MGL-MAT:MAT CLASS"
 
@@ -2245,7 +2245,7 @@ instead.
 
 [713f]: cube-manual.md "Cube Manual"
 
-[72ba]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ar_row.htm "ARRAY-ROW-MAJOR-INDEX (MGL-PAX:CLHS FUNCTION)"
+[72ba]: https://metaspec.dev/f_array-row-major-index.html "ARRAY-ROW-MAJOR-INDEX (MGL-PAX:CLHS FUNCTION)"
 
 [7332]: #MGL-MAT:*N-MEMCPY-DEVICE-TO-HOST*%20VARIABLE "MGL-MAT:*N-MEMCPY-DEVICE-TO-HOST* VARIABLE"
 
@@ -2277,21 +2277,21 @@ instead.
 
 [8f0e]: #MGL-MAT:@MAT-EXTENSIONS%20MGL-PAX:SECTION "Writing Extensions"
 
-[92ab]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ar.htm "MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"
+[92ab]: https://metaspec.dev/f_make-array.html "MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"
 
 [93e1]: #MGL-MAT:@MAT-CUDA-EXTENSIONS%20MGL-PAX:SECTION "CUDA Extensions"
 
-[993b]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sinh_.htm "TANH (MGL-PAX:CLHS FUNCTION)"
+[993b]: https://metaspec.dev/f_sinh.html "TANH (MGL-PAX:CLHS FUNCTION)"
 
 [9d0b]: #MGL-MAT:*N-MEMCPY-HOST-TO-DEVICE*%20VARIABLE "MGL-MAT:*N-MEMCPY-HOST-TO-DEVICE* VARIABLE"
 
 [9fff]: #MGL-MAT:WITH-SYNCING-CUDA-FACETS%20MGL-PAX:MACRO "MGL-MAT:WITH-SYNCING-CUDA-FACETS MGL-PAX:MACRO"
 
-[a138]: http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[a138]: https://metaspec.dev/m_setf.html "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [a5a6]: cube-manual.md#MGL-CUBE:@CUBE-SYNCHRONIZATION%20MGL-PAX:SECTION "Synchronization"
 
-[a78a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_map_in.htm "MAP-INTO (MGL-PAX:CLHS FUNCTION)"
+[a78a]: https://metaspec.dev/f_map-into.html "MAP-INTO (MGL-PAX:CLHS FUNCTION)"
 
 [a9da]: #MGL-MAT:*MAT-HEADERS*%20VARIABLE "MGL-MAT:*MAT-HEADERS* VARIABLE"
 
@@ -2305,19 +2305,19 @@ instead.
 
 [b116]: #MGL-MAT:@MAT-CUBLAS%20MGL-PAX:SECTION "CUBLAS"
 
-[b315]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ar_d_1.htm "ARRAY-DIMENSIONS (MGL-PAX:CLHS FUNCTION)"
+[b315]: https://metaspec.dev/f_array-dimensions.html "ARRAY-DIMENSIONS (MGL-PAX:CLHS FUNCTION)"
 
 [b6a7]: #MGL-MAT:@MAT-SHAPING-DESTRUCTIVE%20MGL-PAX:SECTION "Destructive Shaping"
 
-[bc8c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_exp_e.htm "EXP (MGL-PAX:CLHS FUNCTION)"
+[bc8c]: https://metaspec.dev/f_exp.html "EXP (MGL-PAX:CLHS FUNCTION)"
 
-[bd19]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ar_dis.htm "ARRAY-DISPLACEMENT (MGL-PAX:CLHS FUNCTION)"
+[bd19]: https://metaspec.dev/f_array-displacement.html "ARRAY-DISPLACEMENT (MGL-PAX:CLHS FUNCTION)"
 
 [c442]: #MGL-MAT:USE-CUDA-P%20FUNCTION "MGL-MAT:USE-CUDA-P FUNCTION"
 
 [c44d]: cube-manual.md#MGL-CUBE:WITH-FACET-BARRIER%20MGL-PAX:MACRO "MGL-CUBE:WITH-FACET-BARRIER MGL-PAX:MACRO"
 
-[c4a3]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sin_c.htm "COS (MGL-PAX:CLHS FUNCTION)"
+[c4a3]: https://metaspec.dev/f_sin.html "COS (MGL-PAX:CLHS FUNCTION)"
 
 [c4f8]: #MGL-MAT:MAT-MAX-SIZE%20%28MGL-PAX:READER%20MGL-MAT:MAT%29 "MGL-MAT:MAT-MAX-SIZE (MGL-PAX:READER MGL-MAT:MAT)"
 
@@ -2331,7 +2331,7 @@ instead.
 
 [cdc3]: #MGL-MAT:FOREIGN-ARRAY%20CLASS "MGL-MAT:FOREIGN-ARRAY CLASS"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
 [d3b8]: #MGL-MAT:@MAT-LISP-EXTENSIONS%20MGL-PAX:SECTION "Lisp Extensions"
 
@@ -2343,13 +2343,13 @@ instead.
 
 [ddd4]: cube-manual.md#MGL-CUBE:WITH-FACETS%20MGL-PAX:MACRO "MGL-CUBE:WITH-FACETS MGL-PAX:MACRO"
 
-[dddd]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ins.htm "MAKE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[dddd]: https://metaspec.dev/f_make-instance.html "MAKE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [e17e]: #MGL-MAT:MAX-POOL%21%20FUNCTION "MGL-MAT:MAX-POOL! FUNCTION"
 
 [e1aa]: #MGL-MAT:LOGDET%20FUNCTION "MGL-MAT:LOGDET FUNCTION"
 
-[e22b]: http://www.lispworks.com/documentation/HyperSpec/Body/f_aref.htm "AREF (MGL-PAX:CLHS FUNCTION)"
+[e22b]: https://metaspec.dev/f_aref.html "AREF (MGL-PAX:CLHS FUNCTION)"
 
 [e3c3]: #MGL-MAT:MAKE-MAT%20FUNCTION "MGL-MAT:MAKE-MAT FUNCTION"
 
@@ -2361,9 +2361,9 @@ instead.
 
 [eb95]: #MGL-MAT:MREF%20FUNCTION "MGL-MAT:MREF FUNCTION"
 
-[ece2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sin_c.htm "SIN (MGL-PAX:CLHS FUNCTION)"
+[ece2]: https://metaspec.dev/f_sin.html "SIN (MGL-PAX:CLHS FUNCTION)"
 
-[ecf9]: http://www.lispworks.com/documentation/HyperSpec/Body/e_storag.htm "STORAGE-CONDITION (MGL-PAX:CLHS CONDITION)"
+[ecf9]: https://metaspec.dev/t_storage-condition.html "STORAGE-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [f0db]: #MGL-MAT:WRITE-MAT%20GENERIC-FUNCTION "MGL-MAT:WRITE-MAT GENERIC-FUNCTION"
 
@@ -2375,7 +2375,7 @@ instead.
 
 [fc7d]: #MGL-MAT:*SUPPORTED-CTYPES*%20VARIABLE "MGL-MAT:*SUPPORTED-CTYPES* VARIABLE"
 
-[fda1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sinh_.htm "COSH (MGL-PAX:CLHS FUNCTION)"
+[fda1]: https://metaspec.dev/f_sinh.html "COSH (MGL-PAX:CLHS FUNCTION)"
 
 [ff55]: #MGL-MAT:@MAT-WHAT-IS-IT%20MGL-PAX:SECTION "What's MGL-MAT?"
 

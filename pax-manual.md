@@ -811,19 +811,43 @@ Now let's examine the most important pieces.
 <a id="x-28MGL-PAX-3ADEFINE-PACKAGE-20MGL-PAX-3AMACRO-29"></a>
 <a id="MGL-PAX:DEFINE-PACKAGE%20MGL-PAX:MACRO"></a>
 
-- \[macro\] **define-package** *package \&body options*
+- \[macro\] **define-package** *package-name \&body options*
 
-    This is like [`cl:defpackage`][9b43] but silences warnings and errors
-    signalled when the redefined package is at variance with the current
-    state of the package. Typically this situation occurs when symbols
-    are exported by calling [`export`][0c4f] (as is the case with [`defsection`][72b4]) as
-    opposed to adding `:export` forms to the `defpackage` form and the
-    package definition is subsequently reevaluated. See the section on
-    [package variance](http://www.sbcl.org/manual/#Package-Variance) in
-    the SBCL manual.
+    This is like [`cl:defpackage`][9b43] but portably additive. Use this if you use
+    [`defsection`][72b4] to export stuff.
 
-    The bottom line is that if you rely on `defsection` to do the
-    exporting, then you'd better use `define-package`.
+    Additive means that `options` (e.g. `(:use "MYPKG")`) are translated
+    to `(use-package "MYPKG")` and executed in the order given by
+    [`defpackage`][9b43]:
+
+    1. `:shadow` and `:shadowing-import-from`
+
+    2. `:use`
+
+    3. `:import-from` and `:intern`
+
+    4. `:export`
+
+    The non-standard options `:local-nicknames`, SBCL's `:implement` and
+    `:lock` are also supported.
+
+    Notable consequences of the above:
+
+    - No warnings and errors are signalled when the redefined package is
+      at variance with the current state of the package. For example,
+      package variance occurs when symbols are exported by calling
+      [`export`][0c4f] (as is the case with `defsection`) as opposed to adding
+      `:export` forms to the `defpackage` form and the package definition is
+      subsequently reevaluated. See the section on [package
+      variance](http://www.sbcl.org/manual/#Package-Variance) in the
+      SBCL manual.
+
+    - `defpackage` has an implementation-defined default for `:use`.
+      `define-package` defaults to an empty `:use`.
+
+    See `uiop:define-package` for an alternative that's not additive, but
+    establishes the given definition removing e.g. nicknames, uses, and
+    unexporting if necessary.
 
 <a id="x-28MGL-PAX-3ADEFINE-GLOSSARY-TERM-20MGL-PAX-3AMACRO-29"></a>
 <a id="MGL-PAX:DEFINE-GLOSSARY-TERM%20MGL-PAX:MACRO"></a>
@@ -5563,31 +5587,31 @@ they are presented.
 
 [0146]: https://github.com/joaotavora/sly "SLY"
 
-[0165]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cic.htm "\"22.3.9.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[0165]: https://metaspec.dev/chap-22.html#sec_22_3_9_3 "\"22.3.9.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [016d]: #MGL-PAX:@NAMES-IN-RAW-NAMES%20MGL-PAX:SECTION "Names in Raw Names"
 
 [021a]: dref-manual.md#%22dref%22%20ASDF%2FSYSTEM:SYSTEM "\"dref\" ASDF/SYSTEM:SYSTEM"
 
-[02e3]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cib.htm "\"22.3.9.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[02e3]: https://metaspec.dev/chap-22.html#sec_22_3_9_2 "\"22.3.9.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[0317]: http://www.lispworks.com/documentation/HyperSpec/Body/t_pn.htm "PATHNAME (MGL-PAX:CLHS CLASS)"
+[0317]: https://metaspec.dev/t_pathname.html "PATHNAME (MGL-PAX:CLHS CLASS)"
 
 [0361]: #MGL-PAX:@SPECIFIC-LINK%20MGL-PAX:SECTION "Specific Link"
 
-[040b]: http://www.lispworks.com/documentation/HyperSpec/Body/02_da.htm "\"2.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[040b]: https://metaspec.dev/chap-2.html#sec_2_4_1 "\"2.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[051b]: http://www.lispworks.com/documentation/HyperSpec/Body/22_chb.htm "\"22.3.8.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[051b]: https://metaspec.dev/chap-22.html#sec_22_3_8_2 "\"22.3.8.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[059c]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_o.htm#ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[059c]: https://metaspec.dev/chap-26.html#gl_o.htm#ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [0617]: dref-manual.md#DREF:XREF%3D%20FUNCTION "DREF:XREF= FUNCTION"
 
-[0684]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cac.htm "\"22.3.1.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[0684]: https://metaspec.dev/chap-22.html#sec_22_3_1_3 "\"22.3.1.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [0702]: #MGL-PAX:@DOCUMENTABLE%20MGL-PAX:SECTION "`documentable`"
 
-[077a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_kwd.htm "KEYWORD (MGL-PAX:CLHS TYPE)"
+[077a]: https://metaspec.dev/t_keyword.html "KEYWORD (MGL-PAX:CLHS TYPE)"
 
 [07c3]: #MGL-PAX:@EMACS-BACKENDS%20MGL-PAX:SECTION "Emacs Backends"
 
@@ -5597,31 +5621,31 @@ they are presented.
 
 [0b3a]: dref-manual.md#MGL-PAX:LOCATIVE%20MGL-PAX:LOCATIVE "MGL-PAX:LOCATIVE MGL-PAX:LOCATIVE"
 
-[0c4f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_export.htm "EXPORT (MGL-PAX:CLHS FUNCTION)"
+[0c4f]: https://metaspec.dev/f_export.html "EXPORT (MGL-PAX:CLHS FUNCTION)"
 
 [0c7e]: dref-manual.md#%22dref%2Ffull%22%20ASDF%2FSYSTEM:SYSTEM "\"dref/full\" ASDF/SYSTEM:SYSTEM"
 
-[0cac]: http://www.lispworks.com/documentation/HyperSpec/Body/22_caa.htm "\"22.3.1.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[0cac]: https://metaspec.dev/chap-22.html#sec_22_3_1_1 "\"22.3.1.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[0d07]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_2.htm "SYMBOL-NAME (MGL-PAX:CLHS FUNCTION)"
+[0d07]: https://metaspec.dev/f_symbol-name.html "SYMBOL-NAME (MGL-PAX:CLHS FUNCTION)"
 
-[0d6e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eval.htm "EVAL (MGL-PAX:CLHS FUNCTION)"
+[0d6e]: https://metaspec.dev/f_eval.html "EVAL (MGL-PAX:CLHS FUNCTION)"
 
-[0db0]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cgf.htm "\"22.3.7.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[0db0]: https://metaspec.dev/chap-22.html#sec_22_3_7_6 "\"22.3.7.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [0ef0]: #MGL-PAX:*DOCUMENT-HTML-BOTTOM-BLOCKS-OF-LINKS*%20VARIABLE "MGL-PAX:*DOCUMENT-HTML-BOTTOM-BLOCKS-OF-LINKS* VARIABLE"
 
-[0f42]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dht.htm "\"2.4.8.20\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[0f42]: https://metaspec.dev/chap-2.html#sec_2_4_8_20 "\"2.4.8.20\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[0f52]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_t.htm#top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[0f52]: https://metaspec.dev/chap-26.html#gl_t.htm#top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [0fa3]: #MGL-PAX:@LOCATIVE-ALIASES%20MGL-PAX:SECTION "Locative Aliases"
 
-[10ff]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*DEBUG-IO* (MGL-PAX:CLHS VARIABLE)"
+[10ff]: https://metaspec.dev/v_stdebug-iost.html "*DEBUG-IO* (MGL-PAX:CLHS VARIABLE)"
 
-[119e]: http://www.lispworks.com/documentation/HyperSpec/Body/t_fn.htm "FUNCTION (MGL-PAX:CLHS CLASS)"
+[119e]: https://metaspec.dev/t_function.html "FUNCTION (MGL-PAX:CLHS CLASS)"
 
-[11f1]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cfb.htm "\"22.3.6.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[11f1]: https://metaspec.dev/chap-22.html#sec_22_3_6_2 "\"22.3.6.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [1281]: #MGL-PAX:@PAX-WORLD%20MGL-PAX:SECTION "PAX World"
 
@@ -5631,15 +5655,15 @@ they are presented.
 
 [13a9]: #MGL-PAX:UPDATE-ASDF-SYSTEM-READMES%20FUNCTION "MGL-PAX:UPDATE-ASDF-SYSTEM-READMES FUNCTION"
 
-[13c7]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_a.htm#atomic "\"atomic\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[13c7]: https://metaspec.dev/chap-26.html#gl_a.htm#atomic "\"atomic\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[142c]: http://www.lispworks.com/documentation/HyperSpec/Body/06_aba.htm "\"6.1.2.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[142c]: https://metaspec.dev/chap-6.html#sec_6_1_2_1 "\"6.1.2.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [1538]: dref-manual.md#DREF:XREF%20CLASS "DREF:XREF CLASS"
 
 [1539]: https://quicklisp.org/ "Quicklisp"
 
-[1567]: http://www.lispworks.com/documentation/HyperSpec/Body/22_ccb.htm "\"22.3.3.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[1567]: https://metaspec.dev/chap-22.html#sec_22_3_3_2 "\"22.3.3.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [165c]: #MGL-PAX:@MARKDOWN-IN-TITLES%20MGL-PAX:SECTION "Markdown in Titles"
 
@@ -5649,13 +5673,13 @@ they are presented.
 
 [17e0]: #MGL-PAX:*DOCUMENT-URL-VERSIONS*%20VARIABLE "MGL-PAX:*DOCUMENT-URL-VERSIONS* VARIABLE"
 
-[1867]: http://www.lispworks.com/documentation/HyperSpec/Body/r_contin.htm "CONTINUE (MGL-PAX:CLHS RESTART)"
+[1867]: https://metaspec.dev/r_continue.html "CONTINUE (MGL-PAX:CLHS RESTART)"
 
-[18e1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_to_.htm "PRIN1-TO-STRING (MGL-PAX:CLHS FUNCTION)"
+[18e1]: https://metaspec.dev/f_write-to-string.html "PRIN1-TO-STRING (MGL-PAX:CLHS FUNCTION)"
 
 [1904]: https://github.com/3b/3bmd "3BMD"
 
-[1959]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cec.htm "\"22.3.5.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[1959]: https://metaspec.dev/chap-22.html#sec_22_3_5_3 "\"22.3.5.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [19ad]: #MGL-PAX:@PDF-OUTPUT%20MGL-PAX:SECTION "PDF Output"
 
@@ -5667,35 +5691,35 @@ they are presented.
 
 [1b28]: #MGL-PAX:*DOCUMENT-LINK-SECTIONS*%20VARIABLE "MGL-PAX:*DOCUMENT-LINK-SECTIONS* VARIABLE"
 
-[1c08]: http://www.lispworks.com/documentation/HyperSpec/Body/a_t.htm "T (MGL-PAX:CLHS NIL)"
+[1c08]: https://metaspec.dev/x_t.html "T (MGL-PAX:CLHS NIL)"
 
 [1d1d]: dref-manual.md#DREF:@BASIC-LOCATIVE-TYPES%20MGL-PAX:SECTION "Basic Locative Types"
 
-[1d5a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_pkg.htm "PACKAGE (MGL-PAX:CLHS CLASS)"
+[1d5a]: https://metaspec.dev/t_package.html "PACKAGE (MGL-PAX:CLHS CLASS)"
 
 [1e36]: dref-manual.md#DREF:DREF-NAME%20%28MGL-PAX:READER%20DREF:DREF%29 "DREF:DREF-NAME (MGL-PAX:READER DREF:DREF)"
 
-[1f37]: http://www.lispworks.com/documentation/HyperSpec/Body/t_class.htm "CLASS (MGL-PAX:CLHS CLASS)"
+[1f37]: https://metaspec.dev/t_class.html "CLASS (MGL-PAX:CLHS CLASS)"
 
-[1f99]: http://www.lispworks.com/documentation/HyperSpec/Body/t_array.htm "ARRAY (MGL-PAX:CLHS CLASS)"
+[1f99]: https://metaspec.dev/t_array.html "ARRAY (MGL-PAX:CLHS CLASS)"
 
-[2038]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stu_ob.htm "STRUCTURE-OBJECT (MGL-PAX:CLHS CLASS)"
+[2038]: https://metaspec.dev/t_structure-object.html "STRUCTURE-OBJECT (MGL-PAX:CLHS CLASS)"
 
 [2060]: dref-manual.md#CLASS%20MGL-PAX:LOCATIVE "CLASS MGL-PAX:LOCATIVE"
 
 [2143]: dref-manual.md#DREF:@DEFINITION%20MGL-PAX:GLOSSARY-TERM "definition"
 
-[21f4]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_l.htm#loop_keyword "\"loop keyword\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[21f4]: https://metaspec.dev/chap-26.html#gl_l.htm#loop_keyword "\"loop keyword\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[2243]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*TRACE-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
+[2243]: https://metaspec.dev/v_stdebug-iost.html "*TRACE-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
-[225d]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhn.htm "\"2.4.8.14\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[225d]: https://metaspec.dev/chap-2.html#sec_2_4_8_14 "\"2.4.8.14\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[227d]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhi.htm "\"2.4.8.9\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[227d]: https://metaspec.dev/chap-2.html#sec_2_4_8_9 "\"2.4.8.9\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [22c2]: #MGL-PAX:@LINKING-TO-SECTIONS%20MGL-PAX:SECTION "Linking to Sections"
 
-[2352]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cfa.htm "\"22.3.6.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[2352]: https://metaspec.dev/chap-22.html#sec_22_3_6_1 "\"22.3.6.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [238c]: #MGL-PAX:TRANSCRIPTION-VALUES-CONSISTENCY-ERROR%20CONDITION "MGL-PAX:TRANSCRIPTION-VALUES-CONSISTENCY-ERROR CONDITION"
 
@@ -5705,7 +5729,7 @@ they are presented.
 
 [2634]: #MGL-PAX:@OVERVIEW-OF-ESCAPING%20MGL-PAX:SECTION "Overview of Escaping"
 
-[2826]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhj.htm "\"2.4.8.10\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[2826]: https://metaspec.dev/chap-2.html#sec_2_4_8_10 "\"2.4.8.10\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [292a]: #MGL-PAX:@PAX-LOCATIVES%20MGL-PAX:SECTION "PAX Locatives"
 
@@ -5721,47 +5745,47 @@ they are presented.
 
 [3076]: https://github.com/redline6561/colorize/ "Colorize"
 
-[309c]: http://www.lispworks.com/documentation/HyperSpec/Body/02_df.htm "\"2.4.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[309c]: https://metaspec.dev/chap-2.html#sec_2_4_6 "\"2.4.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [30ad]: dref-manual.md#DREF:LISP-LOCATIVE-TYPES%20FUNCTION "DREF:LISP-LOCATIVE-TYPES FUNCTION"
 
-[31c5]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cea.htm "\"22.3.5.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[31c5]: https://metaspec.dev/chap-22.html#sec_22_3_5_1 "\"22.3.5.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [32da]: dref-manual.md#DREF:SOURCE-LOCATION%20FUNCTION "DREF:SOURCE-LOCATION FUNCTION"
 
 [3386]: #MGL-PAX:@NAVIGATING-IN-EMACS%20MGL-PAX:SECTION "Navigating Sources in Emacs"
 
-[342d]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhs.htm "\"2.4.8.19\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[342d]: https://metaspec.dev/chap-2.html#sec_2_4_8_19 "\"2.4.8.19\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[3473]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_s.htm "FIND-SYMBOL (MGL-PAX:CLHS FUNCTION)"
+[3473]: https://metaspec.dev/f_find-symbol.html "FIND-SYMBOL (MGL-PAX:CLHS FUNCTION)"
 
 [34b8]: #MGL-PAX:@UNSPECIFIC-REFLINK-WITH-TEXT%20MGL-PAX:SECTION "Unspecific Reflink with Text"
 
 [34d3]: #MGL-PAX:@INDEXING-DEFINITIONS%20MGL-PAX:SECTION "Indexing Definitions"
 
-[35a2]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[35a2]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [36e1]: #MGL-PAX:@HTML-OUTPUT%20MGL-PAX:SECTION "HTML Output"
 
-[36e9]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[36e9]: https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [378f]: #MGL-PAX:@PARSING%20MGL-PAX:SECTION "Parsing"
 
-[3808]: http://www.lispworks.com/documentation/HyperSpec/Body/f_terpri.htm "FRESH-LINE (MGL-PAX:CLHS FUNCTION)"
+[3808]: https://metaspec.dev/f_terpri.html "FRESH-LINE (MGL-PAX:CLHS FUNCTION)"
 
 [3824]: sbcl-manual.md#FUNCTION%20DREF:FOREIGN-TYPE "FUNCTION DREF:FOREIGN-TYPE"
 
-[3831]: http://www.lispworks.com/documentation/HyperSpec/Body/v_sl_sls.htm "/// (MGL-PAX:CLHS VARIABLE)"
+[3831]: https://metaspec.dev/v_sl.html "/// (MGL-PAX:CLHS VARIABLE)"
 
-[38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
+[38a2]: https://metaspec.dev/x_eql.html "EQL (MGL-PAX:CLHS NIL)"
 
 [38de]: #MGL-PAX:@SPECIFIC-AUTOLINK%20MGL-PAX:SECTION "Specific Autolink"
 
 [3942]: #MGL-PAX:@STABLE-PRINTED-LOCATIVE%20MGL-PAX:GLOSSARY-TERM "stable printed locative"
 
-[3972]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_r.htm#reader_macro "\"reader macro\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[3972]: https://metaspec.dev/chap-26.html#gl_r.htm#reader_macro "\"reader macro\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[39df]: http://www.lispworks.com/documentation/HyperSpec/Body/m_w_std_.htm "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[39df]: https://metaspec.dev/m_with-standard-io-syntax.html "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3bdb]: #MGL-PAX:@CL-TRANSCRIPT%20MGL-PAX:SECTION "`cl-transcript`"
 
@@ -5769,41 +5793,41 @@ they are presented.
 
 [3e20]: https://quotenil.com/untangling-literate-programming.html "untangled LP"
 
-[3e6e]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cbb.htm "\"22.3.2.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[3e6e]: https://metaspec.dev/chap-22.html#sec_22_3_2_2 "\"22.3.2.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[3f2e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pr_obj.htm "PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[3f2e]: https://metaspec.dev/f_print-object.html "PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
-[3fa1]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cad.htm "\"22.3.1.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[3fa1]: https://metaspec.dev/chap-22.html#sec_22_3_1_4 "\"22.3.1.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[3fb5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm "EQUAL (MGL-PAX:CLHS FUNCTION)"
+[3fb5]: https://metaspec.dev/f_equal.html "EQUAL (MGL-PAX:CLHS FUNCTION)"
 
-[407c]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_h.htm#home_package "\"home package\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[407c]: https://metaspec.dev/chap-26.html#gl_h.htm#home_package "\"home package\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[4143]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stgeq_.htm "STRING= (MGL-PAX:CLHS FUNCTION)"
+[4143]: https://metaspec.dev/f_stringeq.html "STRING= (MGL-PAX:CLHS FUNCTION)"
 
 [41b5]: #MGL-PAX:@CL-TRANSCRIPT-LANG%20MGL-PAX:SECTION "Controlling the Output Language"
 
-[4317]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cerror.htm "CERROR (MGL-PAX:CLHS FUNCTION)"
+[4317]: https://metaspec.dev/f_cerror.html "CERROR (MGL-PAX:CLHS FUNCTION)"
 
 [432c]: #MGL-PAX:DOCUMENT%20FUNCTION "MGL-PAX:DOCUMENT FUNCTION"
 
-[4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[4336]: https://metaspec.dev/chap-3.html#sec_3_4_1 "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [43bd]: dref-manual.md#DREF:@REFERENCE%20MGL-PAX:GLOSSARY-TERM "reference"
 
-[443b]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_cas.htm "*PRINT-CASE* (MGL-PAX:CLHS VARIABLE)"
+[443b]: https://metaspec.dev/v_stprint-casest.html "*PRINT-CASE* (MGL-PAX:CLHS VARIABLE)"
 
-[4537]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pl_plp.htm "+++ (MGL-PAX:CLHS VARIABLE)"
+[4537]: https://metaspec.dev/v_pl.html "+++ (MGL-PAX:CLHS VARIABLE)"
 
 [460e]: #MGL-PAX:@M-.-DEFAULTING%20MGL-PAX:SECTION "`M-.` Defaulting"
 
 [4796]: dref-manual.md#LAMBDA%20MGL-PAX:LOCATIVE "LAMBDA MGL-PAX:LOCATIVE"
 
-[479a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_abortc.htm "ABORT (MGL-PAX:CLHS FUNCTION)"
+[479a]: https://metaspec.dev/f_abort.html "ABORT (MGL-PAX:CLHS FUNCTION)"
 
-[4841]: http://www.lispworks.com/documentation/HyperSpec/Body/f_smp_cn.htm "SIMPLE-CONDITION-FORMAT-CONTROL (MGL-PAX:CLHS FUNCTION)"
+[4841]: https://metaspec.dev/f_simple-condition-format-control.html "SIMPLE-CONDITION-FORMAT-CONTROL (MGL-PAX:CLHS FUNCTION)"
 
-[48f1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rdtabl.htm "READTABLE-CASE (MGL-PAX:CLHS FUNCTION)"
+[48f1]: https://metaspec.dev/f_readtable-case.html "READTABLE-CASE (MGL-PAX:CLHS FUNCTION)"
 
 [4bb8]: #%22mgl-pax%2Fdocument%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax/document\" ASDF/SYSTEM:SYSTEM"
 
@@ -5815,21 +5839,21 @@ they are presented.
 
 [5119]: #MGL-PAX:GLOSSARY-TERM%20MGL-PAX:LOCATIVE "MGL-PAX:GLOSSARY-TERM MGL-PAX:LOCATIVE"
 
-[519c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stgeq_.htm "STRING< (MGL-PAX:CLHS FUNCTION)"
+[519c]: https://metaspec.dev/f_stringeq.html "STRING< (MGL-PAX:CLHS FUNCTION)"
 
 [5225]: dref-manual.md "DRef Manual"
 
-[5483]: http://www.lispworks.com/documentation/HyperSpec/Body/v__.htm "- (MGL-PAX:CLHS VARIABLE)"
+[5483]: https://metaspec.dev/v_-.html "- (MGL-PAX:CLHS VARIABLE)"
 
 [548e]: dref-manual.md#DREF-EXT:DEFINE-LOCATIVE-ALIAS%20MGL-PAX:MACRO "DREF-EXT:DEFINE-LOCATIVE-ALIAS MGL-PAX:MACRO"
 
 [54d8]: #MGL-PAX:@ADDING-NEW-LOCATIVES%20MGL-PAX:SECTION "Adding New Locatives"
 
-[550b]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cgd.htm "\"22.3.7.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[550b]: https://metaspec.dev/chap-22.html#sec_22_3_7_4 "\"22.3.7.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [56b9]: #MGL-PAX:CONCEPT%20MGL-PAX:LOCATIVE "MGL-PAX:CONCEPT MGL-PAX:LOCATIVE"
 
-[56ba]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dd.htm "\"2.4.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[56ba]: https://metaspec.dev/chap-2.html#sec_2_4_4 "\"2.4.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [574a]: #MGL-PAX:@EXTENDING-DOCUMENT%20MGL-PAX:SECTION "Extending `document`"
 
@@ -5839,7 +5863,7 @@ they are presented.
 
 [587f]: #MGL-PAX:MAKE-GIT-SOURCE-URI-FN%20FUNCTION "MGL-PAX:MAKE-GIT-SOURCE-URI-FN FUNCTION"
 
-[5884]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_.htm "FIND-IF (MGL-PAX:CLHS FUNCTION)"
+[5884]: https://metaspec.dev/f_find.html "FIND-IF (MGL-PAX:CLHS FUNCTION)"
 
 [588c]: #MGL-PAX:STANDARD-TRANSCRIBE-DYNENV%20FUNCTION "MGL-PAX:STANDARD-TRANSCRIBE-DYNENV FUNCTION"
 
@@ -5851,15 +5875,15 @@ they are presented.
 
 [59d9]: https://pandoc.org/ "Pandoc"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
-[5ab6]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_rig.htm "*PRINT-RIGHT-MARGIN* (MGL-PAX:CLHS VARIABLE)"
+[5ab6]: https://metaspec.dev/v_stprint-right-marginst.html "*PRINT-RIGHT-MARGIN* (MGL-PAX:CLHS VARIABLE)"
 
-[5b4d]: http://www.lispworks.com/documentation/HyperSpec/Body/22_ccd.htm "\"22.3.3.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[5b4d]: https://metaspec.dev/chap-22.html#sec_22_3_3_4 "\"22.3.3.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [5cd7]: #MGL-PAX:INCLUDE%20MGL-PAX:LOCATIVE "MGL-PAX:INCLUDE MGL-PAX:LOCATIVE"
 
-[5ed1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pkg.htm "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
+[5ed1]: https://metaspec.dev/v_stpackagest.html "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
 
 [5ef5]: sbcl-manual.md#ARRAY%20DREF:FOREIGN-TYPE "ARRAY DREF:FOREIGN-TYPE"
 
@@ -5867,65 +5891,65 @@ they are presented.
 
 [5fc4]: dref-manual.md#DREF:@NAME%20MGL-PAX:GLOSSARY-TERM "name"
 
-[5fd4]: http://www.lispworks.com/documentation/HyperSpec/Body/t_eql.htm "EQL (MGL-PAX:CLHS TYPE)"
+[5fd4]: https://metaspec.dev/t_eql.html "EQL (MGL-PAX:CLHS TYPE)"
 
-[6067]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[6067]: https://metaspec.dev/chap-26.html#gl_d.htm#destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[60e4]: http://www.lispworks.com/documentation/HyperSpec/Body/22_chc.htm "\"22.3.8.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[60e4]: https://metaspec.dev/chap-22.html#sec_22_3_8_3 "\"22.3.8.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [6300]: #MGL-PAX:@TRANSCRIPTS%20MGL-PAX:SECTION "Transcripts"
 
 [6334]: dref-manual.md#DREF-EXT:LOCATE-ERROR%20CONDITION "DREF-EXT:LOCATE-ERROR CONDITION"
 
-[633c]: http://www.lispworks.com/documentation/HyperSpec/Body/v_termin.htm "*TERMINAL-IO* (MGL-PAX:CLHS VARIABLE)"
+[633c]: https://metaspec.dev/v_stterminal-iost.html "*TERMINAL-IO* (MGL-PAX:CLHS VARIABLE)"
 
-[6384]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRIN1 (MGL-PAX:CLHS FUNCTION)"
+[6384]: https://metaspec.dev/f_write.html "PRIN1 (MGL-PAX:CLHS FUNCTION)"
 
 [63b4]: dref-manual.md#DREF:RESOLVE%20FUNCTION "DREF:RESOLVE FUNCTION"
 
-[63ef]: http://www.lispworks.com/documentation/HyperSpec/Issues/iss009_w.htm "\"ISSUE:AREF-1D\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[63ef]: https://metaspec.dev/i_aref-1d.html "\"ISSUE:AREF-1D\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [63f3]: #MGL-PAX:DEFINE-PACKAGE%20MGL-PAX:MACRO "MGL-PAX:DEFINE-PACKAGE MGL-PAX:MACRO"
 
 [64be]: #MGL-PAX:UNRESOLVABLE-REFLINK%20CONDITION "MGL-PAX:UNRESOLVABLE-REFLINK CONDITION"
 
-[6547]: http://www.lispworks.com/documentation/HyperSpec/Body/f_open.htm "OPEN (MGL-PAX:CLHS FUNCTION)"
+[6547]: https://metaspec.dev/f_open.html "OPEN (MGL-PAX:CLHS FUNCTION)"
 
 [659d]: #MGL-PAX:@BROWSE-BY-LOCATIVE-TYPE%20MGL-PAX:SECTION "Browse by Locative Types"
 
 [65b4]: dref-manual.md#DREF:DREF-APROPOS%20FUNCTION "DREF:DREF-APROPOS FUNCTION"
 
-[65bc]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cae.htm "\"22.3.1.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[65bc]: https://metaspec.dev/chap-22.html#sec_22_3_1_5 "\"22.3.1.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [65e5]: #MGL-PAX:OUTPUT-LABEL%20RESTART "MGL-PAX:OUTPUT-LABEL RESTART"
 
-[66c6]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*ERROR-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
+[66c6]: https://metaspec.dev/v_stdebug-iost.html "*ERROR-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
 [672f]: #MGL-PAX:SECTION%20MGL-PAX:LOCATIVE "MGL-PAX:SECTION MGL-PAX:LOCATIVE"
 
-[676d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRINC (MGL-PAX:CLHS FUNCTION)"
+[676d]: https://metaspec.dev/f_write.html "PRINC (MGL-PAX:CLHS FUNCTION)"
 
-[6832]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defmet.htm "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[6832]: https://metaspec.dev/m_defmethod.html "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [685e]: #MGL-PAX:@INTRODUCTION%20MGL-PAX:SECTION "Introduction"
 
-[6897]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cbc.htm "\"22.3.2.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[6897]: https://metaspec.dev/chap-22.html#sec_22_3_2_3 "\"22.3.2.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [68c1]: https://daringfireball.net/projects/markdown/syntax#code "Markdown inline code"
 
-[68cc]: http://www.lispworks.com/documentation/HyperSpec/Body/a_string.htm "STRING (MGL-PAX:CLHS NIL)"
+[68cc]: https://metaspec.dev/x_string.html "STRING (MGL-PAX:CLHS NIL)"
 
-[68d2]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhh.htm "\"2.4.8.8\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[68d2]: https://metaspec.dev/chap-2.html#sec_2_4_8_8 "\"2.4.8.8\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [68f1]: sbcl-manual.md#DOCUMENTATION%20GENERIC-FUNCTION "DOCUMENTATION GENERIC-FUNCTION"
 
 [68fb]: dref-manual.md#DREF-EXT:@EXTENDING-DREF%20MGL-PAX:SECTION "Extending DRef"
 
-[698d]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dh.htm "\"2.4.8\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[698d]: https://metaspec.dev/chap-2.html#sec_2_4_8 "\"2.4.8\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [6ab0]: #MGL-PAX:*DOCUMENT-FANCY-HTML-NAVIGATION*%20VARIABLE "MGL-PAX:*DOCUMENT-FANCY-HTML-NAVIGATION* VARIABLE"
 
-[6af6]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PPRINT (MGL-PAX:CLHS FUNCTION)"
+[6af6]: https://metaspec.dev/f_write.html "PPRINT (MGL-PAX:CLHS FUNCTION)"
 
 [6be7]: https://slime.common-lisp.dev/ "SLIME"
 
@@ -5935,11 +5959,11 @@ they are presented.
 
 [6fdb]: #%22mgl-pax%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax\" ASDF/SYSTEM:SYSTEM"
 
-[7163]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhl.htm "\"2.4.8.12\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[7163]: https://metaspec.dev/chap-2.html#sec_2_4_8_12 "\"2.4.8.12\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [718a]: named-readtables-manual.md#%22named-readtables%22%20ASDF%2FSYSTEM:SYSTEM "\"named-readtables\" ASDF/SYSTEM:SYSTEM"
 
-[72a7]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pl_plp.htm "+ (MGL-PAX:CLHS VARIABLE)"
+[72a7]: https://metaspec.dev/v_pl.html "+ (MGL-PAX:CLHS VARIABLE)"
 
 [72b4]: #MGL-PAX:DEFSECTION%20MGL-PAX:MACRO "MGL-PAX:DEFSECTION MGL-PAX:MACRO"
 
@@ -5953,29 +5977,29 @@ they are presented.
 
 [7506]: dref-manual.md#READTABLE%20MGL-PAX:LOCATIVE "READTABLE MGL-PAX:LOCATIVE"
 
-[76ab]: http://www.lispworks.com/documentation/HyperSpec/Body/22_ccc.htm "\"22.3.3.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[76ab]: https://metaspec.dev/chap-22.html#sec_22_3_3_3 "\"22.3.3.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[76df]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cbd.htm "\"22.3.2.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[76df]: https://metaspec.dev/chap-22.html#sec_22_3_2_4 "\"22.3.2.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[76ea]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cgb.htm "\"22.3.7.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[76ea]: https://metaspec.dev/chap-22.html#sec_22_3_7_2 "\"22.3.7.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[782a]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_pre.htm "*PRINT-PRETTY* (MGL-PAX:CLHS VARIABLE)"
+[782a]: https://metaspec.dev/v_stprint-prettyst.html "*PRINT-PRETTY* (MGL-PAX:CLHS VARIABLE)"
 
-[78d1]: http://www.lispworks.com/documentation/HyperSpec/Body/v__stst_.htm "** (MGL-PAX:CLHS VARIABLE)"
+[78d1]: https://metaspec.dev/v_st.html "** (MGL-PAX:CLHS VARIABLE)"
 
-[7a4e]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#section "\"section\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[7a4e]: https://metaspec.dev/chap-26.html#gl_s.htm#section "\"section\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[7a7f]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhc.htm "\"2.4.8.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[7a7f]: https://metaspec.dev/chap-2.html#sec_2_4_8_3 "\"2.4.8.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [7ac8]: dref-manual.md#DREF:@LOCATIVE%20MGL-PAX:GLOSSARY-TERM "locative"
 
-[7b6f]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dha.htm "\"2.4.8.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[7b6f]: https://metaspec.dev/chap-2.html#sec_2_4_8_1 "\"2.4.8.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[7bd6]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cab.htm "\"22.3.1.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[7bd6]: https://metaspec.dev/chap-22.html#sec_22_3_1_2 "\"22.3.1.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [7bf5]: #MGL-PAX:@MARKDOWN-IN-DOCSTRINGS%20MGL-PAX:SECTION "Markdown in Docstrings"
 
-[7c9f]: http://www.lispworks.com/documentation/HyperSpec/Body/d_type.htm "TYPE (MGL-PAX:CLHS DECLARATION)"
+[7c9f]: https://metaspec.dev/d_type.html "TYPE (MGL-PAX:CLHS DECLARATION)"
 
 [7cc3]: #MGL-PAX:@LINKING-TO-THE-HYPERSPEC%20MGL-PAX:SECTION "Linking to the HyperSpec"
 
@@ -5989,7 +6013,7 @@ they are presented.
 
 [7f1f]: #MGL-PAX:DOCUMENT-DOCSTRING%20FUNCTION "MGL-PAX:DOCUMENT-DOCSTRING FUNCTION"
 
-[7f9a]: http://www.lispworks.com/documentation/HyperSpec/Body/m_deftp.htm "DEFTYPE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[7f9a]: https://metaspec.dev/m_deftype.html "DEFTYPE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [805d]: #MGL-PAX:*BROWSE-CONTEXT*%20VARIABLE "MGL-PAX:*BROWSE-CONTEXT* VARIABLE"
 
@@ -5999,19 +6023,19 @@ they are presented.
 
 [8106]: #MGL-PAX:@M-.-MINIBUFFER-SYNTAX%20MGL-PAX:SECTION "`M-.` Minibuffer Syntax"
 
-[81b3]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhr.htm "\"2.4.8.18\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[81b3]: https://metaspec.dev/chap-2.html#sec_2_4_8_18 "\"2.4.8.18\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[81f7]: http://www.lispworks.com/documentation/HyperSpec/Body/s_fn.htm "FUNCTION (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[81f7]: https://metaspec.dev/s_function.html "FUNCTION (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [8251]: #MGL-PAX:GLOSSARY-TERM%20CLASS "MGL-PAX:GLOSSARY-TERM CLASS"
 
 [8269]: #MGL-PAX:DOCUMENT-OBJECT*%20GENERIC-FUNCTION "MGL-PAX:DOCUMENT-OBJECT* GENERIC-FUNCTION"
 
-[826b]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dg.htm "\"2.4.7\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[826b]: https://metaspec.dev/chap-2.html#sec_2_4_7 "\"2.4.7\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [83d5]: #MGL-PAX:@BROWSING-WITH-W3M%20MGL-PAX:SECTION "Browsing with w3m"
 
-[83e1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cnd.htm "CONDITION (MGL-PAX:CLHS CONDITION)"
+[83e1]: https://metaspec.dev/t_condition.html "CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [8423]: #MGL-PAX:@TRANSCRIPT-UTILITIES-FOR-CONSISTENCY-CHECKING%20MGL-PAX:SECTION "Utilities for Consistency Checking"
 
@@ -6027,9 +6051,9 @@ they are presented.
 
 [875e]: #MGL-PAX:*DOCUMENT-LINK-TO-HYPERSPEC*%20VARIABLE "MGL-PAX:*DOCUMENT-LINK-TO-HYPERSPEC* VARIABLE"
 
-[876d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ensu_1.htm "ENSURE-DIRECTORIES-EXIST (MGL-PAX:CLHS FUNCTION)"
+[876d]: https://metaspec.dev/f_ensure-directories-exist.html "ENSURE-DIRECTORIES-EXIST (MGL-PAX:CLHS FUNCTION)"
 
-[886c]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cge.htm "\"22.3.7.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[886c]: https://metaspec.dev/chap-22.html#sec_22_3_7_5 "\"22.3.7.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [8894]: #MGL-PAX:*DOCUMENT-INDICES*%20VARIABLE "MGL-PAX:*DOCUMENT-INDICES* VARIABLE"
 
@@ -6041,9 +6065,9 @@ they are presented.
 
 [8a58]: #MGL-PAX:@SECTIONS%20MGL-PAX:SECTION "Sections"
 
-[8a5e]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhb.htm "\"2.4.8.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[8a5e]: https://metaspec.dev/chap-2.html#sec_2_4_8_2 "\"2.4.8.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[8aca]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_rda.htm "*PRINT-READABLY* (MGL-PAX:CLHS VARIABLE)"
+[8aca]: https://metaspec.dev/v_stprint-readablyst.html "*PRINT-READABLY* (MGL-PAX:CLHS VARIABLE)"
 
 [8c00]: https://daringfireball.net/projects/markdown/syntax#link "Markdown reference link"
 
@@ -6051,47 +6075,47 @@ they are presented.
 
 [8e71]: #MGL-PAX:@UNSPECIFIC-LINK%20MGL-PAX:SECTION "Unspecific Link"
 
-[8e92]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dc.htm "\"2.4.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[8e92]: https://metaspec.dev/chap-2.html#sec_2_4_3 "\"2.4.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [8ece]: #MGL-PAX:DEFINE-GLOSSARY-TERM%20MGL-PAX:MACRO "MGL-PAX:DEFINE-GLOSSARY-TERM MGL-PAX:MACRO"
 
 [8f19]: dref-manual.md#DREF:LOCATE%20FUNCTION "DREF:LOCATE FUNCTION"
 
-[8f46]: http://www.lispworks.com/documentation/HyperSpec/Body/f_import.htm "IMPORT (MGL-PAX:CLHS FUNCTION)"
+[8f46]: https://metaspec.dev/f_import.html "IMPORT (MGL-PAX:CLHS FUNCTION)"
 
 [8fb6]: #MGL-PAX:*DOCUMENT-MARK-UP-SIGNATURES*%20VARIABLE "MGL-PAX:*DOCUMENT-MARK-UP-SIGNATURES* VARIABLE"
 
 [90fa]: #MGL-PAX:*DOCUMENT-HTML-DEFAULT-STYLE*%20VARIABLE "MGL-PAX:*DOCUMENT-HTML-DEFAULT-STYLE* VARIABLE"
 
-[935f]: http://www.lispworks.com/documentation/HyperSpec/Issues/iss045.htm "\"SUMMARY:CHARACTER-PROPOSAL:2-6-5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[935f]: https://metaspec.dev/i_character-proposal.html "\"SUMMARY:CHARACTER-PROPOSAL:2-6-5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[9439]: http://www.lispworks.com/documentation/HyperSpec/Body/m_pr_unr.htm "PRINT-UNREADABLE-OBJECT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9439]: https://metaspec.dev/m_print-unreadable-object.html "PRINT-UNREADABLE-OBJECT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [943a]: dref-manual.md#DREF:PSEUDO%20DREF:DTYPE "DREF:PSEUDO DREF:DTYPE"
 
-[945b]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cgc.htm "\"22.3.7.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[945b]: https://metaspec.dev/chap-22.html#sec_22_3_7_3 "\"22.3.7.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[9478]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhv.htm "\"2.4.8.22\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[9478]: https://metaspec.dev/chap-2.html#sec_2_4_8_22 "\"2.4.8.22\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [94c7]: #MGL-PAX:@BASICS%20MGL-PAX:SECTION "Basics"
 
-[9590]: http://www.lispworks.com/documentation/HyperSpec/Body/v__stst_.htm "* (MGL-PAX:CLHS VARIABLE)"
+[9590]: https://metaspec.dev/v_st.html "* (MGL-PAX:CLHS VARIABLE)"
 
 [963f]: dref-manual.md#DREF:DTYPEP%20FUNCTION "DREF:DTYPEP FUNCTION"
 
 [97ba]: dref-manual.md#DREF-EXT:LOCATIVE-TYPE%20FUNCTION "DREF-EXT:LOCATIVE-TYPE FUNCTION"
 
-[98ff]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_l.htm#lambda_list "\"lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[98ff]: https://metaspec.dev/chap-26.html#gl_l.htm#lambda_list "\"lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[9927]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cba.htm "\"22.3.2.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[9927]: https://metaspec.dev/chap-22.html#sec_22_3_2_1 "\"22.3.2.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [99b0]: dref-manual.md#DREF:LOCATIVE-TYPES%20FUNCTION "DREF:LOCATIVE-TYPES FUNCTION"
 
-[99b05]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[99b05]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[9b15]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_a.htm#accessible "\"accessible\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[9b15]: https://metaspec.dev/chap-26.html#gl_a.htm#accessible "\"accessible\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[9b43]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpkg.htm "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9b43]: https://metaspec.dev/m_defpackage.html "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [9bd5]: #MGL-PAX:@TRANSCRIBING-IN-DOCUMENTATION%20MGL-PAX:SECTION "Transcribing in Documentation"
 
@@ -6099,13 +6123,13 @@ they are presented.
 
 [9d50]: #MGL-PAX:@PAX-LIVE-HOME-PAGE%20MGL-PAX:SECTION "PAX Live Home Page"
 
-[9dac]: http://www.lispworks.com/documentation/HyperSpec/Body/a_muffle.htm "MUFFLE-WARNING (MGL-PAX:CLHS NIL)"
+[9dac]: https://metaspec.dev/x_muffle-warning.html "MUFFLE-WARNING (MGL-PAX:CLHS NIL)"
 
 [9db9]: #MGL-PAX:@LOCAL-DEFINITION%20MGL-PAX:SECTION "Local Definition"
 
 [9dbc]: #MGL-PAX:@TRANSCRIPT-API%20MGL-PAX:SECTION "Transcript API"
 
-[9f2f]: http://www.lispworks.com/documentation/HyperSpec/Body/v_sl_sls.htm "/ (MGL-PAX:CLHS VARIABLE)"
+[9f2f]: https://metaspec.dev/v_sl.html "/ (MGL-PAX:CLHS VARIABLE)"
 
 [9fd4]: dref-manual.md#DREF-EXT:DOCSTRING*%20GENERIC-FUNCTION "DREF-EXT:DOCSTRING* GENERIC-FUNCTION"
 
@@ -6127,7 +6151,7 @@ they are presented.
 
 [a459]: dref-manual.md#DREF:@DTYPES%20MGL-PAX:SECTION "`dtype`s"
 
-[a51f]: http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm "FUNCTION (MGL-PAX:CLHS NIL)"
+[a51f]: https://metaspec.dev/x_function.html "FUNCTION (MGL-PAX:CLHS NIL)"
 
 [a595]: #MGL-PAX:@BROWSING-LIVE-DOCUMENTATION%20MGL-PAX:SECTION "Browsing Live Documentation"
 
@@ -6135,7 +6159,7 @@ they are presented.
 
 [a5ee]: #MGL-PAX:*DOCUMENT-DOWNCASE-UPPERCASE-CODE*%20VARIABLE "MGL-PAX:*DOCUMENT-DOWNCASE-UPPERCASE-CODE* VARIABLE"
 
-[a843]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_ob.htm "STANDARD-OBJECT (MGL-PAX:CLHS CLASS)"
+[a843]: https://metaspec.dev/t_standard-object.html "STANDARD-OBJECT (MGL-PAX:CLHS CLASS)"
 
 [a8c5]: #%22mgl-pax%2Fweb%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax/web\" ASDF/SYSTEM:SYSTEM"
 
@@ -6145,21 +6169,21 @@ they are presented.
 
 [ab7e]: #MGL-PAX:@PACKAGE-AND-READTABLE%20MGL-PAX:SECTION "Package and Readtable"
 
-[ac30]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cha.htm "\"22.3.8.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[ac30]: https://metaspec.dev/chap-22.html#sec_22_3_8_1 "\"22.3.8.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[ac5e]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhe.htm "\"2.4.8.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[ac5e]: https://metaspec.dev/chap-2.html#sec_2_4_8_5 "\"2.4.8.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[ad78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_format.htm "FORMAT (MGL-PAX:CLHS FUNCTION)"
+[ad78]: https://metaspec.dev/f_format.html "FORMAT (MGL-PAX:CLHS FUNCTION)"
 
 [ad80]: dref-manual.md#DREF:@INTRODUCTION%20MGL-PAX:SECTION "Introduction"
 
 [ad8e]: #MGL-PAX:@REFERENT%20MGL-PAX:GLOSSARY-TERM "referent"
 
-[adf2]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhd.htm "\"2.4.8.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[adf2]: https://metaspec.dev/chap-2.html#sec_2_4_8_4 "\"2.4.8.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [adf8]: #MGL-PAX:@INDEXING%20MGL-PAX:SECTION "Indexing"
 
-[aeb6]: http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm "FUNCTION MGL-PAX:CLHS"
+[aeb6]: https://metaspec.dev/x_function.html "FUNCTION MGL-PAX:CLHS"
 
 [af78]: #MGL-PAX:GLOSSARY-TERM-TITLE%20%28MGL-PAX:READER%20MGL-PAX:GLOSSARY-TERM%29 "MGL-PAX:GLOSSARY-TERM-TITLE (MGL-PAX:READER MGL-PAX:GLOSSARY-TERM)"
 
@@ -6171,19 +6195,19 @@ they are presented.
 
 [b0b0]: #MGL-PAX:@CONFIGURING-INDICES%20MGL-PAX:SECTION "Configuring Indices"
 
-[b18e]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_p.htm#property_list "\"property list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b18e]: https://metaspec.dev/chap-26.html#gl_p.htm#property_list "\"property list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [b19d]: #MGL-PAX:@CONCEPT-KEY%20MGL-PAX:GLOSSARY-TERM "concept key"
 
 [b2e4]: #MGL-PAX:@FILTERING-LINKS%20MGL-PAX:SECTION "Filtering Links"
 
-[b39f]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cdb.htm "\"22.3.4.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[b39f]: https://metaspec.dev/chap-22.html#sec_22_3_4_2 "\"22.3.4.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[b4f0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_intern.htm "INTERN (MGL-PAX:CLHS FUNCTION)"
+[b4f0]: https://metaspec.dev/f_intern.html "INTERN (MGL-PAX:CLHS FUNCTION)"
 
 [b6c4]: dref-manual.md#DREF-EXT:DEFINE-LOCATIVE-TYPE%20MGL-PAX:MACRO "DREF-EXT:DEFINE-LOCATIVE-TYPE MGL-PAX:MACRO"
 
-[b79a]: http://www.lispworks.com/documentation/HyperSpec/Body/v_rdtabl.htm "*READTABLE* (MGL-PAX:CLHS VARIABLE)"
+[b79a]: https://metaspec.dev/v_streadtablest.html "*READTABLE* (MGL-PAX:CLHS VARIABLE)"
 
 [b7fc]: #MGL-PAX:@APROPOS%20MGL-PAX:SECTION "Apropos"
 
@@ -6193,7 +6217,7 @@ they are presented.
 
 [b89a]: #MGL-PAX:@CODIFIABLE%20MGL-PAX:GLOSSARY-TERM "codifiable"
 
-[b93c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_string.htm "STRING (MGL-PAX:CLHS CLASS)"
+[b93c]: https://metaspec.dev/t_string.html "STRING (MGL-PAX:CLHS CLASS)"
 
 [ba62]: dref-manual.md#FUNCTION%20MGL-PAX:LOCATIVE "FUNCTION MGL-PAX:LOCATIVE"
 
@@ -6207,15 +6231,15 @@ they are presented.
 
 [bc83]: #MGL-PAX:@MARKDOWN-SYNTAX-HIGHLIGHTING%20MGL-PAX:SECTION "Syntax Highlighting"
 
-[bcb6]: http://www.lispworks.com/documentation/HyperSpec/Body/e_warnin.htm "WARNING (MGL-PAX:CLHS CONDITION)"
+[bcb6]: https://metaspec.dev/t_warning.html "WARNING (MGL-PAX:CLHS CONDITION)"
 
 [bd7f]: #MGL-PAX:@NAME-PARSING-EXAMPLE%20MGL-PAX:SECTION "Name Parsing Example"
 
-[bdd6]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cga.htm "\"22.3.7.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[bdd6]: https://metaspec.dev/chap-22.html#sec_22_3_7_1 "\"22.3.7.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[bf38]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cfc.htm "\"22.3.6.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[bf38]: https://metaspec.dev/chap-22.html#sec_22_3_6_3 "\"22.3.6.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[bfaa]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhk.htm "\"2.4.8.11\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[bfaa]: https://metaspec.dev/chap-2.html#sec_2_4_8_11 "\"2.4.8.11\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [c001]: #MGL-PAX:@INDEXING-CONCEPTS%20MGL-PAX:SECTION "Indexing Concepts"
 
@@ -6225,7 +6249,7 @@ they are presented.
 
 [c2d3]: #MGL-PAX:@MARKDOWN-SUPPORT%20MGL-PAX:SECTION "Markdown Support"
 
-[c2fd]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_i.htm#implicit_progn "\"implicit progn\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[c2fd]: https://metaspec.dev/chap-26.html#gl_i.htm#implicit_progn "\"implicit progn\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [c340]: dref-manual.md#DREF:PSEUDO-LOCATIVE-TYPES%20FUNCTION "DREF:PSEUDO-LOCATIVE-TYPES FUNCTION"
 
@@ -6235,7 +6259,7 @@ they are presented.
 
 [c479]: dref-manual.md#CONDITION%20MGL-PAX:LOCATIVE "CONDITION MGL-PAX:LOCATIVE"
 
-[c4a3]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sin_c.htm "COS (MGL-PAX:CLHS FUNCTION)"
+[c4a3]: https://metaspec.dev/f_sin.html "COS (MGL-PAX:CLHS FUNCTION)"
 
 [c4ce]: #MGL-PAX:@EXTENSION-API%20MGL-PAX:SECTION "Writing Extensions"
 
@@ -6247,13 +6271,13 @@ they are presented.
 
 [c879]: #MGL-PAX:@PLAIN-OUTPUT%20MGL-PAX:SECTION "Plain Output"
 
-[c8cb]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_cir.htm "*PRINT-CIRCLE* (MGL-PAX:CLHS VARIABLE)"
+[c8cb]: https://metaspec.dev/v_stprint-circlest.html "*PRINT-CIRCLE* (MGL-PAX:CLHS VARIABLE)"
 
 [c930]: #MGL-PAX:EXPORTABLE-LOCATIVE-TYPE-P%20GENERIC-FUNCTION "MGL-PAX:EXPORTABLE-LOCATIVE-TYPE-P GENERIC-FUNCTION"
 
-[c93e]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhg.htm "\"2.4.8.7\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[c93e]: https://metaspec.dev/chap-2.html#sec_2_4_8_7 "\"2.4.8.7\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[cae2]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cca.htm "\"22.3.3.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[cae2]: https://metaspec.dev/chap-22.html#sec_22_3_3_1 "\"22.3.3.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [cb15]: http://common-lisp.net/project/slime/doc/html/Finding-definitions.html#Finding-definitions "`M-.`"
 
@@ -6263,7 +6287,7 @@ they are presented.
 
 [cc04]: dref-manual.md#MGL-PAX:READER%20MGL-PAX:LOCATIVE "MGL-PAX:READER MGL-PAX:LOCATIVE"
 
-[cd66]: http://www.lispworks.com/documentation/HyperSpec/Body/02_de.htm "\"2.4.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[cd66]: https://metaspec.dev/chap-2.html#sec_2_4_5 "\"2.4.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [cda7]: dref-manual.md#DREF:XREF%20FUNCTION "DREF:XREF FUNCTION"
 
@@ -6271,15 +6295,15 @@ they are presented.
 
 [cfab]: #MGL-PAX:@EMACS-KEYS%20MGL-PAX:SECTION "Setting up Keys"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
 [d1ca]: #MGL-PAX:@DOCUMENT-IMPLEMENTATION-NOTES%20MGL-PAX:SECTION "Documentation Generation Implementation Notes"
 
 [d1dc]: #MGL-PAX:@GLOSSARY-TERMS%20MGL-PAX:SECTION "Glossary Terms"
 
-[d273]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_f.htm#format_directive "\"format directive\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[d273]: https://metaspec.dev/chap-26.html#gl_f.htm#format_directive "\"format directive\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[d296]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cia.htm "\"22.3.9.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[d296]: https://metaspec.dev/chap-22.html#sec_22_3_9_1 "\"22.3.9.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [d30f]: #MGL-PAX:@CL-TRANSCRIPT-EXPECT%20MGL-PAX:SECTION "Raw String Matching"
 
@@ -6289,7 +6313,7 @@ they are presented.
 
 [d3fc5]: https://github.com/smithzvk/pythonic-string-reader "Pythonic String Reader"
 
-[d451]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRINT (MGL-PAX:CLHS FUNCTION)"
+[d451]: https://metaspec.dev/f_write.html "PRINT (MGL-PAX:CLHS FUNCTION)"
 
 [d4a9]: #MGL-PAX:@EMACS-FUNCTIONALITY%20MGL-PAX:SECTION "Functionality Provided"
 
@@ -6297,17 +6321,17 @@ they are presented.
 
 [d534]: https://daringfireball.net/projects/markdown/syntax#img "Markdown image"
 
-[d5a2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_car_c.htm "CAR (MGL-PAX:CLHS FUNCTION)"
+[d5a2]: https://metaspec.dev/f_car.html "CAR (MGL-PAX:CLHS FUNCTION)"
 
-[d5a9]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stream.htm "STREAM (MGL-PAX:CLHS CLASS)"
+[d5a9]: https://metaspec.dev/t_stream.html "STREAM (MGL-PAX:CLHS CLASS)"
 
-[d5e1]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhq.htm "\"2.4.8.17\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[d5e1]: https://metaspec.dev/chap-2.html#sec_2_4_8_17 "\"2.4.8.17\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[d646]: http://www.lispworks.com/documentation/HyperSpec/Body/t_rdtabl.htm "READTABLE (MGL-PAX:CLHS CLASS)"
+[d646]: https://metaspec.dev/t_readtable.html "READTABLE (MGL-PAX:CLHS CLASS)"
 
 [d7b0]: #MGL-PAX:@WORD%20MGL-PAX:GLOSSARY-TERM "word"
 
-[d813]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_fro.htm "READ-FROM-STRING (MGL-PAX:CLHS FUNCTION)"
+[d813]: https://metaspec.dev/f_read-from-string.html "READ-FROM-STRING (MGL-PAX:CLHS FUNCTION)"
 
 [d83a]: dref-manual.md#SETF%20MGL-PAX:LOCATIVE "SETF MGL-PAX:LOCATIVE"
 
@@ -6321,31 +6345,31 @@ they are presented.
 
 [d9f2]: trivial-utf-8-manual.md#%22trivial-utf-8%22%20ASDF%2FSYSTEM:SYSTEM "\"trivial-utf-8\" ASDF/SYSTEM:SYSTEM"
 
-[da14]: http://www.lispworks.com/documentation/HyperSpec/Body/f_smp_cn.htm "SIMPLE-CONDITION-FORMAT-ARGUMENTS (MGL-PAX:CLHS FUNCTION)"
+[da14]: https://metaspec.dev/f_simple-condition-format-control.html "SIMPLE-CONDITION-FORMAT-ARGUMENTS (MGL-PAX:CLHS FUNCTION)"
 
 [da65]: dref-manual.md#STRUCTURE%20MGL-PAX:LOCATIVE "STRUCTURE MGL-PAX:LOCATIVE"
 
-[db03]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eql.htm "EQL (MGL-PAX:CLHS FUNCTION)"
+[db03]: https://metaspec.dev/f_eql.html "EQL (MGL-PAX:CLHS FUNCTION)"
 
-[db38]: http://www.lispworks.com/documentation/HyperSpec/Body/22_ced.htm "\"22.3.5.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[db38]: https://metaspec.dev/chap-22.html#sec_22_3_5_4 "\"22.3.5.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[db68]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pkg_na.htm "PACKAGE-NAME (MGL-PAX:CLHS FUNCTION)"
+[db68]: https://metaspec.dev/f_package-name.html "PACKAGE-NAME (MGL-PAX:CLHS FUNCTION)"
 
 [dc0a]: #MGL-PAX:@DOCUMENT-FUNCTION%20MGL-PAX:SECTION "The `document` Function"
 
-[dd03]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhp.htm "\"2.4.8.16\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[dd03]: https://metaspec.dev/chap-2.html#sec_2_4_8_16 "\"2.4.8.16\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [dd29]: #MGL-PAX:@MARKDOWN-OUTPUT%20MGL-PAX:SECTION "Markdown Output"
 
 [dd37]: #MGL-PAX:*DOCUMENT-PANDOC-PROGRAM*%20VARIABLE "MGL-PAX:*DOCUMENT-PANDOC-PROGRAM* VARIABLE"
 
-[dded]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhm.htm "\"2.4.8.13\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[dded]: https://metaspec.dev/chap-2.html#sec_2_4_8_13 "\"2.4.8.13\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [dff6]: #MGL-PAX:@GITHUB-WORKFLOW%20MGL-PAX:SECTION "GitHub Workflow"
 
-[e012]: http://www.lispworks.com/documentation/HyperSpec/Body/f_car_c.htm "CDR (MGL-PAX:CLHS FUNCTION)"
+[e012]: https://metaspec.dev/f_car.html "CDR (MGL-PAX:CLHS FUNCTION)"
 
-[e016]: http://www.lispworks.com/documentation/HyperSpec/Body/06_aab.htm "\"6.1.1.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[e016]: https://metaspec.dev/chap-6.html#sec_6_1_1_2 "\"6.1.1.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [e196]: dref-manual.md#DREF:DEFINITIONS%20FUNCTION "DREF:DEFINITIONS FUNCTION"
 
@@ -6357,11 +6381,11 @@ they are presented.
 
 [e391]: #MGL-PAX:DISLOCATED%20MGL-PAX:LOCATIVE "MGL-PAX:DISLOCATED MGL-PAX:LOCATIVE"
 
-[e433]: http://www.lispworks.com/documentation/HyperSpec/Body/v_sl_sls.htm "// (MGL-PAX:CLHS VARIABLE)"
+[e433]: https://metaspec.dev/v_sl.html "// (MGL-PAX:CLHS VARIABLE)"
 
-[e43c]: http://www.lispworks.com/documentation/HyperSpec/Body/02_db.htm "\"2.4.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[e43c]: https://metaspec.dev/chap-2.html#sec_2_4_2 "\"2.4.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[e442]: http://www.lispworks.com/documentation/HyperSpec/Body/03_d.htm "\"3.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[e442]: https://metaspec.dev/chap-3.html#sec_3_4 "\"3.4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [e444]: #MGL-PAX:@M-.-COMPLETION%20MGL-PAX:SECTION "`M-.` Completion"
 
@@ -6369,9 +6393,9 @@ they are presented.
 
 [e548]: dref-manual.md#MGL-PAX:WRITER%20MGL-PAX:LOCATIVE "MGL-PAX:WRITER MGL-PAX:LOCATIVE"
 
-[e5ab]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_3.htm "SYMBOL-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[e5ab]: https://metaspec.dev/f_symbol-package.html "SYMBOL-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
-[e5af]: http://www.lispworks.com/documentation/HyperSpec/Body/t_symbol.htm "SYMBOL (MGL-PAX:CLHS CLASS)"
+[e5af]: https://metaspec.dev/t_symbol.html "SYMBOL (MGL-PAX:CLHS CLASS)"
 
 [e619]: #MGL-PAX:DOCTITLE%20FUNCTION "MGL-PAX:DOCTITLE FUNCTION"
 
@@ -6379,13 +6403,13 @@ they are presented.
 
 [e6bd]: dref-manual.md#DREF:ARGLIST%20FUNCTION "DREF:ARGLIST FUNCTION"
 
-[e6d3]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cdc.htm "\"22.3.4.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[e6d3]: https://metaspec.dev/chap-22.html#sec_22_3_4_3 "\"22.3.4.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [e7e0]: #MGL-PAX:@REFERRER%20MGL-PAX:GLOSSARY-TERM "referrer"
 
-[e7ee]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*STANDARD-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
+[e7ee]: https://metaspec.dev/v_stdebug-iost.html "*STANDARD-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
-[ea37]: http://www.lispworks.com/documentation/HyperSpec/Body/v__stst_.htm "*** (MGL-PAX:CLHS VARIABLE)"
+[ea37]: https://metaspec.dev/v_st.html "*** (MGL-PAX:CLHS VARIABLE)"
 
 [ebd3]: #MGL-PAX:*TRANSCRIBE-SYNTAXES*%20VARIABLE "MGL-PAX:*TRANSCRIBE-SYNTAXES* VARIABLE"
 
@@ -6395,7 +6419,7 @@ they are presented.
 
 [ed5f]: #MGL-PAX:CLHS%20MGL-PAX:LOCATIVE "MGL-PAX:CLHS MGL-PAX:LOCATIVE"
 
-[ed9f]: http://www.lispworks.com/documentation/HyperSpec/Body/22_ceb.htm "\"22.3.5.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[ed9f]: https://metaspec.dev/chap-22.html#sec_22_3_5_2 "\"22.3.5.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [ee51]: #MGL-PAX:UPDATE-PAX-WORLD%20FUNCTION "MGL-PAX:UPDATE-PAX-WORLD FUNCTION"
 
@@ -6413,13 +6437,13 @@ they are presented.
 
 [f25f]: #MGL-PAX:*DOCUMENT-UPPERCASE-IS-CODE*%20VARIABLE "MGL-PAX:*DOCUMENT-UPPERCASE-IS-CODE* VARIABLE"
 
-[f275]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cda.htm "\"22.3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[f275]: https://metaspec.dev/chap-22.html#sec_22_3_4_1 "\"22.3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[f2f5]: http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_cn.htm "SIMPLE-CONDITION (MGL-PAX:CLHS CONDITION)"
+[f2f5]: https://metaspec.dev/t_simple-condition.html "SIMPLE-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [f3f4]: #MGL-PAX:@EMACS-QUICKLISP%20MGL-PAX:SECTION "Installing from Quicklisp"
 
-[f4bf]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*QUERY-IO* (MGL-PAX:CLHS VARIABLE)"
+[f4bf]: https://metaspec.dev/v_stdebug-iost.html "*QUERY-IO* (MGL-PAX:CLHS VARIABLE)"
 
 [f4fd]: #MGL-PAX:REGISTER-DOC-IN-PAX-WORLD%20FUNCTION "MGL-PAX:REGISTER-DOC-IN-PAX-WORLD FUNCTION"
 
@@ -6435,26 +6459,26 @@ they are presented.
 
 [f7e6]: #MGL-PAX:@DUMMY-OUTPUT%20MGL-PAX:SECTION "Dummy Output"
 
-[f83b]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_l.htm#lisp_read-eval-print_loop "\"Lisp read-eval-print loop\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[f83b]: https://metaspec.dev/chap-26.html#gl_l.htm#lisp_read-eval-print_loop "\"Lisp read-eval-print loop\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[f9fa]: http://www.lispworks.com/documentation/HyperSpec/Body/22_cbe.htm "\"22.3.2.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[f9fa]: https://metaspec.dev/chap-22.html#sec_22_3_2_5 "\"22.3.2.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[fa43]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dho.htm "\"2.4.8.15\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[fa43]: https://metaspec.dev/chap-2.html#sec_2_4_8_15 "\"2.4.8.15\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [fb17]: #MGL-PAX:@SPECIFIC-REFLINK-WITH-TEXT%20MGL-PAX:SECTION "Specific Reflink with Text"
 
-[fbb1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pl_plp.htm "++ (MGL-PAX:CLHS VARIABLE)"
+[fbb1]: https://metaspec.dev/v_pl.html "++ (MGL-PAX:CLHS VARIABLE)"
 
 [fda4]: #MGL-PAX:HOME-SECTION%20FUNCTION "MGL-PAX:HOME-SECTION FUNCTION"
 
-[fe21]: http://www.lispworks.com/documentation/HyperSpec/Body/v_t.htm "T (MGL-PAX:CLHS MGL-PAX:CONSTANT)"
+[fe21]: https://metaspec.dev/v_t.html "T (MGL-PAX:CLHS MGL-PAX:CONSTANT)"
 
-[fe58]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_rd.htm "READ (MGL-PAX:CLHS FUNCTION)"
+[fe58]: https://metaspec.dev/f_read.html "READ (MGL-PAX:CLHS FUNCTION)"
 
 [ff58]: #MGL-PAX:@PUBLIC-SUPERCLASSES%20MGL-PAX:GLOSSARY-TERM "public superclasses"
 
-[ff76]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_esc.htm "*PRINT-ESCAPE* (MGL-PAX:CLHS VARIABLE)"
+[ff76]: https://metaspec.dev/v_stprint-escapest.html "*PRINT-ESCAPE* (MGL-PAX:CLHS VARIABLE)"
 
 [ff9c]: #MGL-PAX:OUTPUT-REFLINK%20RESTART "MGL-PAX:OUTPUT-REFLINK RESTART"
 
-[ffd7]: http://www.lispworks.com/documentation/HyperSpec/Body/02_dhf.htm "\"2.4.8.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[ffd7]: https://metaspec.dev/chap-2.html#sec_2_4_8_6 "\"2.4.8.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"

@@ -5567,7 +5567,7 @@ grow into a more serious toolset for NLP eventually.
 
 [038e]: #MGL-BP:IMPORTANCE%20%28MGL-PAX:ACCESSOR%20MGL-BP:-%3ELOSS%29 "MGL-BP:IMPORTANCE (MGL-PAX:ACCESSOR MGL-BP:->LOSS)"
 
-[03c7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm "FUNCALL (MGL-PAX:CLHS FUNCTION)"
+[03c7]: https://metaspec.dev/f_funcall.html "FUNCALL (MGL-PAX:CLHS FUNCTION)"
 
 [0784]: #MGL-NLP:@MGL-NLP-BAG-OF-WORDS%20MGL-PAX:SECTION "Bag of Words"
 
@@ -5603,7 +5603,7 @@ grow into a more serious toolset for NLP eventually.
 
 [10e7]: #MGL-GD:@MGL-GD%20MGL-PAX:SECTION "Gradient Descent"
 
-[115e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_max_m.htm "MIN (MGL-PAX:CLHS FUNCTION)"
+[115e]: https://metaspec.dev/f_max.html "MIN (MGL-PAX:CLHS FUNCTION)"
 
 [124f]: #MGL-GD:AFTER-UPDATE-HOOK%20%28MGL-PAX:ACCESSOR%20MGL-GD::GD-OPTIMIZER%29 "MGL-GD:AFTER-UPDATE-HOOK (MGL-PAX:ACCESSOR MGL-GD::GD-OPTIMIZER)"
 
@@ -5659,15 +5659,15 @@ grow into a more serious toolset for NLP eventually.
 
 [2e8b]: #MGL-CORE:WITH-PADDED-ATTRIBUTE-PRINTING%20MGL-PAX:MACRO "MGL-CORE:WITH-PADDED-ATTRIBUTE-PRINTING MGL-PAX:MACRO"
 
-[2ecb]: http://www.lispworks.com/documentation/HyperSpec/Body/f_concat.htm "CONCATENATE (MGL-PAX:CLHS FUNCTION)"
+[2ecb]: https://metaspec.dev/f_concatenate.html "CONCATENATE (MGL-PAX:CLHS FUNCTION)"
 
-[2f78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_length.htm "LENGTH (MGL-PAX:CLHS FUNCTION)"
+[2f78]: https://metaspec.dev/f_length.html "LENGTH (MGL-PAX:CLHS FUNCTION)"
 
 [2fe9]: #MGL-BP:@MGL-BP-ARITHMETIC%20MGL-PAX:SECTION "Arithmetic"
 
 [3045]: #MGL-BP:@MGL-BP-LUMP%20MGL-PAX:SECTION "Lump Base Class"
 
-[3155]: http://www.lispworks.com/documentation/HyperSpec/Body/f_countc.htm "COUNT (MGL-PAX:CLHS FUNCTION)"
+[3155]: https://metaspec.dev/f_count.html "COUNT (MGL-PAX:CLHS FUNCTION)"
 
 [31ed]: #MGL-CORE:LABEL-INDICES%20GENERIC-FUNCTION "MGL-CORE:LABEL-INDICES GENERIC-FUNCTION"
 
@@ -5677,19 +5677,19 @@ grow into a more serious toolset for NLP eventually.
 
 [3815]: #MGL-OPT:MAKE-COST-MONITORS*%20GENERIC-FUNCTION "MGL-OPT:MAKE-COST-MONITORS* GENERIC-FUNCTION"
 
-[38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
+[38a2]: https://metaspec.dev/x_eql.html "EQL (MGL-PAX:CLHS NIL)"
 
 [3ce0]: #MGL-GD:SEGMENTED-GD-OPTIMIZER%20CLASS "MGL-GD:SEGMENTED-GD-OPTIMIZER CLASS"
 
 [3db3]: mat-manual.md#MGL-MAT:WITH-CUDA*%20MGL-PAX:MACRO "MGL-MAT:WITH-CUDA* MGL-PAX:MACRO"
 
-[3f2e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pr_obj.htm "PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[3f2e]: https://metaspec.dev/f_print-object.html "PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [3f42]: #MGL-LOG:@MGL-LOG%20MGL-PAX:SECTION "Logging"
 
 [3f9f]: #MGL-RESAMPLE:@MGL-RESAMPLE-CV-BAGGING%20MGL-PAX:SECTION "CV Bagging"
 
-[3fb5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm "EQUAL (MGL-PAX:CLHS FUNCTION)"
+[3fb5]: https://metaspec.dev/f_equal.html "EQUAL (MGL-PAX:CLHS FUNCTION)"
 
 [401f]: #MGL-DATASET:FINISHEDP%20GENERIC-FUNCTION "MGL-DATASET:FINISHEDP GENERIC-FUNCTION"
 
@@ -5703,7 +5703,7 @@ grow into a more serious toolset for NLP eventually.
 
 [432c]: pax-manual.md#MGL-PAX:DOCUMENT%20FUNCTION "MGL-PAX:DOCUMENT FUNCTION"
 
-[4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[4336]: https://metaspec.dev/chap-3.html#sec_3_4_1 "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [441b]: #MGL-BP:-%3EDROPOUT%20CLASS "MGL-BP:->DROPOUT CLASS"
 
@@ -5719,7 +5719,7 @@ grow into a more serious toolset for NLP eventually.
 
 [46c4]: #MGL-BP:POPULATION-DECAY%20%28MGL-PAX:READER%20MGL-BP:-%3EBATCH-NORMALIZATION%29 "MGL-BP:POPULATION-DECAY (MGL-PAX:READER MGL-BP:->BATCH-NORMALIZATION)"
 
-[49f5]: http://www.lispworks.com/documentation/HyperSpec/Body/s_let_l.htm "LET* (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[49f5]: https://metaspec.dev/s_let.html "LET* (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [4a8e]: #MGL:@MGL-GLOSSARY%20MGL-PAX:SECTION "Glossary"
 
@@ -5765,11 +5765,11 @@ grow into a more serious toolset for NLP eventually.
 
 [5a43]: #MGL-GD:PER-WEIGHT-BATCH-GD-OPTIMIZER%20CLASS "MGL-GD:PER-WEIGHT-BATCH-GD-OPTIMIZER CLASS"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
 [5bd4]: #MGL-BP:BACKWARD%20GENERIC-FUNCTION "MGL-BP:BACKWARD GENERIC-FUNCTION"
 
-[5cd8]: http://www.lispworks.com/documentation/HyperSpec/Body/f_numera.htm "DENOMINATOR (MGL-PAX:CLHS FUNCTION)"
+[5cd8]: https://metaspec.dev/f_numerator.html "DENOMINATOR (MGL-PAX:CLHS FUNCTION)"
 
 [5d86]: #MGL-BP:@MGL-BP-ACTIVATION-FUNCTIONS%20MGL-PAX:SECTION "Activation Functions"
 
@@ -5795,15 +5795,15 @@ grow into a more serious toolset for NLP eventually.
 
 [62de]: #MGL-CORE:ADD-TO-COUNTER%20GENERIC-FUNCTION "MGL-CORE:ADD-TO-COUNTER GENERIC-FUNCTION"
 
-[64b3]: http://www.lispworks.com/documentation/HyperSpec/Body/a_vector.htm "VECTOR (MGL-PAX:CLHS NIL)"
+[64b3]: https://metaspec.dev/x_vector.html "VECTOR (MGL-PAX:CLHS NIL)"
 
-[6547]: http://www.lispworks.com/documentation/HyperSpec/Body/f_open.htm "OPEN (MGL-PAX:CLHS FUNCTION)"
+[6547]: https://metaspec.dev/f_open.html "OPEN (MGL-PAX:CLHS FUNCTION)"
 
 [6598]: #MGL-CORE:@MGL-CLASSIFICATION-COUNTER%20MGL-PAX:SECTION "Classification Counters"
 
-[6651]: http://www.lispworks.com/documentation/HyperSpec/Body/f_descri.htm "DESCRIBE (MGL-PAX:CLHS FUNCTION)"
+[6651]: https://metaspec.dev/f_describe.html "DESCRIBE (MGL-PAX:CLHS FUNCTION)"
 
-[676d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRINC (MGL-PAX:CLHS FUNCTION)"
+[676d]: https://metaspec.dev/f_write.html "PRINC (MGL-PAX:CLHS FUNCTION)"
 
 [6872]: #MGL-BP:@MGL-BP-WEIGHT-LUMP%20MGL-PAX:SECTION "Weight Lump"
 
@@ -5869,15 +5869,15 @@ grow into a more serious toolset for NLP eventually.
 
 [871e]: #MGL-BP:@MGL-RNN%20MGL-PAX:SECTION "Recurrent Neural Nets"
 
-[876d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ensu_1.htm "ENSURE-DIRECTORIES-EXIST (MGL-PAX:CLHS FUNCTION)"
+[876d]: https://metaspec.dev/f_ensure-directories-exist.html "ENSURE-DIRECTORIES-EXIST (MGL-PAX:CLHS FUNCTION)"
 
 [8788]: #MGL-BP:@MGL-BP%20MGL-PAX:SECTION "Backpropagation Neural Networks"
 
 [8970]: #MGL-COMMON:SCALE%20GENERIC-FUNCTION "MGL-COMMON:SCALE GENERIC-FUNCTION"
 
-[8ae0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm "IDENTITY (MGL-PAX:CLHS FUNCTION)"
+[8ae0]: https://metaspec.dev/f_identity.html "IDENTITY (MGL-PAX:CLHS FUNCTION)"
 
-[8af5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_numera.htm "NUMERATOR (MGL-PAX:CLHS FUNCTION)"
+[8af5]: https://metaspec.dev/f_numerator.html "NUMERATOR (MGL-PAX:CLHS FUNCTION)"
 
 [8b55]: #MGL-BP:ARRANGE-FOR-RENORMALIZING-ACTIVATIONS%20FUNCTION "MGL-BP:ARRANGE-FOR-RENORMALIZING-ACTIVATIONS FUNCTION"
 
@@ -5903,7 +5903,7 @@ grow into a more serious toolset for NLP eventually.
 
 [91f3]: #MGL-BP:@MGL-BP-UTILITIES%20MGL-PAX:SECTION "Utilities"
 
-[9271]: http://www.lispworks.com/documentation/HyperSpec/Body/a_list.htm "LIST (MGL-PAX:CLHS NIL)"
+[9271]: https://metaspec.dev/x_list.html "LIST (MGL-PAX:CLHS NIL)"
 
 [9385]: #MGL-CORE:LABEL-INDEX-DISTRIBUTIONS%20GENERIC-FUNCTION "MGL-CORE:LABEL-INDEX-DISTRIBUTIONS GENERIC-FUNCTION"
 
@@ -5927,7 +5927,7 @@ grow into a more serious toolset for NLP eventually.
 
 [989c]: #MGL-CORE:APPLY-MONITORS%20FUNCTION "MGL-CORE:APPLY-MONITORS FUNCTION"
 
-[993b]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sinh_.htm "TANH (MGL-PAX:CLHS FUNCTION)"
+[993b]: https://metaspec.dev/f_sinh.html "TANH (MGL-PAX:CLHS FUNCTION)"
 
 [9a5b]: #MGL-OPT:SEGMENT-DERIVATIVES%20GENERIC-FUNCTION "MGL-OPT:SEGMENT-DERIVATIVES GENERIC-FUNCTION"
 
@@ -5943,7 +5943,7 @@ grow into a more serious toolset for NLP eventually.
 
 [a077]: #MGL-CORE:COUNTER%20GENERIC-FUNCTION "MGL-CORE:COUNTER GENERIC-FUNCTION"
 
-[a138]: http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[a138]: https://metaspec.dev/m_setf.html "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [a210]: #MGL-OPT:@MGL-OPT-GRADIENT-SINK%20MGL-PAX:SECTION "Implementing Gradient Sinks"
 
@@ -5953,7 +5953,7 @@ grow into a more serious toolset for NLP eventually.
 
 [a4fe]: #MGL-BP:CLUMP%20CLASS "MGL-BP:CLUMP CLASS"
 
-[a541]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_to_.htm "PRINC-TO-STRING (MGL-PAX:CLHS FUNCTION)"
+[a541]: https://metaspec.dev/f_write-to-string.html "PRINC-TO-STRING (MGL-PAX:CLHS FUNCTION)"
 
 [a81b]: #MGL-BP:DERIVATIVES%20GENERIC-FUNCTION "MGL-BP:DERIVATIVES GENERIC-FUNCTION"
 
@@ -5971,7 +5971,7 @@ grow into a more serious toolset for NLP eventually.
 
 [ada2]: #MGL-CORE:@MGL-PARAMETERIZED-EXECUTOR-CACHE%20MGL-PAX:SECTION "Parameterized Executor Cache"
 
-[ae23]: http://www.lispworks.com/documentation/HyperSpec/Body/t_seq.htm "SEQUENCE (MGL-PAX:CLHS CLASS)"
+[ae23]: https://metaspec.dev/t_sequence.html "SEQUENCE (MGL-PAX:CLHS CLASS)"
 
 [ae3d]: #MGL-OPT:MINIMIZE*%20GENERIC-FUNCTION "MGL-OPT:MINIMIZE* GENERIC-FUNCTION"
 
@@ -6001,7 +6001,7 @@ grow into a more serious toolset for NLP eventually.
 
 [bbdf]: #MGL-CORE:APPLY-MONITOR%20GENERIC-FUNCTION "MGL-CORE:APPLY-MONITOR GENERIC-FUNCTION"
 
-[bc8c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_exp_e.htm "EXP (MGL-PAX:CLHS FUNCTION)"
+[bc8c]: https://metaspec.dev/f_exp.html "EXP (MGL-PAX:CLHS FUNCTION)"
 
 [bd13]: #MGL-GD:@MGL-GD-ADAM-OPTIMIZER%20MGL-PAX:SECTION "Adam Optimizer"
 
@@ -6051,7 +6051,7 @@ grow into a more serious toolset for NLP eventually.
 
 [cd3b]: #MGL-CORE:@MGL-MEASURER%20MGL-PAX:SECTION "Measurers"
 
-[cee6]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_5.htm "SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"
+[cee6]: https://metaspec.dev/f_symbol-value.html "SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"
 
 [d0e3]: #MGL-BP:@MGL-RNN-TIME-WARP%20MGL-PAX:SECTION "Time Warp"
 
@@ -6069,7 +6069,7 @@ grow into a more serious toolset for NLP eventually.
 
 [d6e0]: #MGL-BP:WARP-START%20%28MGL-PAX:READER%20MGL-BP:RNN%29 "MGL-BP:WARP-START (MGL-PAX:READER MGL-BP:RNN)"
 
-[d811]: http://www.lispworks.com/documentation/HyperSpec/Body/f_apply.htm "APPLY (MGL-PAX:CLHS FUNCTION)"
+[d811]: https://metaspec.dev/f_apply.html "APPLY (MGL-PAX:CLHS FUNCTION)"
 
 [d94e]: #MGL-GD:BATCH-GD-OPTIMIZER%20CLASS "MGL-GD:BATCH-GD-OPTIMIZER CLASS"
 
@@ -6085,11 +6085,11 @@ grow into a more serious toolset for NLP eventually.
 
 [e2ae]: pax-manual.md#MGL-PAX:NOTE%20MGL-PAX:MACRO "MGL-PAX:NOTE MGL-PAX:MACRO"
 
-[e363]: http://www.lispworks.com/documentation/HyperSpec/Body/a_mod.htm "MOD (MGL-PAX:CLHS NIL)"
+[e363]: https://metaspec.dev/x_mod.html "MOD (MGL-PAX:CLHS NIL)"
 
 [e46f]: #MGL-CORE:MAKE-CROSS-ENTROPY-MONITORS*%20GENERIC-FUNCTION "MGL-CORE:MAKE-CROSS-ENTROPY-MONITORS* GENERIC-FUNCTION"
 
-[e4dd]: http://www.lispworks.com/documentation/HyperSpec/Body/s_multip.htm "MULTIPLE-VALUE-CALL (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[e4dd]: https://metaspec.dev/s_multiple-value-call.html "MULTIPLE-VALUE-CALL (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [e50c]: #MGL-CORE:MONITOR-MODEL-RESULTS%20FUNCTION "MGL-CORE:MONITOR-MODEL-RESULTS FUNCTION"
 
@@ -6111,9 +6111,9 @@ grow into a more serious toolset for NLP eventually.
 
 [ebd4]: #MGL-OPT:ON-OPTIMIZATION-STARTED%20%28MGL-PAX:ACCESSOR%20MGL-OPT:ITERATIVE-OPTIMIZER%29 "MGL-OPT:ON-OPTIMIZATION-STARTED (MGL-PAX:ACCESSOR MGL-OPT:ITERATIVE-OPTIMIZER)"
 
-[ec8b]: http://www.lispworks.com/documentation/HyperSpec/Body/f_zerop.htm "ZEROP (MGL-PAX:CLHS FUNCTION)"
+[ec8b]: https://metaspec.dev/f_zerop.html "ZEROP (MGL-PAX:CLHS FUNCTION)"
 
-[ece2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sin_c.htm "SIN (MGL-PAX:CLHS FUNCTION)"
+[ece2]: https://metaspec.dev/f_sin.html "SIN (MGL-PAX:CLHS FUNCTION)"
 
 [ed4f]: #MGL-BP:*WARP-TIME*%20VARIABLE "MGL-BP:*WARP-TIME* VARIABLE"
 

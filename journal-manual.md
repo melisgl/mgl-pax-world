@@ -4033,7 +4033,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [07c0]: https://en.wikipedia.org/wiki/Journaling_file_system "journaling filesystem"
 
-[091c]: http://www.lispworks.com/documentation/HyperSpec/Body/s_flet_.htm "FLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[091c]: https://metaspec.dev/s_flet.html "FLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [0c1b]: #JOURNAL:LIST-EVENTS%20FUNCTION "JOURNAL:LIST-EVENTS FUNCTION"
 
@@ -4043,7 +4043,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [0fdb]: #JOURNAL:REPLAY-VERSION-DOWNGRADE%20CONDITION "JOURNAL:REPLAY-VERSION-DOWNGRADE CONDITION"
 
-[1033]: http://www.lispworks.com/documentation/HyperSpec/Body/t_syn_st.htm "SYNONYM-STREAM (MGL-PAX:CLHS CLASS)"
+[1033]: https://metaspec.dev/t_synonym-stream.html "SYNONYM-STREAM (MGL-PAX:CLHS CLASS)"
 
 [10c8]: #JOURNAL:REPLAY-FORCE-UPGRADE%20RESTART "JOURNAL:REPLAY-FORCE-UPGRADE RESTART"
 
@@ -4077,7 +4077,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [1f5f]: #JOURNAL:EVENT-VERSION%20FUNCTION "JOURNAL:EVENT-VERSION FUNCTION"
 
-[2243]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*TRACE-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
+[2243]: https://metaspec.dev/v_stdebug-iost.html "*TRACE-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
 [228c]: #JOURNAL:JOURNAL-REPLAY-MISMATCH%20%28MGL-PAX:READER%20JOURNAL:JOURNAL%29 "JOURNAL:JOURNAL-REPLAY-MISMATCH (MGL-PAX:READER JOURNAL:JOURNAL)"
 
@@ -4087,7 +4087,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [2765]: #JOURNAL:*TRACE-TIME*%20VARIABLE "JOURNAL:*TRACE-TIME* VARIABLE"
 
-[278a]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_r.htm#readably "\"readably\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[278a]: https://metaspec.dev/chap-26.html#gl_r.htm#readably "\"readably\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [2933]: #JOURNAL:@REPLAY-FAILURES%20MGL-PAX:SECTION "Replay failures"
 
@@ -4103,7 +4103,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [34a8]: #JOURNAL:PPRINT-JOURNAL-STREAM%20%28MGL-PAX:ACCESSOR%20JOURNAL:PPRINT-JOURNAL%29 "JOURNAL:PPRINT-JOURNAL-STREAM (MGL-PAX:ACCESSOR JOURNAL:PPRINT-JOURNAL)"
 
-[35ba]: http://www.lispworks.com/documentation/HyperSpec/Body/f_error.htm "ERROR (MGL-PAX:CLHS FUNCTION)"
+[35ba]: https://metaspec.dev/f_error.html "ERROR (MGL-PAX:CLHS FUNCTION)"
 
 [37c4]: #JOURNAL:@PERSISTENCE%20MGL-PAX:SECTION "Persistence"
 
@@ -4111,11 +4111,11 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [3956]: #JOURNAL:JOURNALING-FAILURE%20CONDITION "JOURNAL:JOURNALING-FAILURE CONDITION"
 
-[39df]: http://www.lispworks.com/documentation/HyperSpec/Body/m_w_std_.htm "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[39df]: https://metaspec.dev/m_with-standard-io-syntax.html "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3ac1]: #JOURNAL:@VALUES-OUTCOME%20MGL-PAX:GLOSSARY-TERM "values outcome"
 
-[3b4e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_parse_.htm "PARSE-INTEGER (MGL-PAX:CLHS FUNCTION)"
+[3b4e]: https://metaspec.dev/f_parse-integer.html "PARSE-INTEGER (MGL-PAX:CLHS FUNCTION)"
 
 [3b63]: #JOURNAL:RECORD-JOURNAL%20FUNCTION "JOURNAL:RECORD-JOURNAL FUNCTION"
 
@@ -4123,9 +4123,9 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [3cdb]: #JOURNAL:END-OF-JOURNAL%20CONDITION "JOURNAL:END-OF-JOURNAL CONDITION"
 
-[3cde]: http://www.lispworks.com/documentation/HyperSpec/Body/t_fixnum.htm "FIXNUM (MGL-PAX:CLHS TYPE)"
+[3cde]: https://metaspec.dev/t_fixnum.html "FIXNUM (MGL-PAX:CLHS TYPE)"
 
-[3fb5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm "EQUAL (MGL-PAX:CLHS FUNCTION)"
+[3fb5]: https://metaspec.dev/f_equal.html "EQUAL (MGL-PAX:CLHS FUNCTION)"
 
 [4118]: #JOURNAL:*TRACE-JOURNAL*%20VARIABLE "JOURNAL:*TRACE-JOURNAL* VARIABLE"
 
@@ -4135,7 +4135,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [4657]: #JOURNAL:@EXPECTED-OUTCOME%20MGL-PAX:GLOSSARY-TERM "expected outcome"
 
-[4720]: http://www.lispworks.com/documentation/HyperSpec/Body/f_char_c.htm "CHAR-CODE (MGL-PAX:CLHS FUNCTION)"
+[4720]: https://metaspec.dev/f_char-code.html "CHAR-CODE (MGL-PAX:CLHS FUNCTION)"
 
 [47a7]: #JOURNAL:@PRETTY-PRINTING%20MGL-PAX:SECTION "Pretty-printing"
 
@@ -4165,9 +4165,9 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [5833]: #JOURNAL:PPRINT-EVENTS%20FUNCTION "JOURNAL:PPRINT-EVENTS FUNCTION"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
-[5cc0]: http://www.lispworks.com/documentation/HyperSpec/Body/a_values.htm "VALUES (MGL-PAX:CLHS NIL)"
+[5cc0]: https://metaspec.dev/x_values.html "VALUES (MGL-PAX:CLHS NIL)"
 
 [5cd1]: #JOURNAL:LEAF-EVENT%20TYPE "JOURNAL:LEAF-EVENT TYPE"
 
@@ -4177,7 +4177,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [5e0a]: #JOURNAL:JOURNAL-EVENTS%20%28MGL-PAX:READER%20JOURNAL:IN-MEMORY-JOURNAL%29 "JOURNAL:JOURNAL-EVENTS (MGL-PAX:READER JOURNAL:IN-MEMORY-JOURNAL)"
 
-[609c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fmakun.htm "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
+[609c]: https://metaspec.dev/f_fmakunbound.html "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
 
 [610f]: #JOURNAL:PPRINT-JOURNAL-PRETTY%20%28MGL-PAX:ACCESSOR%20JOURNAL:PPRINT-JOURNAL%29 "JOURNAL:PPRINT-JOURNAL-PRETTY (MGL-PAX:ACCESSOR JOURNAL:PPRINT-JOURNAL)"
 
@@ -4193,19 +4193,19 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [6525]: #JOURNAL:@REPLAY-EVENT%20MGL-PAX:GLOSSARY-TERM "replay event"
 
-[6547]: http://www.lispworks.com/documentation/HyperSpec/Body/f_open.htm "OPEN (MGL-PAX:CLHS FUNCTION)"
+[6547]: https://metaspec.dev/f_open.html "OPEN (MGL-PAX:CLHS FUNCTION)"
 
-[663f]: http://www.lispworks.com/documentation/HyperSpec/Body/t_null.htm "NULL (MGL-PAX:CLHS CLASS)"
+[663f]: https://metaspec.dev/t_null.html "NULL (MGL-PAX:CLHS CLASS)"
 
 [6699]: #JOURNAL:REPLAY-UNEXPECTED-OUTCOME%20CONDITION "JOURNAL:REPLAY-UNEXPECTED-OUTCOME CONDITION"
 
-[669b]: http://www.lispworks.com/documentation/HyperSpec/Body/a_error.htm "ERROR (MGL-PAX:CLHS NIL)"
+[669b]: https://metaspec.dev/x_error.html "ERROR (MGL-PAX:CLHS NIL)"
 
 [6710]: #JOURNAL:REPLAY-NAME-MISMATCH%20CONDITION "JOURNAL:REPLAY-NAME-MISMATCH CONDITION"
 
 [674f]: #JOURNAL:@SYNCHRONIZATION-WITH-FILE-JOURNALS%20MGL-PAX:SECTION "Synchronization with file journals"
 
-[676d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRINC (MGL-PAX:CLHS FUNCTION)"
+[676d]: https://metaspec.dev/f_write.html "PRINC (MGL-PAX:CLHS FUNCTION)"
 
 [68eb]: #JOURNAL:@NLX-OUTCOME%20MGL-PAX:GLOSSARY-TERM "nlx outcome"
 
@@ -4221,7 +4221,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [712a]: #JOURNAL:EQUIVALENT-REPLAY-JOURNALS-P%20GENERIC-FUNCTION "JOURNAL:EQUIVALENT-REPLAY-JOURNALS-P GENERIC-FUNCTION"
 
-[7206]: http://www.lispworks.com/documentation/HyperSpec/Body/f_map.htm "MAP (MGL-PAX:CLHS FUNCTION)"
+[7206]: https://metaspec.dev/f_map.html "MAP (MGL-PAX:CLHS FUNCTION)"
 
 [72cd]: #JOURNAL:@OUT-EVENTS-REFERENCE%20MGL-PAX:SECTION "Out-events"
 
@@ -4235,9 +4235,9 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [77a2]: https://en.wikipedia.org/wiki/Continuation "continuation"
 
-[782a]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_pre.htm "*PRINT-PRETTY* (MGL-PAX:CLHS VARIABLE)"
+[782a]: https://metaspec.dev/v_stprint-prettyst.html "*PRINT-PRETTY* (MGL-PAX:CLHS VARIABLE)"
 
-[783a]: http://www.lispworks.com/documentation/HyperSpec/Body/a_pn.htm "PATHNAME (MGL-PAX:CLHS NIL)"
+[783a]: https://metaspec.dev/x_pathname.html "PATHNAME (MGL-PAX:CLHS NIL)"
 
 [78fd]: #JOURNAL:@ABORTED-EXECUTION%20MGL-PAX:GLOSSARY-TERM "aborted execution"
 
@@ -4263,7 +4263,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [838b]: #JOURNAL:REPLAY-JOURNAL%20FUNCTION "JOURNAL:REPLAY-JOURNAL FUNCTION"
 
-[83e1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cnd.htm "CONDITION (MGL-PAX:CLHS CONDITION)"
+[83e1]: https://metaspec.dev/t_condition.html "CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [8428]: #JOURNAL:FILE-JOURNAL%20CLASS "JOURNAL:FILE-JOURNAL CLASS"
 
@@ -4273,19 +4273,19 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [86f6]: #JOURNAL:@LEAF-EVENTS-REFERENCE%20MGL-PAX:SECTION "Leaf-events"
 
-[8a51]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_lin.htm "READ-LINE (MGL-PAX:CLHS FUNCTION)"
+[8a51]: https://metaspec.dev/f_read-line.html "READ-LINE (MGL-PAX:CLHS FUNCTION)"
 
 [8a5b]: #JOURNAL:JOURNAL-LOG-DECORATOR%20%28MGL-PAX:ACCESSOR%20JOURNAL:JOURNAL%29 "JOURNAL:JOURNAL-LOG-DECORATOR (MGL-PAX:ACCESSOR JOURNAL:JOURNAL)"
 
-[8ae0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm "IDENTITY (MGL-PAX:CLHS FUNCTION)"
+[8ae0]: https://metaspec.dev/f_identity.html "IDENTITY (MGL-PAX:CLHS FUNCTION)"
 
 [8bc1]: #JOURNAL:@IN-MEMORY-BUNDLES%20MGL-PAX:SECTION "In-memory bundles"
 
 [8d1e]: #JOURNAL:MAKE-IN-MEMORY-BUNDLE%20FUNCTION "JOURNAL:MAKE-IN-MEMORY-BUNDLE FUNCTION"
 
-[8f49]: http://www.lispworks.com/documentation/HyperSpec/Body/f_signal.htm "SIGNAL (MGL-PAX:CLHS FUNCTION)"
+[8f49]: https://metaspec.dev/f_signal.html "SIGNAL (MGL-PAX:CLHS FUNCTION)"
 
-[9048]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_1.htm "SYMBOL-FUNCTION (MGL-PAX:CLHS FUNCTION)"
+[9048]: https://metaspec.dev/f_symbol-function.html "SYMBOL-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 
 [9105]: #JOURNAL:@JOURNAL-FEATURES%20MGL-PAX:SECTION "Distinguishing features"
 
@@ -4297,13 +4297,13 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [956a]: #JOURNAL:OUTPUT-STREAMLET-P%20FUNCTION "JOURNAL:OUTPUT-STREAMLET-P FUNCTION"
 
-[97ee]: http://www.lispworks.com/documentation/HyperSpec/Body/m_assert.htm "ASSERT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[97ee]: https://metaspec.dev/m_assert.html "ASSERT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [9955]: #JOURNAL:MAKE-IN-MEMORY-JOURNAL%20FUNCTION "JOURNAL:MAKE-IN-MEMORY-JOURNAL FUNCTION"
 
 [9a42]: #JOURNAL:*TRACE-THREAD*%20VARIABLE "JOURNAL:*TRACE-THREAD* VARIABLE"
 
-[9ac2]: http://www.lispworks.com/documentation/HyperSpec/Body/m_w_open.htm "WITH-OPEN-FILE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9ac2]: https://metaspec.dev/m_with-open-file.html "WITH-OPEN-FILE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [9d79]: #JOURNAL:OPEN-STREAMLET%20GENERIC-FUNCTION "JOURNAL:OPEN-STREAMLET GENERIC-FUNCTION"
 
@@ -4317,7 +4317,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [9f90]: #JOURNAL:JOURNALING-FAILURE-EMBEDDED-CONDITION%20%28MGL-PAX:READER%20JOURNAL:JOURNALING-FAILURE%29 "JOURNAL:JOURNALING-FAILURE-EMBEDDED-CONDITION (MGL-PAX:READER JOURNAL:JOURNALING-FAILURE)"
 
-[a138]: http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[a138]: https://metaspec.dev/m_setf.html "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [a394]: #JOURNAL:EVENT%20TYPE "JOURNAL:EVENT TYPE"
 
@@ -4327,17 +4327,17 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [aa14]: #JOURNAL:@JOURNAL-LINKS%20MGL-PAX:SECTION "Links"
 
-[ab6d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_tn.htm "TRUENAME (MGL-PAX:CLHS FUNCTION)"
+[ab6d]: https://metaspec.dev/f_truename.html "TRUENAME (MGL-PAX:CLHS FUNCTION)"
 
-[ad6d]: http://www.lispworks.com/documentation/HyperSpec/Body/e_stm_er.htm "STREAM-ERROR (MGL-PAX:CLHS CONDITION)"
+[ad6d]: https://metaspec.dev/t_stream-error.html "STREAM-ERROR (MGL-PAX:CLHS CONDITION)"
 
-[ad78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_format.htm "FORMAT (MGL-PAX:CLHS FUNCTION)"
+[ad78]: https://metaspec.dev/f_format.html "FORMAT (MGL-PAX:CLHS FUNCTION)"
 
 [adcd]: #JOURNAL:@READING-FROM-STREAMLETS%20MGL-PAX:SECTION "Reading from streamlets"
 
 [adcf]: #JOURNAL:READ-EVENT%20GENERIC-FUNCTION "JOURNAL:READ-EVENT GENERIC-FUNCTION"
 
-[af00]: http://www.lispworks.com/documentation/HyperSpec/Body/e_seriou.htm "SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"
+[af00]: https://metaspec.dev/t_serious-condition.html "SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [b283]: #JOURNAL:SAVE-EXCURSION%20MGL-PAX:MACRO "JOURNAL:SAVE-EXCURSION MGL-PAX:MACRO"
 
@@ -4353,7 +4353,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [b7d2]: #JOURNAL:@COMPARING-JOURNALS%20MGL-PAX:SECTION "Comparing journals"
 
-[b815]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_n.htm#non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b815]: https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [ba32]: #JOURNAL:@JOURNAL-UTILITIES%20MGL-PAX:SECTION "Utilities"
 
@@ -4383,25 +4383,25 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [c9d6]: #JOURNAL:SYNC-STREAMLET%20GENERIC-FUNCTION "JOURNAL:SYNC-STREAMLET GENERIC-FUNCTION"
 
-[cdba]: http://www.lispworks.com/documentation/HyperSpec/Body/f_uninte.htm "UNINTERN (MGL-PAX:CLHS FUNCTION)"
+[cdba]: https://metaspec.dev/f_unintern.html "UNINTERN (MGL-PAX:CLHS FUNCTION)"
 
-[cee6]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_5.htm "SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"
+[cee6]: https://metaspec.dev/f_symbol-value.html "SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
 [d2c1]: #JOURNAL:@UNEXPECTED-OUTCOME%20MGL-PAX:GLOSSARY-TERM "unexpected outcome"
 
-[d5a9]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stream.htm "STREAM (MGL-PAX:CLHS CLASS)"
+[d5a9]: https://metaspec.dev/t_stream.html "STREAM (MGL-PAX:CLHS CLASS)"
 
 [d6af]: #JOURNAL:MAKE-FILE-BUNDLE%20FUNCTION "JOURNAL:MAKE-FILE-BUNDLE FUNCTION"
 
 [d700]: #JOURNAL:@JOURNALED-FOR-REPLAY%20MGL-PAX:SECTION "Journaled for replay"
 
-[d813]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_fro.htm "READ-FROM-STRING (MGL-PAX:CLHS FUNCTION)"
+[d813]: https://metaspec.dev/f_read-from-string.html "READ-FROM-STRING (MGL-PAX:CLHS FUNCTION)"
 
 [d9b6]: #JOURNAL:BUNDLE%20CLASS "JOURNAL:BUNDLE CLASS"
 
-[dbd4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_vals_l.htm "VALUES-LIST (MGL-PAX:CLHS FUNCTION)"
+[dbd4]: https://metaspec.dev/f_values-list.html "VALUES-LIST (MGL-PAX:CLHS FUNCTION)"
 
 [e03f]: #JOURNAL:@TRACING%20MGL-PAX:SECTION "Tracing"
 
@@ -4413,13 +4413,13 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [e748]: #JOURNAL:@FILE-JOURNALS%20MGL-PAX:SECTION "File journals"
 
-[e760]: http://www.lispworks.com/documentation/HyperSpec/Body/s_throw.htm "THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[e760]: https://metaspec.dev/s_throw.html "THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [e8ed]: #JOURNAL:TO-JOURNAL%20GENERIC-FUNCTION "JOURNAL:TO-JOURNAL GENERIC-FUNCTION"
 
 [e95a]: #JOURNAL:CHECKED%20MGL-PAX:MACRO "JOURNAL:CHECKED MGL-PAX:MACRO"
 
-[ecf9]: http://www.lispworks.com/documentation/HyperSpec/Body/e_storag.htm "STORAGE-CONDITION (MGL-PAX:CLHS CONDITION)"
+[ecf9]: https://metaspec.dev/t_storage-condition.html "STORAGE-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [eddd]: #JOURNAL:PEEK-REPLAY-EVENT%20FUNCTION "JOURNAL:PEEK-REPLAY-EVENT FUNCTION"
 
@@ -4433,7 +4433,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [f37b]: #JOURNAL:@IN-EVENTS-REFERENCE%20MGL-PAX:SECTION "In-events"
 
-[f472]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f472]: https://metaspec.dev/m_defun.html "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [f4d5]: #JOURNAL:@STREAMLETS-REFERENCE%20MGL-PAX:SECTION "Streamlets reference"
 
@@ -4447,10 +4447,10 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [fbbb]: #JOURNAL:@JOURNALS-REFERENCE%20MGL-PAX:SECTION "Journals reference"
 
-[fc0a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "WRITE (MGL-PAX:CLHS FUNCTION)"
+[fc0a]: https://metaspec.dev/f_write.html "WRITE (MGL-PAX:CLHS FUNCTION)"
 
-[fc69]: http://www.lispworks.com/documentation/HyperSpec/Body/f_values.htm "VALUES (MGL-PAX:CLHS FUNCTION)"
+[fc69]: https://metaspec.dev/f_values.html "VALUES (MGL-PAX:CLHS FUNCTION)"
 
-[fe58]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_rd.htm "READ (MGL-PAX:CLHS FUNCTION)"
+[fe58]: https://metaspec.dev/f_read.html "READ (MGL-PAX:CLHS FUNCTION)"
 
 [ff8f]: #JOURNAL:@BUNDLES-REFERENCE%20MGL-PAX:SECTION "Bundles reference"

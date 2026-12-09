@@ -132,20 +132,20 @@ this document is available in various formats on
 
 [3450]: #TRIVIAL-UTF-8:@LINKS-AND-SYSTEMS%20MGL-PAX:SECTION "Links and Systems"
 
-[4720]: http://www.lispworks.com/documentation/HyperSpec/Body/f_char_c.htm "CHAR-CODE (MGL-PAX:CLHS FUNCTION)"
+[4720]: https://metaspec.dev/f_char-code.html "CHAR-CODE (MGL-PAX:CLHS FUNCTION)"
 
-[6d29]: http://www.lispworks.com/documentation/HyperSpec/Body/f_coerce.htm "COERCE (MGL-PAX:CLHS FUNCTION)"
+[6d29]: https://metaspec.dev/f_coerce.html "COERCE (MGL-PAX:CLHS FUNCTION)"
 
-[772c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_code_c.htm "CODE-CHAR (MGL-PAX:CLHS FUNCTION)"
+[772c]: https://metaspec.dev/f_code-char.html "CODE-CHAR (MGL-PAX:CLHS FUNCTION)"
 
 [870d]: #TRIVIAL-UTF-8:@INTRODUCTION%20MGL-PAX:SECTION "Introduction"
 
 [ad1e]: #TRIVIAL-UTF-8:UTF-8-DECODING-ERROR%20CONDITION "TRIVIAL-UTF-8:UTF-8-DECODING-ERROR CONDITION"
 
-[b93c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_string.htm "STRING (MGL-PAX:CLHS CLASS)"
+[b93c]: https://metaspec.dev/t_string.html "STRING (MGL-PAX:CLHS CLASS)"
 
-[cac1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_er.htm "SIMPLE-ERROR (MGL-PAX:CLHS CONDITION)"
+[cac1]: https://metaspec.dev/t_simple-error.html "SIMPLE-ERROR (MGL-PAX:CLHS CONDITION)"
 
 [f575]: #TRIVIAL-UTF-8:@REFERENCE%20MGL-PAX:SECTION "Reference"
 
-[fe09]: http://www.lispworks.com/documentation/HyperSpec/Body/e_end_of.htm "END-OF-FILE (MGL-PAX:CLHS CONDITION)"
+[fe09]: https://metaspec.dev/t_end-of-file.html "END-OF-FILE (MGL-PAX:CLHS CONDITION)"

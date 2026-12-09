@@ -805,7 +805,7 @@ Neighborhood Search][1].
     generic EA ones: [`population-size`][ce25], [`evaluator`][9a7e], etc. One also has to
     specify [`map-weights-into-fn`][7ca1] and [`create-individual-fn`][1c33].
 
-[03c7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm "FUNCALL (MGL-PAX:CLHS FUNCTION)"
+[03c7]: https://metaspec.dev/f_funcall.html "FUNCALL (MGL-PAX:CLHS FUNCTION)"
 
 [049c]: #MGL-GPR:SELECTOR%20%28MGL-PAX:READER%20MGL-GPR:GENETIC-PROGRAMMING%29 "MGL-GPR:SELECTOR (MGL-PAX:READER MGL-GPR:GENETIC-PROGRAMMING)"
 
@@ -819,7 +819,7 @@ Neighborhood Search][1].
 
 [0d2f]: #MGL-GPR:@GPR-GP%20MGL-PAX:SECTION "Genetic Programming"
 
-[0d6e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eval.htm "EVAL (MGL-PAX:CLHS FUNCTION)"
+[0d6e]: https://metaspec.dev/f_eval.html "EVAL (MGL-PAX:CLHS FUNCTION)"
 
 [12f5]: #MGL-GPR:NAME%20%28MGL-PAX:READER%20MGL-GPR:OPERATOR%29 "MGL-GPR:NAME (MGL-PAX:READER MGL-GPR:OPERATOR)"
 
@@ -863,13 +863,13 @@ Neighborhood Search][1].
 
 [8a46]: #MGL-GPR:LITERAL%20MGL-PAX:MACRO "MGL-GPR:LITERAL MGL-PAX:MACRO"
 
-[8ae0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm "IDENTITY (MGL-PAX:CLHS FUNCTION)"
+[8ae0]: https://metaspec.dev/f_identity.html "IDENTITY (MGL-PAX:CLHS FUNCTION)"
 
 [8c75]: sbcl-manual.md#COMPILE%20FUNCTION "COMPILE FUNCTION"
 
 [9085]: #MGL-GPR:@GPR-GP-SEARCH-SPACE%20MGL-PAX:SECTION "Search Space"
 
-[92ab]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ar.htm "MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"
+[92ab]: https://metaspec.dev/f_make-array.html "MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"
 
 [95f7]: #MGL-GPR:EXPRESSION-CLASS%20CLASS "MGL-GPR:EXPRESSION-CLASS CLASS"
 
@@ -881,7 +881,7 @@ Neighborhood Search][1].
 
 [a4e6]: #MGL-GPR:DIFFERENTIAL-EVOLUTION%20CLASS "MGL-GPR:DIFFERENTIAL-EVOLUTION CLASS"
 
-[a78a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_map_in.htm "MAP-INTO (MGL-PAX:CLHS FUNCTION)"
+[a78a]: https://metaspec.dev/f_map-into.html "MAP-INTO (MGL-PAX:CLHS FUNCTION)"
 
 [a92c]: #MGL-GPR:ARGUMENT-TYPES%20%28MGL-PAX:READER%20MGL-GPR:OPERATOR%29 "MGL-GPR:ARGUMENT-TYPES (MGL-PAX:READER MGL-GPR:OPERATOR)"
 
@@ -895,7 +895,7 @@ Neighborhood Search][1].
 
 [c392]: #MGL-GPR:@GPR-GP-BACKGROUND%20MGL-PAX:SECTION "Background"
 
-[c4ce]: http://www.lispworks.com/documentation/HyperSpec/Body/t_real.htm "REAL (MGL-PAX:CLHS CLASS)"
+[c4ce]: https://metaspec.dev/t_real.html "REAL (MGL-PAX:CLHS CLASS)"
 
 [ce25]: #MGL-GPR:POPULATION-SIZE%20%28MGL-PAX:ACCESSOR%20MGL-GPR:EVOLUTIONARY-ALGORITHM%29 "MGL-GPR:POPULATION-SIZE (MGL-PAX:ACCESSOR MGL-GPR:EVOLUTIONARY-ALGORITHM)"
 
@@ -911,7 +911,7 @@ Neighborhood Search][1].
 
 [e87f]: #MGL-GPR:@GPR-EA-TRAINING%20MGL-PAX:SECTION "Training"
 
-[eee2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_float.htm "FLOAT (MGL-PAX:CLHS NIL)"
+[eee2]: https://metaspec.dev/x_float.html "FLOAT (MGL-PAX:CLHS NIL)"
 
 [ef7a]: #MGL-GPR:MASS-EVALUATOR%20%28MGL-PAX:READER%20MGL-GPR:EVOLUTIONARY-ALGORITHM%29 "MGL-GPR:MASS-EVALUATOR (MGL-PAX:READER MGL-GPR:EVOLUTIONARY-ALGORITHM)"
 

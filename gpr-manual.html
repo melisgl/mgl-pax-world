@@ -219,7 +219,7 @@ initializing the <code>ea</code>.</li>
 <p>A function of two arguments: the
 <a href="#MGL-GPR:EVOLUTIONARY-ALGORITHM%20CLASS" title="MGL-GPR:EVOLUTIONARY-ALGORITHM CLASS"><code>evolutionary-algorithm</code></a> object and an individual. It must return
 the fitness of the individual. For <a href="#MGL-GPR:@GPR-GP%20MGL-PAX:SECTION" title="Genetic Programming">Genetic Programming</a>, the evaluator often
-simply calls <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_eval.htm" title="EVAL (MGL-PAX:CLHS FUNCTION)"><code>eval</code></a>, or <a href="sbcl-manual.html#COMPILE%20FUNCTION" title="COMPILE FUNCTION"><code>compile</code></a> + <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a>, and compares the result
+simply calls <a href="https://metaspec.dev/f_eval.html" title="EVAL (MGL-PAX:CLHS FUNCTION)"><code>eval</code></a>, or <a href="sbcl-manual.html#COMPILE%20FUNCTION" title="COMPILE FUNCTION"><code>compile</code></a> + <a href="https://metaspec.dev/f_funcall.html" title="FUNCALL (MGL-PAX:CLHS FUNCTION)"><code>funcall</code></a>, and compares the result
 to some gold standard. It is also typical to slightly penalize
 solutions with too many nodes to control complexity and evaluation
 cost (see <a href="#MGL-GPR:COUNT-NODES%20FUNCTION" title="MGL-GPR:COUNT-NODES FUNCTION"><code>count-nodes</code></a>). For <a href="#MGL-GPR:@GPR-DE%20MGL-PAX:SECTION" title="Differential Evolution">Differential Evolution</a>, individuals are
@@ -251,7 +251,7 @@ over <code>evaluator</code>.</li>
 <a href="#MGL-GPR:EVOLUTIONARY-ALGORITHM%20CLASS" title="MGL-GPR:EVOLUTIONARY-ALGORITHM CLASS">evolutionary-algorithm</a> (:fitness-key = #'identity)</span></span></p>
 A function that returns a real number for an
 object returned by <a href="#MGL-GPR:EVALUATOR%20%28MGL-PAX:READER%20MGL-GPR:EVOLUTIONARY-ALGORITHM%29" title="MGL-GPR:EVALUATOR (MGL-PAX:READER MGL-GPR:EVOLUTIONARY-ALGORITHM)"><code>evaluator</code></a>. It is called when two fitness are to
-be compared. The default value is #'<a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm" title="IDENTITY (MGL-PAX:CLHS FUNCTION)"><code>identity</code></a> which is sufficient
+be compared. The default value is #'<a href="https://metaspec.dev/f_identity.html" title="IDENTITY (MGL-PAX:CLHS FUNCTION)"><code>identity</code></a> which is sufficient
 when <code>evaluator</code> returns real numbers. However, sometimes the
 evaluator returns more information about the solution (such as
 fitness in various situations) and <code>fitness-key</code> key be used to
@@ -378,7 +378,7 @@ expression well:</p>
 </code></pre>
 
 <p>Think of <code>*target-expr*</code> as a function of <code>*x*</code>. The evaluator
-function will bind the special <code>*x*</code> to the input and simply <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_eval.htm" title="EVAL (MGL-PAX:CLHS FUNCTION)"><code>eval</code></a>
+function will bind the special <code>*x*</code> to the input and simply <a href="https://metaspec.dev/f_eval.html" title="EVAL (MGL-PAX:CLHS FUNCTION)"><code>eval</code></a>
 the expression to be evaluated.</p>
 
 <pre><code>(defvar *x*)
@@ -467,7 +467,7 @@ example/symbolic-regression.lisp.</p>
 <h3><a href="#MGL-GPR:@GPR-GP-EXPRESSIONS%20MGL-PAX:SECTION">4.3 Expressions</a></h3>
 
 <p>Genetic programming works with a population of individuals. The
-individuals are sexps that may be evaluated directly by <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_eval.htm" title="EVAL (MGL-PAX:CLHS FUNCTION)"><code>eval</code></a> or by
+individuals are sexps that may be evaluated directly by <a href="https://metaspec.dev/f_eval.html" title="EVAL (MGL-PAX:CLHS FUNCTION)"><code>eval</code></a> or by
 other means. The internal nodes and the leafs of the sexp as a tree
 represent the application of operators and literal objects,
 respectively. Note that currently there is no way to represent
@@ -514,7 +514,7 @@ weight.</li>
 <p>Defines how the symbol <a href="#MGL-GPR:NAME%20%28MGL-PAX:READER%20MGL-GPR:OPERATOR%29" title="MGL-GPR:NAME (MGL-PAX:READER MGL-GPR:OPERATOR)"><code>name</code></a> in the function
 position of a list can be combined arguments: how many and of what
 types. The following defines <code>+</code> as an operator that
-adds two <code>float</code>(<a href="http://www.lispworks.com/documentation/HyperSpec/Body/a_float.htm" title="FLOAT (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FLOAT%20DREF:FOREIGN-TYPE" title="FLOAT DREF:FOREIGN-TYPE"><code>1</code></a>)s:</p>
+adds two <code>float</code>(<a href="https://metaspec.dev/x_float.html" title="FLOAT (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FLOAT%20DREF:FOREIGN-TYPE" title="FLOAT DREF:FOREIGN-TYPE"><code>1</code></a>)s:</p>
 
 <pre><code>(make-instance 'operator 
                :name '+
@@ -710,7 +710,7 @@ with <a href="#MGL-GPR:OPERATOR%20CLASS" title="MGL-GPR:OPERATOR CLASS"><code>op
 <a href="#MGL-GPR:GENETIC-PROGRAMMING%20CLASS" title="MGL-GPR:GENETIC-PROGRAMMING CLASS">genetic-programming</a> (:toplevel-type = t)</span></span></p>
 The type of the results produced by individuals.
 If the problem is to find the minimum a 1d real function then this
-may be the symbol <a href="http://www.lispworks.com/documentation/HyperSpec/Body/t_real.htm" title="REAL (MGL-PAX:CLHS CLASS)"><code>real</code></a>. If the problem is to find the shortest
+may be the symbol <a href="https://metaspec.dev/t_real.html" title="REAL (MGL-PAX:CLHS CLASS)"><code>real</code></a>. If the problem is to find the shortest
 route, then this may be a vector. It all depends on the
 representation of the problem, the operators and the literals.</li>
 </ul>
@@ -858,7 +858,7 @@ The vector of numbers (the 'weights') are most
 often stored in some kind of array. All individuals must have the
 same number of weights, but the actual representation can be
 anything as long as the function in this slot mimics the semantics
-of <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_map_in.htm" title="MAP-INTO (MGL-PAX:CLHS FUNCTION)"><code>map-into</code></a> that's the default.</li>
+of <a href="https://metaspec.dev/f_map-into.html" title="MAP-INTO (MGL-PAX:CLHS FUNCTION)"><code>map-into</code></a> that's the default.</li>
 </ul>
 
 <p><a id="x-28MGL-GPR-3ACREATE-INDIVIDUAL-FN-20-28MGL-PAX-3AREADER-20MGL-GPR-3ADIFFERENTIAL-EVOLUTION-29-29"></a>
@@ -869,7 +869,7 @@ of <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_map_in.htm" 
 <a href="#MGL-GPR:DIFFERENTIAL-EVOLUTION%20CLASS" title="MGL-GPR:DIFFERENTIAL-EVOLUTION CLASS">differential-evolution</a> (:create-individual-fn)</span></span></p>
 Holds a function of one argument, the DE, that
 returns a new individual that needs not be initialized in any way.
-Typically this just calls <a href="http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ar.htm" title="MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"><code>make-array</code></a>.</li>
+Typically this just calls <a href="https://metaspec.dev/f_make-array.html" title="MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"><code>make-array</code></a>.</li>
 </ul>
 
 <p><a id="x-28MGL-GPR-3AMUTATE-FN-20-28MGL-PAX-3AREADER-20MGL-GPR-3ADIFFERENTIAL-EVOLUTION-29-29"></a>
@@ -1110,7 +1110,7 @@ specify <a href="#MGL-GPR:MAP-WEIGHTS-INTO-FN%20%28MGL-PAX:READER%20MGL-GPR:DIFF
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-09T15:53:08Z]</h6>
+<h6>[Generated 2026-12-09T16:52:59Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

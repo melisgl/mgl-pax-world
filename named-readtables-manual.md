@@ -481,33 +481,33 @@ and the API of packages.
 
 [0bd1]: sbcl-manual.md#COMPILE-FILE%20FUNCTION "COMPILE-FILE FUNCTION"
 
-[0f52]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_t.htm#top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[0f52]: https://metaspec.dev/chap-26.html#gl_t.htm#top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[125e]: http://www.lispworks.com/documentation/HyperSpec/Body/m_in_pkg.htm "IN-PACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[125e]: https://metaspec.dev/m_in-package.html "IN-PACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [1625]: #EDITOR-HINTS.NAMED-READTABLES:MERGE-READTABLES-INTO%20FUNCTION "EDITOR-HINTS.NAMED-READTABLES:MERGE-READTABLES-INTO FUNCTION"
 
-[1ee4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_dis.htm "MAKE-DISPATCH-MACRO-CHARACTER (MGL-PAX:CLHS FUNCTION)"
+[1ee4]: https://metaspec.dev/f_make-dispatch-macro-character.html "MAKE-DISPATCH-MACRO-CHARACTER (MGL-PAX:CLHS FUNCTION)"
 
-[27c6]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[27c6]: https://metaspec.dev/chap-26.html#gl_c.htm#compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [371c]: #EDITOR-HINTS.NAMED-READTABLES:READTABLE-ERROR%20CONDITION "EDITOR-HINTS.NAMED-READTABLES:READTABLE-ERROR CONDITION"
 
-[3867]: http://www.lispworks.com/documentation/HyperSpec/Body/f_set_sy.htm "SET-SYNTAX-FROM-CHAR (MGL-PAX:CLHS FUNCTION)"
+[3867]: https://metaspec.dev/f_set-syntax-from-char.html "SET-SYNTAX-FROM-CHAR (MGL-PAX:CLHS FUNCTION)"
 
-[48f1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rdtabl.htm "READTABLE-CASE (MGL-PAX:CLHS FUNCTION)"
+[48f1]: https://metaspec.dev/f_readtable-case.html "READTABLE-CASE (MGL-PAX:CLHS FUNCTION)"
 
 [4e14]: #EDITOR-HINTS.NAMED-READTABLES:@REFERENCE%20MGL-PAX:SECTION "Reference"
 
 [4e61]: #EDITOR-HINTS.NAMED-READTABLES:NAMED-READTABLE-DESIGNATOR%20TYPE "EDITOR-HINTS.NAMED-READTABLES:NAMED-READTABLE-DESIGNATOR TYPE"
 
-[5b1b]: http://www.lispworks.com/documentation/HyperSpec/Body/f_set__1.htm "SET-DISPATCH-MACRO-CHARACTER (MGL-PAX:CLHS FUNCTION)"
+[5b1b]: https://metaspec.dev/f_set-dispatch-macro-character.html "SET-DISPATCH-MACRO-CHARACTER (MGL-PAX:CLHS FUNCTION)"
 
 [6a02]: #EDITOR-HINTS.NAMED-READTABLES:DEFREADTABLE%20MGL-PAX:MACRO "EDITOR-HINTS.NAMED-READTABLES:DEFREADTABLE MGL-PAX:MACRO"
 
 [6b83]: #EDITOR-HINTS.NAMED-READTABLES:@API-IDIOSYNCRASIES%20MGL-PAX:SECTION "Important API idiosyncrasies"
 
-[6d9f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cp_rdt.htm "COPY-READTABLE (MGL-PAX:CLHS FUNCTION)"
+[6d9f]: https://metaspec.dev/f_copy-readtable.html "COPY-READTABLE (MGL-PAX:CLHS FUNCTION)"
 
 [7326]: #EDITOR-HINTS.NAMED-READTABLES:@API-NOTES%20MGL-PAX:SECTION "Notes on the API"
 
@@ -521,19 +521,19 @@ and the API of packages.
 
 [911e]: #EDITOR-HINTS.NAMED-READTABLES:@EXAMPLES%20MGL-PAX:SECTION "Examples"
 
-[9b43]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpkg.htm "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9b43]: https://metaspec.dev/m_defpackage.html "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[9c9c]: http://www.lispworks.com/documentation/HyperSpec/Body/s_eval_w.htm "EVAL-WHEN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9c9c]: https://metaspec.dev/s_eval-when.html "EVAL-WHEN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[a8c1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_set_ma.htm "SET-MACRO-CHARACTER (MGL-PAX:CLHS FUNCTION)"
+[a8c1]: https://metaspec.dev/f_set-macro-character.html "SET-MACRO-CHARACTER (MGL-PAX:CLHS FUNCTION)"
 
 [b13e]: #EDITOR-HINTS.NAMED-READTABLES:@LINKS-AND-SYSTEMS%20MGL-PAX:SECTION "Links and Systems"
 
-[b5ec]: http://www.lispworks.com/documentation/HyperSpec/Body/f_load.htm "LOAD (MGL-PAX:CLHS FUNCTION)"
+[b5ec]: https://metaspec.dev/f_load.html "LOAD (MGL-PAX:CLHS FUNCTION)"
 
-[b79a]: http://www.lispworks.com/documentation/HyperSpec/Body/v_rdtabl.htm "*READTABLE* (MGL-PAX:CLHS VARIABLE)"
+[b79a]: https://metaspec.dev/v_streadtablest.html "*READTABLE* (MGL-PAX:CLHS VARIABLE)"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
 [eab7]: #EDITOR-HINTS.NAMED-READTABLES:READER-MACRO-CONFLICT%20CONDITION "EDITOR-HINTS.NAMED-READTABLES:READER-MACRO-CONFLICT CONDITION"
 

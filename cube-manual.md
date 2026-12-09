@@ -620,7 +620,7 @@ Also see [Lifetime][a810].
 
 [36d6]: #MGL-CUBE:FACET%20STRUCTURE "MGL-CUBE:FACET STRUCTURE"
 
-[38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
+[38a2]: https://metaspec.dev/x_eql.html "EQL (MGL-PAX:CLHS NIL)"
 
 [3912]: #MGL-CUBE:@CUBE-LINKS%20MGL-PAX:SECTION "Links"
 
@@ -630,7 +630,7 @@ Also see [Lifetime][a810].
 
 [65d4]: #MGL-CUBE:FACET-DESCRIPTION%20%28MGL-PAX:STRUCTURE-ACCESSOR%20MGL-CUBE:FACET%29 "MGL-CUBE:FACET-DESCRIPTION (MGL-PAX:STRUCTURE-ACCESSOR MGL-CUBE:FACET)"
 
-[6832]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defmet.htm "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[6832]: https://metaspec.dev/m_defmethod.html "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [696b]: #MGL-CUBE:FACET-UP-TO-DATE-P*%20GENERIC-FUNCTION "MGL-CUBE:FACET-UP-TO-DATE-P* GENERIC-FUNCTION"
 

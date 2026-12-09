@@ -789,33 +789,33 @@ to be circular. The rules for loading are as follows.
 
 [021a]: dref-manual.md#%22dref%22%20ASDF%2FSYSTEM:SYSTEM "\"dref\" ASDF/SYSTEM:SYSTEM"
 
-[03c7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm "FUNCALL (MGL-PAX:CLHS FUNCTION)"
+[03c7]: https://metaspec.dev/f_funcall.html "FUNCALL (MGL-PAX:CLHS FUNCTION)"
 
-[05c1]: http://www.lispworks.com/documentation/HyperSpec/Body/d_ftype.htm "FTYPE (MGL-PAX:CLHS DECLARATION)"
+[05c1]: https://metaspec.dev/d_ftype.html "FTYPE (MGL-PAX:CLHS DECLARATION)"
 
 [0724]: #AUTOLOAD:SYSTEM-AUTO-LOADDEFS%20%28MGL-PAX:READER%20AUTOLOAD:AUTOLOAD-SYSTEM%29 "AUTOLOAD:SYSTEM-AUTO-LOADDEFS (MGL-PAX:READER AUTOLOAD:AUTOLOAD-SYSTEM)"
 
-[0c4f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_export.htm "EXPORT (MGL-PAX:CLHS FUNCTION)"
+[0c4f]: https://metaspec.dev/f_export.html "EXPORT (MGL-PAX:CLHS FUNCTION)"
 
 [0c5c]: #AUTOLOAD:@ASDF-INTEGRATION%20MGL-PAX:SECTION "ASDF Integration"
 
-[119e]: http://www.lispworks.com/documentation/HyperSpec/Body/t_fn.htm "FUNCTION (MGL-PAX:CLHS CLASS)"
+[119e]: https://metaspec.dev/t_function.html "FUNCTION (MGL-PAX:CLHS CLASS)"
 
-[1466]: http://www.lispworks.com/documentation/HyperSpec/Body/f_init_i.htm "INITIALIZE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[1466]: https://metaspec.dev/f_initialize-instance.html "INITIALIZE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
-[1d5a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_pkg.htm "PACKAGE (MGL-PAX:CLHS CLASS)"
+[1d5a]: https://metaspec.dev/t_package.html "PACKAGE (MGL-PAX:CLHS CLASS)"
 
-[1f37]: http://www.lispworks.com/documentation/HyperSpec/Body/t_class.htm "CLASS (MGL-PAX:CLHS CLASS)"
+[1f37]: https://metaspec.dev/t_class.html "CLASS (MGL-PAX:CLHS CLASS)"
 
-[2264]: http://www.lispworks.com/documentation/HyperSpec/Body/f_use_pk.htm "USE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[2264]: https://metaspec.dev/f_use-package.html "USE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
 [2415]: pax-manual.md "PAX Manual"
 
-[27c6]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[27c6]: https://metaspec.dev/chap-26.html#gl_c.htm#compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [38fe]: #AUTOLOAD:@CLASSES%20MGL-PAX:SECTION "Classes"
 
-[39df]: http://www.lispworks.com/documentation/HyperSpec/Body/m_w_std_.htm "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[39df]: https://metaspec.dev/m_with-standard-io-syntax.html "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3cff]: #AUTOLOAD:DEFVAR%2FAUTO%20MGL-PAX:MACRO "AUTOLOAD:DEFVAR/AUTO MGL-PAX:MACRO"
 
@@ -823,7 +823,7 @@ to be circular. The rules for loading are as follows.
 
 [42c5]: #AUTOLOAD:LOADDEF-CLASS-P%20FUNCTION "AUTOLOAD:LOADDEF-CLASS-P FUNCTION"
 
-[4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[4336]: https://metaspec.dev/chap-3.html#sec_3_4_1 "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [451b]: #AUTOLOAD:CHECK-LOADDEFS%20FUNCTION "AUTOLOAD:CHECK-LOADDEFS FUNCTION"
 
@@ -833,17 +833,17 @@ to be circular. The rules for loading are as follows.
 
 [4bb8]: pax-manual.md#%22mgl-pax%2Fdocument%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax/document\" ASDF/SYSTEM:SYSTEM"
 
-[51fe]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_c.htm "FIND-CLASS (MGL-PAX:CLHS FUNCTION)"
+[51fe]: https://metaspec.dev/f_find-class.html "FIND-CLASS (MGL-PAX:CLHS FUNCTION)"
 
-[53ee]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compiled_file "\"compiled file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[53ee]: https://metaspec.dev/chap-26.html#gl_c.htm#compiled_file "\"compiled file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [5968]: #%22autoload%22%20ASDF%2FSYSTEM:SYSTEM "\"autoload\" ASDF/SYSTEM:SYSTEM"
 
-[609c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fmakun.htm "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
+[609c]: https://metaspec.dev/f_fmakunbound.html "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
 
 [643f]: #AUTOLOAD:@PACKAGES%20MGL-PAX:SECTION "Packages"
 
-[6547]: http://www.lispworks.com/documentation/HyperSpec/Body/f_open.htm "OPEN (MGL-PAX:CLHS FUNCTION)"
+[6547]: https://metaspec.dev/f_open.html "OPEN (MGL-PAX:CLHS FUNCTION)"
 
 [6caf]: autoload-manual.md "Autoload Manual"
 
@@ -853,23 +853,23 @@ to be circular. The rules for loading are as follows.
 
 [718a]: named-readtables-manual.md#%22named-readtables%22%20ASDF%2FSYSTEM:SYSTEM "\"named-readtables\" ASDF/SYSTEM:SYSTEM"
 
-[7334]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpar.htm "DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[7334]: https://metaspec.dev/m_defparameter.html "DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [7da0]: #AUTOLOAD:AUTOLOAD%20MGL-PAX:MACRO "AUTOLOAD:AUTOLOAD MGL-PAX:MACRO"
 
-[8aca]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_rda.htm "*PRINT-READABLY* (MGL-PAX:CLHS VARIABLE)"
+[8aca]: https://metaspec.dev/v_stprint-readablyst.html "*PRINT-READABLY* (MGL-PAX:CLHS VARIABLE)"
 
 [8c12]: #AUTOLOAD:LOADDEF-FUNCTION-P%20FUNCTION "AUTOLOAD:LOADDEF-FUNCTION-P FUNCTION"
 
-[8f46]: http://www.lispworks.com/documentation/HyperSpec/Body/f_import.htm "IMPORT (MGL-PAX:CLHS FUNCTION)"
+[8f46]: https://metaspec.dev/f_import.html "IMPORT (MGL-PAX:CLHS FUNCTION)"
 
-[9514]: http://www.lispworks.com/documentation/HyperSpec/Body/d_inline.htm "NOTINLINE (MGL-PAX:CLHS DECLARATION)"
+[9514]: https://metaspec.dev/d_inline.html "NOTINLINE (MGL-PAX:CLHS DECLARATION)"
 
 [9776]: #AUTOLOAD:LOADDEF-PACKAGE-P%20FUNCTION "AUTOLOAD:LOADDEF-PACKAGE-P FUNCTION"
 
 [9b08]: #AUTOLOAD:SYSTEM-AUTO-DEPENDS-ON%20%28MGL-PAX:READER%20AUTOLOAD:AUTOLOAD-SYSTEM%29 "AUTOLOAD:SYSTEM-AUTO-DEPENDS-ON (MGL-PAX:READER AUTOLOAD:AUTOLOAD-SYSTEM)"
 
-[9b43]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpkg.htm "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9b43]: https://metaspec.dev/m_defpackage.html "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [9d6b]: #AUTOLOAD:AUTOLOAD-CLASS%20MGL-PAX:MACRO "AUTOLOAD:AUTOLOAD-CLASS MGL-PAX:MACRO"
 
@@ -883,31 +883,31 @@ to be circular. The rules for loading are as follows.
 
 [af1d]: #AUTOLOAD:@AUTODEF%20MGL-PAX:GLOSSARY-TERM "autodef"
 
-[b4f0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_intern.htm "INTERN (MGL-PAX:CLHS FUNCTION)"
+[b4f0]: https://metaspec.dev/f_intern.html "INTERN (MGL-PAX:CLHS FUNCTION)"
 
-[b5ec]: http://www.lispworks.com/documentation/HyperSpec/Body/f_load.htm "LOAD (MGL-PAX:CLHS FUNCTION)"
+[b5ec]: https://metaspec.dev/f_load.html "LOAD (MGL-PAX:CLHS FUNCTION)"
 
 [c1d4]: #AUTOLOAD:@AUTOMATIC-LOADDEFS%20MGL-PAX:SECTION "Automatically Generating Loaddefs"
 
-[c77f]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_cl.htm "STANDARD-CLASS (MGL-PAX:CLHS CLASS)"
+[c77f]: https://metaspec.dev/t_standard-class.html "STANDARD-CLASS (MGL-PAX:CLHS CLASS)"
 
 [cd2d]: #AUTOLOAD:AUTOLOAD-SYSTEM%20CLASS "AUTOLOAD:AUTOLOAD-SYSTEM CLASS"
 
-[d0c4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_shadow.htm "SHADOW (MGL-PAX:CLHS FUNCTION)"
+[d0c4]: https://metaspec.dev/f_shadow.html "SHADOW (MGL-PAX:CLHS FUNCTION)"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
 [d60b]: #AUTOLOAD:@LINKS-AND-SYSTEMS%20MGL-PAX:SECTION "Links and Systems"
 
 [d78c]: https://slime.common-lisp.dev/doc/html/slime_002dautodoc_002dmode.html#slime_002dautodoc_002dmode "SLIME autodoc"
 
-[d811]: http://www.lispworks.com/documentation/HyperSpec/Body/f_apply.htm "APPLY (MGL-PAX:CLHS FUNCTION)"
+[d811]: https://metaspec.dev/f_apply.html "APPLY (MGL-PAX:CLHS FUNCTION)"
 
 [da95]: #AUTOLOAD:AUTOLOAD-WARNING%20CONDITION "AUTOLOAD:AUTOLOAD-WARNING CONDITION"
 
 [dd7e]: #AUTOLOAD:EXTRACT-LOADDEFS%20FUNCTION "AUTOLOAD:EXTRACT-LOADDEFS FUNCTION"
 
-[dddd]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ins.htm "MAKE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[dddd]: https://metaspec.dev/f_make-instance.html "MAKE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [ddfa]: #AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX:SECTION "Loading Systems"
 
@@ -917,32 +917,32 @@ to be circular. The rules for loading are as follows.
 
 [e7bf]: sbcl-manual.md#WITH-COMPILATION-UNIT%20MGL-PAX:MACRO "WITH-COMPILATION-UNIT MGL-PAX:MACRO"
 
-[e8f2]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#source_file "\"source file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[e8f2]: https://metaspec.dev/chap-26.html#gl_s.htm#source_file "\"source file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [e90c]: #AUTOLOAD:RECORD-LOADDEFS%20FUNCTION "AUTOLOAD:RECORD-LOADDEFS FUNCTION"
 
-[ea6a]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#condition_handler "\"condition handler\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[ea6a]: https://metaspec.dev/chap-26.html#gl_c.htm#condition_handler "\"condition handler\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[ead6]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defcla.htm "DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[ead6]: https://metaspec.dev/m_defclass.html "DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[ebea]: http://www.lispworks.com/documentation/HyperSpec/Body/m_declai.htm "DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[ebea]: https://metaspec.dev/m_declaim.html "DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [ee20]: #AUTOLOAD:DEFCLASS%2FAUTO%20MGL-PAX:MACRO "AUTOLOAD:DEFCLASS/AUTO MGL-PAX:MACRO"
 
-[eea4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fdefin.htm "FDEFINITION (MGL-PAX:CLHS FUNCTION)"
+[eea4]: https://metaspec.dev/f_fdefinition.html "FDEFINITION (MGL-PAX:CLHS FUNCTION)"
 
 [f155]: pax-manual.md#%22mgl-pax%2Fnavigate%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax/navigate\" ASDF/SYSTEM:SYSTEM"
 
 [f43d]: #AUTOLOAD:@CONDITIONS%20MGL-PAX:SECTION "Conditions"
 
-[f472]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f472]: https://metaspec.dev/m_defun.html "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [f490]: #AUTOLOAD:@VARIABLES%20MGL-PAX:SECTION "Variables"
 
-[f5d0]: http://www.lispworks.com/documentation/HyperSpec/Body/s_quote.htm "QUOTE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f5d0]: https://metaspec.dev/s_quote.html "QUOTE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [fa90]: #AUTOLOAD:@BASICS%20MGL-PAX:SECTION "Basics"
 
-[fc62]: http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_wa.htm "SIMPLE-WARNING (MGL-PAX:CLHS CONDITION)"
+[fc62]: https://metaspec.dev/t_simple-warning.html "SIMPLE-WARNING (MGL-PAX:CLHS CONDITION)"
 
 [fd18]: #AUTOLOAD:LOADDEF-VARIABLE-P%20FUNCTION "AUTOLOAD:LOADDEF-VARIABLE-P FUNCTION"

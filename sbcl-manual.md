@@ -697,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.187-1389ed8`, generated *2026-12-09 15:52:09*. See
+The output is for SBCL version `2.6.11.192-3dbaea9`, generated *2026-12-09 16:51:29*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -20355,13 +20355,13 @@ learn about Common Lisp, some books stand out:
     2 (Chapters 5 and 6) are freely available at
     <http://mop.lisp.se/www.alu.org/mop/>.
 
-[006c]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defi_4.htm "DEFINE-METHOD-COMBINATION (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[006c]: https://metaspec.dev/m_define-method-combination.html "DEFINE-METHOD-COMBINATION (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[00a0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_slt_mi.htm "SLOT-MISSING (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[00a0]: https://metaspec.dev/f_slot-missing.html "SLOT-MISSING (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [0106]: #SB-MANUAL:@SB-SIMD-REINTERPRET-CASTS%20MGL-PAX:SECTION "Reinterpret Casts"
 
-[0160]: http://www.lispworks.com/documentation/HyperSpec/Body/s_setq.htm "SETQ (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[0160]: https://metaspec.dev/s_setq.html "SETQ (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [01ad]: #SB-THREAD:TRY-SEMAPHORE%20FUNCTION "SB-THREAD:TRY-SEMAPHORE FUNCTION"
 
@@ -20373,29 +20373,29 @@ learn about Common Lisp, some books stand out:
 
 [029c]: #SB-MANUAL:@EXTENDED-PACKAGE-PREFIX-SYNTAX%20MGL-PAX:SECTION "Extended Package Prefix Syntax"
 
-[02ad]: http://www.lispworks.com/documentation/HyperSpec/Body/s_if.htm "IF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[02ad]: https://metaspec.dev/s_if.html "IF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [0357]: #SB-GRAY:FUNDAMENTAL-CHARACTER-STREAM%20CLASS "SB-GRAY:FUNDAMENTAL-CHARACTER-STREAM CLASS"
 
-[0376]: http://www.lispworks.com/documentation/HyperSpec/Body/a_member.htm "MEMBER (MGL-PAX:CLHS NIL)"
+[0376]: https://metaspec.dev/x_member.html "MEMBER (MGL-PAX:CLHS NIL)"
 
 [037a]: #SB-MANUAL:@THREAD-OBJECTS%20MGL-PAX:SECTION "Thread Objects"
 
-[03c7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_funcal.htm "FUNCALL (MGL-PAX:CLHS FUNCTION)"
+[03c7]: https://metaspec.dev/f_funcall.html "FUNCALL (MGL-PAX:CLHS FUNCTION)"
 
 [03f5]: #SB-UNICODE:UNICODE%3D%20FUNCTION "SB-UNICODE:UNICODE= FUNCTION"
 
-[03fa]: http://www.lispworks.com/documentation/HyperSpec/Body/f_class_.htm "CLASS-NAME (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[03fa]: https://metaspec.dev/f_class-name.html "CLASS-NAME (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
-[0430]: http://www.lispworks.com/documentation/HyperSpec/Body/f_logand.htm "LOGIOR (MGL-PAX:CLHS FUNCTION)"
+[0430]: https://metaspec.dev/f_logand.html "LOGIOR (MGL-PAX:CLHS FUNCTION)"
 
-[045f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_merge.htm "MERGE (MGL-PAX:CLHS FUNCTION)"
+[045f]: https://metaspec.dev/f_merge.html "MERGE (MGL-PAX:CLHS FUNCTION)"
 
-[04ab]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pos_p.htm "POSITION (MGL-PAX:CLHS FUNCTION)"
+[04ab]: https://metaspec.dev/f_position.html "POSITION (MGL-PAX:CLHS FUNCTION)"
 
-[0525]: http://www.lispworks.com/documentation/HyperSpec/Body/f_no_app.htm "NO-APPLICABLE-METHOD (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[0525]: https://metaspec.dev/f_no-applicable-method.html "NO-APPLICABLE-METHOD (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
-[05c1]: http://www.lispworks.com/documentation/HyperSpec/Body/d_ftype.htm "FTYPE (MGL-PAX:CLHS DECLARATION)"
+[05c1]: https://metaspec.dev/d_ftype.html "FTYPE (MGL-PAX:CLHS DECLARATION)"
 
 [0638]: #SB-MANUAL:@FINDING-PARTS-OF-SBCL%20MGL-PAX:SECTION "Finding Parts of SBCL"
 
@@ -20407,53 +20407,53 @@ learn about Common Lisp, some books stand out:
 
 [07b6]: #SB-MANUAL:@EDITOR-INTEGRATION%20MGL-PAX:SECTION "Editor Integration"
 
-[0895]: http://www.lispworks.com/documentation/HyperSpec/Body/f_typep.htm "TYPEP (MGL-PAX:CLHS FUNCTION)"
+[0895]: https://metaspec.dev/f_typep.html "TYPEP (MGL-PAX:CLHS FUNCTION)"
 
 [08b9]: #SB-EXT:*DEFAULT-C-STRING-EXTERNAL-FORMAT*%20VARIABLE "SB-EXT:*DEFAULT-C-STRING-EXTERNAL-FORMAT* VARIABLE"
 
 [08cf]: #SB-EXT:ENABLE-PACKAGE-LOCKS%20DECLARATION "SB-EXT:ENABLE-PACKAGE-LOCKS DECLARATION"
 
-[0901]: http://www.lispworks.com/documentation/HyperSpec/Body/d_dynami.htm "DYNAMIC-EXTENT (MGL-PAX:CLHS DECLARATION)"
+[0901]: https://metaspec.dev/d_dynamic-extent.html "DYNAMIC-EXTENT (MGL-PAX:CLHS DECLARATION)"
 
 [090f]: #SB-MANUAL:@THREADING%2FERROR-CONDITIONS%20MGL-PAX:SECTION "Threading Error Conditions"
 
-[091c]: http://www.lispworks.com/documentation/HyperSpec/Body/s_flet_.htm "FLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[091c]: https://metaspec.dev/s_flet.html "FLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[0961]: http://www.lispworks.com/documentation/HyperSpec/Body/v_cmp_pr.htm "*COMPILE-VERBOSE* (MGL-PAX:CLHS VARIABLE)"
+[0961]: https://metaspec.dev/v_stcompile-printst.html "*COMPILE-VERBOSE* (MGL-PAX:CLHS VARIABLE)"
 
 [09ac]: #SB-EXT:ATOMIC-DECF%20MGL-PAX:MACRO "SB-EXT:ATOMIC-DECF MGL-PAX:MACRO"
 
-[0a49]: http://www.lispworks.com/documentation/HyperSpec/Body/a_ch.htm "CHARACTER (MGL-PAX:CLHS NIL)"
+[0a49]: https://metaspec.dev/x_character.html "CHARACTER (MGL-PAX:CLHS NIL)"
 
 [0a63]: #SB-CONCURRENCY:FRLOCK-READ-BEGIN%20FUNCTION "SB-CONCURRENCY:FRLOCK-READ-BEGIN FUNCTION"
 
 [0a70]: #SB-POSIX:DIRENT%20DREF:FOREIGN-TYPE "SB-POSIX:DIRENT DREF:FOREIGN-TYPE"
 
-[0a7c]: http://www.lispworks.com/documentation/HyperSpec/Body/a_atom.htm "ATOM (MGL-PAX:CLHS NIL)"
+[0a7c]: https://metaspec.dev/x_atom.html "ATOM (MGL-PAX:CLHS NIL)"
 
 [0b58]: #SB-EXT:PACKAGE-LOCKED-ERROR-SYMBOL%20FUNCTION "SB-EXT:PACKAGE-LOCKED-ERROR-SYMBOL FUNCTION"
 
-[0b69]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cmp_fi.htm "COMPILE-FILE (MGL-PAX:CLHS FUNCTION)"
+[0b69]: https://metaspec.dev/f_compile-file.html "COMPILE-FILE (MGL-PAX:CLHS FUNCTION)"
 
 [0baf]: #SB-MANUAL:@FANCY-DOCUMENTATION-WITH-PAX%20MGL-PAX:SECTION "Fancy Documentation with PAX"
 
 [0bd1]: #COMPILE-FILE%20FUNCTION "COMPILE-FILE FUNCTION"
 
-[0bd4]: http://www.lispworks.com/documentation/HyperSpec/Body/d_specia.htm "SPECIAL (MGL-PAX:CLHS DECLARATION)"
+[0bd4]: https://metaspec.dev/d_special.html "SPECIAL (MGL-PAX:CLHS DECLARATION)"
 
-[0c4f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_export.htm "EXPORT (MGL-PAX:CLHS FUNCTION)"
+[0c4f]: https://metaspec.dev/f_export.html "EXPORT (MGL-PAX:CLHS FUNCTION)"
 
-[0c83]: http://www.lispworks.com/documentation/HyperSpec/Body/a_pl.htm "+ (MGL-PAX:CLHS NIL)"
+[0c83]: https://metaspec.dev/x_pl.html "+ (MGL-PAX:CLHS NIL)"
 
-[0cc3]: http://www.lispworks.com/documentation/HyperSpec/Body/s_progn.htm "PROGN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[0cc3]: https://metaspec.dev/s_progn.html "PROGN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[0d02]: http://www.lispworks.com/documentation/HyperSpec/Body/f_close.htm "CLOSE (MGL-PAX:CLHS FUNCTION)"
+[0d02]: https://metaspec.dev/f_close.html "CLOSE (MGL-PAX:CLHS FUNCTION)"
 
 [0d14]: #SB-MANUAL:@EFFICIENCY-NOTES%20MGL-PAX:SECTION "Efficiency Notes"
 
-[0d57]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"
+[0d57]: https://metaspec.dev/t_short-float.html "DOUBLE-FLOAT (MGL-PAX:CLHS TYPE)"
 
-[0d6e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eval.htm "EVAL (MGL-PAX:CLHS FUNCTION)"
+[0d6e]: https://metaspec.dev/f_eval.html "EVAL (MGL-PAX:CLHS FUNCTION)"
 
 [0da4]: #SB-MANUAL:@SB-ROTATE-BYTE%20MGL-PAX:SECTION "sb-rotate-byte"
 
@@ -20483,27 +20483,27 @@ learn about Common Lisp, some books stand out:
 
 [0fc0]: #SB-SEQUENCE:MAP%20GENERIC-FUNCTION "SB-SEQUENCE:MAP GENERIC-FUNCTION"
 
-[1013]: http://www.lispworks.com/documentation/HyperSpec/Body/f_not.htm "NOT (MGL-PAX:CLHS FUNCTION)"
+[1013]: https://metaspec.dev/f_not.html "NOT (MGL-PAX:CLHS FUNCTION)"
 
 [1016]: #SB-MANUAL:@INITIALIZATION-FILES%20MGL-PAX:SECTION "Initialization Files"
 
-[10c2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_provid.htm "PROVIDE (MGL-PAX:CLHS FUNCTION)"
+[10c2]: https://metaspec.dev/f_provide.html "PROVIDE (MGL-PAX:CLHS FUNCTION)"
 
-[10c3]: http://www.lispworks.com/documentation/HyperSpec/Body/m_tracec.htm "TRACE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[10c3]: https://metaspec.dev/m_trace.html "TRACE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[10e5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cmpd_f.htm "COMPILED-FUNCTION-P (MGL-PAX:CLHS FUNCTION)"
+[10e5]: https://metaspec.dev/f_compiled-function-p.html "COMPILED-FUNCTION-P (MGL-PAX:CLHS FUNCTION)"
 
-[10ff]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*DEBUG-IO* (MGL-PAX:CLHS VARIABLE)"
+[10ff]: https://metaspec.dev/v_stdebug-iost.html "*DEBUG-IO* (MGL-PAX:CLHS VARIABLE)"
 
 [1143]: #SB-MANUAL:@BLOCK-COMPILATION%20MGL-PAX:SECTION "Block Compilation"
 
 [1159]: #SB-SEQUENCE:DOSEQUENCE%20MGL-PAX:MACRO "SB-SEQUENCE:DOSEQUENCE MGL-PAX:MACRO"
 
-[116c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stm_el.htm "STREAM-ELEMENT-TYPE (MGL-PAX:CLHS FUNCTION)"
+[116c]: https://metaspec.dev/f_stream-element-type.html "STREAM-ELEMENT-TYPE (MGL-PAX:CLHS FUNCTION)"
 
-[119e]: http://www.lispworks.com/documentation/HyperSpec/Body/t_fn.htm "FUNCTION (MGL-PAX:CLHS CLASS)"
+[119e]: https://metaspec.dev/t_function.html "FUNCTION (MGL-PAX:CLHS CLASS)"
 
-[11a4]: http://www.lispworks.com/documentation/HyperSpec/Body/a_bit.htm "BIT (MGL-PAX:CLHS NIL)"
+[11a4]: https://metaspec.dev/x_bit.html "BIT (MGL-PAX:CLHS NIL)"
 
 [11bf]: #SB-MANUAL:@NAME-SERVICE%20MGL-PAX:SECTION "Name Service"
 
@@ -20517,15 +20517,15 @@ learn about Common Lisp, some books stand out:
 
 [1294]: #SB-MANUAL:@COMMAND-LINE-OPTIONS%20MGL-PAX:SECTION "Command-line Options"
 
-[1296]: http://www.lispworks.com/documentation/HyperSpec/Body/f_in_stm.htm "OUTPUT-STREAM-P (MGL-PAX:CLHS FUNCTION)"
+[1296]: https://metaspec.dev/f_input-stream-p.html "OUTPUT-STREAM-P (MGL-PAX:CLHS FUNCTION)"
 
 [1298]: #SB-MANUAL:@VARIABLE-VALUE-AVAILABILITY%20MGL-PAX:SECTION "Variable Value Availability"
 
 [12a0]: #SB-EXT:*EFFICIENCY-NOTE-COST-THRESHOLD*%20VARIABLE "SB-EXT:*EFFICIENCY-NOTE-COST-THRESHOLD* VARIABLE"
 
-[12a8]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cons.htm "CONS (MGL-PAX:CLHS FUNCTION)"
+[12a8]: https://metaspec.dev/f_cons.html "CONS (MGL-PAX:CLHS FUNCTION)"
 
-[12f8]: http://www.lispworks.com/documentation/HyperSpec/Body/f_disass.htm "DISASSEMBLE (MGL-PAX:CLHS FUNCTION)"
+[12f8]: https://metaspec.dev/f_disassemble.html "DISASSEMBLE (MGL-PAX:CLHS FUNCTION)"
 
 [1341]: #SB-BSD-SOCKETS:HOST-ENT%20CLASS "SB-BSD-SOCKETS:HOST-ENT CLASS"
 
@@ -20533,23 +20533,23 @@ learn about Common Lisp, some books stand out:
 
 [136f]: #SB-MANUAL:@BREAKING-UNICODE-STRINGS%20MGL-PAX:SECTION "Breaking Unicode Strings"
 
-[1383]: http://www.lispworks.com/documentation/HyperSpec/Body/s_flet_.htm "MACROLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[1383]: https://metaspec.dev/s_flet.html "MACROLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[13dd]: http://www.lispworks.com/documentation/HyperSpec/Body/f_finish.htm "CLEAR-OUTPUT (MGL-PAX:CLHS FUNCTION)"
+[13dd]: https://metaspec.dev/f_finish-output.html "CLEAR-OUTPUT (MGL-PAX:CLHS FUNCTION)"
 
-[14cb]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defmac.htm "DEFMACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[14cb]: https://metaspec.dev/m_defmacro.html "DEFMACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [14f5]: #SB-MANUAL:@TYPE-STYLE-RECOMMENDATIONS%20MGL-PAX:SECTION "Type Style Recommendations"
 
-[1574]: http://www.lispworks.com/documentation/HyperSpec/Body/s_declar.htm "DECLARE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[1574]: https://metaspec.dev/a_declare.html "DECLARE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[15fa]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "SHORT-FLOAT (MGL-PAX:CLHS TYPE)"
+[15fa]: https://metaspec.dev/t_short-float.html "SHORT-FLOAT (MGL-PAX:CLHS TYPE)"
 
 [15fc]: #SB-MANUAL:@PACKAGE-LOCKS-IN-COMPILED-CODE%20MGL-PAX:SECTION "Package Locks in Compiled Code"
 
 [162d]: #SB-EXT:EARLY-DEPRECATION-WARNING%20CONDITION "SB-EXT:EARLY-DEPRECATION-WARNING CONDITION"
 
-[1665]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_stg.htm "WRITE-STRING (MGL-PAX:CLHS FUNCTION)"
+[1665]: https://metaspec.dev/f_write-string.html "WRITE-STRING (MGL-PAX:CLHS FUNCTION)"
 
 [16f8]: #SB-EXT:PACKAGE-LOCKED-ERROR%20CONDITION "SB-EXT:PACKAGE-LOCKED-ERROR CONDITION"
 
@@ -20559,7 +20559,7 @@ learn about Common Lisp, some books stand out:
 
 [1857]: #SB-MANUAL:@COMPILER-ERRORS%20MGL-PAX:SECTION "Compiler Errors"
 
-[1867]: http://www.lispworks.com/documentation/HyperSpec/Body/r_contin.htm "CONTINUE (MGL-PAX:CLHS RESTART)"
+[1867]: https://metaspec.dev/r_continue.html "CONTINUE (MGL-PAX:CLHS RESTART)"
 
 [186e]: #SB-MANUAL:@BACKTRACES%20MGL-PAX:SECTION "Backtraces"
 
@@ -20567,19 +20567,19 @@ learn about Common Lisp, some books stand out:
 
 [1a1b]: #SB-MANUAL:@MODULAR-ARITHMETIC%20MGL-PAX:SECTION "Modular Arithmetic"
 
-[1aa3]: http://www.lispworks.com/documentation/HyperSpec/Body/f_nth.htm "NTH (MGL-PAX:CLHS FUNCTION)"
+[1aa3]: https://metaspec.dev/f_nth.html "NTH (MGL-PAX:CLHS FUNCTION)"
 
 [1b5c]: #SB-MANUAL:@UNIX-SUPPORT%20MGL-PAX:SECTION "Unix Support"
 
-[1bfd]: http://www.lispworks.com/documentation/HyperSpec/Body/m_dolist.htm "DOLIST (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[1bfd]: https://metaspec.dev/m_dolist.html "DOLIST (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[1cdc]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debugg.htm "*DEBUGGER-HOOK* (MGL-PAX:CLHS VARIABLE)"
+[1cdc]: https://metaspec.dev/v_stdebugger-hookst.html "*DEBUGGER-HOOK* (MGL-PAX:CLHS VARIABLE)"
 
-[1d5a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_pkg.htm "PACKAGE (MGL-PAX:CLHS CLASS)"
+[1d5a]: https://metaspec.dev/t_package.html "PACKAGE (MGL-PAX:CLHS CLASS)"
 
 [1d60]: #SB-THREAD:ABORT-THREAD%20FUNCTION "SB-THREAD:ABORT-THREAD FUNCTION"
 
-[1db9]: http://www.lispworks.com/documentation/HyperSpec/Body/f_firstc.htm "FIRST (MGL-PAX:CLHS FUNCTION)"
+[1db9]: https://metaspec.dev/f_first.html "FIRST (MGL-PAX:CLHS FUNCTION)"
 
 [1dd7]: #SB-CONCURRENCY:OPEN-GATE%20FUNCTION "SB-CONCURRENCY:OPEN-GATE FUNCTION"
 
@@ -20589,29 +20589,29 @@ learn about Common Lisp, some books stand out:
 
 [1efa]: #SB-CONCURRENCY:DEQUEUE%20FUNCTION "SB-CONCURRENCY:DEQUEUE FUNCTION"
 
-[1f10]: http://www.lispworks.com/documentation/HyperSpec/Body/t_built_.htm "BUILT-IN-CLASS (MGL-PAX:CLHS CLASS)"
+[1f10]: https://metaspec.dev/t_built-in-class.html "BUILT-IN-CLASS (MGL-PAX:CLHS CLASS)"
 
-[1f1d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_random.htm "RANDOM (MGL-PAX:CLHS FUNCTION)"
+[1f1d]: https://metaspec.dev/f_random.html "RANDOM (MGL-PAX:CLHS FUNCTION)"
 
-[1f37]: http://www.lispworks.com/documentation/HyperSpec/Body/t_class.htm "CLASS (MGL-PAX:CLHS CLASS)"
+[1f37]: https://metaspec.dev/t_class.html "CLASS (MGL-PAX:CLHS CLASS)"
 
 [1f38]: #SB-THREAD:MAKE-THREAD%20FUNCTION "SB-THREAD:MAKE-THREAD FUNCTION"
 
 [1f5b]: #SB-MANUAL:@SB-SIMD-COMPARISONS%20MGL-PAX:SECTION "Comparisons"
 
-[1f99]: http://www.lispworks.com/documentation/HyperSpec/Body/t_array.htm "ARRAY (MGL-PAX:CLHS CLASS)"
+[1f99]: https://metaspec.dev/t_array.html "ARRAY (MGL-PAX:CLHS CLASS)"
 
 [1fcc]: #SB-MANUAL:@HOME-DIRECTORY-SPECIFIERS%20MGL-PAX:SECTION "Home Directory Specifiers"
 
 [1fee]: #FLOAT%20DREF:FOREIGN-TYPE "FLOAT DREF:FOREIGN-TYPE"
 
-[2038]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stu_ob.htm "STRUCTURE-OBJECT (MGL-PAX:CLHS CLASS)"
+[2038]: https://metaspec.dev/t_structure-object.html "STRUCTURE-OBJECT (MGL-PAX:CLHS CLASS)"
 
 [2050]: #SB-MANUAL:@ASYNCHRONOUS-TIMEOUTS%20MGL-PAX:SECTION "Asynchronous Timeouts"
 
-[2053]: http://www.lispworks.com/documentation/HyperSpec/Body/f_row_ma.htm "ROW-MAJOR-AREF (MGL-PAX:CLHS FUNCTION)"
+[2053]: https://metaspec.dev/f_row-major-aref.html "ROW-MAJOR-AREF (MGL-PAX:CLHS FUNCTION)"
 
-[2056]: http://www.lispworks.com/documentation/HyperSpec/Body/e_style_.htm "STYLE-WARNING (MGL-PAX:CLHS CONDITION)"
+[2056]: https://metaspec.dev/t_style-warning.html "STYLE-WARNING (MGL-PAX:CLHS CONDITION)"
 
 [2090]: #SB-MANUAL:@LOCAL-DOMAIN-SOCKETS%20MGL-PAX:SECTION "Local Domain Sockets"
 
@@ -20619,7 +20619,7 @@ learn about Common Lisp, some books stand out:
 
 [213e]: #SB-ALIEN:ALIEN-SAP%20FUNCTION "SB-ALIEN:ALIEN-SAP FUNCTION"
 
-[215b]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_lev.htm "*PRINT-LEVEL* (MGL-PAX:CLHS VARIABLE)"
+[215b]: https://metaspec.dev/v_stprint-levelst.html "*PRINT-LEVEL* (MGL-PAX:CLHS VARIABLE)"
 
 [21be]: #SB-EXT:*DEBUG-PRINT-VARIABLE-ALIST*%20VARIABLE "SB-EXT:*DEBUG-PRINT-VARIABLE-ALIST* VARIABLE"
 
@@ -20627,11 +20627,11 @@ learn about Common Lisp, some books stand out:
 
 [2205]: #SB-GRAY:STREAM-LINE-COLUMN%20GENERIC-FUNCTION "SB-GRAY:STREAM-LINE-COLUMN GENERIC-FUNCTION"
 
-[2243]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*TRACE-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
+[2243]: https://metaspec.dev/v_stdebug-iost.html "*TRACE-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
-[2264]: http://www.lispworks.com/documentation/HyperSpec/Body/f_use_pk.htm "USE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[2264]: https://metaspec.dev/f_use-package.html "USE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
-[229c]: http://www.lispworks.com/documentation/HyperSpec/Body/a_cons.htm "CONS (MGL-PAX:CLHS NIL)"
+[229c]: https://metaspec.dev/x_cons.html "CONS (MGL-PAX:CLHS NIL)"
 
 [22a1]: #SB-MANUAL:@DEBUGGING-TAIL-CALLS%20MGL-PAX:SECTION "Debugging Tail Calls"
 
@@ -20663,7 +20663,7 @@ learn about Common Lisp, some books stand out:
 
 [2877]: #SB-ACLREPL:*PROMPT*%20VARIABLE "SB-ACLREPL:*PROMPT* VARIABLE"
 
-[28e7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ensure.htm "ENSURE-GENERIC-FUNCTION (MGL-PAX:CLHS FUNCTION)"
+[28e7]: https://metaspec.dev/f_ensure-generic-function.html "ENSURE-GENERIC-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 
 [292d]: #SB-MANUAL:@HISTORICAL-INTERFACES%20MGL-PAX:SECTION "Historical Interfaces"
 
@@ -20677,17 +20677,17 @@ learn about Common Lisp, some books stand out:
 
 [2b10]: #SB-MANUAL:@SPECIAL-VARIABLES-IN-THREADS%20MGL-PAX:SECTION "Special Variables in Threads"
 
-[2b4d]: http://www.lispworks.com/documentation/HyperSpec/Body/t_rnd_st.htm "RANDOM-STATE (MGL-PAX:CLHS CLASS)"
+[2b4d]: https://metaspec.dev/t_random-state.html "RANDOM-STATE (MGL-PAX:CLHS CLASS)"
 
-[2b8b]: http://www.lispworks.com/documentation/HyperSpec/Body/t_satisf.htm "SATISFIES (MGL-PAX:CLHS TYPE)"
+[2b8b]: https://metaspec.dev/t_satisfies.html "SATISFIES (MGL-PAX:CLHS TYPE)"
 
 [2b92]: #SB-GRAY:STREAM-WRITE-STRING%20GENERIC-FUNCTION "SB-GRAY:STREAM-WRITE-STRING GENERIC-FUNCTION"
 
 [2b94]: #SB-EXT:REMOVE-IMPLEMENTATION-PACKAGE%20FUNCTION "SB-EXT:REMOVE-IMPLEMENTATION-PACKAGE FUNCTION"
 
-[2c92]: http://www.lispworks.com/documentation/HyperSpec/Body/03_a.htm "\"3.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[2c92]: https://metaspec.dev/chap-3.html#sec_3_1 "\"3.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[2cb9]: http://www.lispworks.com/documentation/HyperSpec/Body/m_push.htm "PUSH (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[2cb9]: https://metaspec.dev/m_push.html "PUSH (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [2ccb]: #SB-MANUAL:@INLINE-EXPANSION%20MGL-PAX:SECTION "Inline Expansion"
 
@@ -20703,15 +20703,15 @@ learn about Common Lisp, some books stand out:
 
 [2e9a]: #SB-MANUAL:@EXTERNAL-FOREIGN-VARIABLES%20MGL-PAX:SECTION "External Foreign Variables"
 
-[2ecb]: http://www.lispworks.com/documentation/HyperSpec/Body/f_concat.htm "CONCATENATE (MGL-PAX:CLHS FUNCTION)"
+[2ecb]: https://metaspec.dev/f_concatenate.html "CONCATENATE (MGL-PAX:CLHS FUNCTION)"
 
-[2eec]: http://www.lispworks.com/documentation/HyperSpec/Body/s_symbol.htm "SYMBOL-MACROLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[2eec]: https://metaspec.dev/s_symbol-macrolet.html "SYMBOL-MACROLET (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[2f78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_length.htm "LENGTH (MGL-PAX:CLHS FUNCTION)"
+[2f78]: https://metaspec.dev/f_length.html "LENGTH (MGL-PAX:CLHS FUNCTION)"
 
 [2fa6]: #CHAR%20DREF:FOREIGN-TYPE "CHAR DREF:FOREIGN-TYPE"
 
-[3002]: http://www.lispworks.com/documentation/HyperSpec/Body/m_prog1c.htm "PROG2 (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[3002]: https://metaspec.dev/m_prog1.html "PROG2 (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3074]: #SB-MANUAL:@TAIL-CALL-OPTIMIZATION%20MGL-PAX:SECTION "Tail Call Optimization"
 
@@ -20719,13 +20719,13 @@ learn about Common Lisp, some books stand out:
 
 [30f8]: #SB-MANUAL:@PACKAGE-VARIANCE%20MGL-PAX:SECTION "Package Variance"
 
-[311a]: http://www.lispworks.com/documentation/HyperSpec/Body/s_the.htm "THE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[311a]: https://metaspec.dev/s_the.html "THE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [31a6]: #SB-MANUAL:@MORE-TYPES-MEANINGFUL%20MGL-PAX:SECTION "More Types Meaningful"
 
-[31a6d]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"
+[31a6d]: https://metaspec.dev/t_short-float.html "SINGLE-FLOAT (MGL-PAX:CLHS TYPE)"
 
-[31c5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_st.htm "* (MGL-PAX:CLHS FUNCTION)"
+[31c5]: https://metaspec.dev/f_st.html "* (MGL-PAX:CLHS FUNCTION)"
 
 [31ef]: #SB-EXT:NATIVE-PATHNAME%20FUNCTION "SB-EXT:NATIVE-PATHNAME FUNCTION"
 
@@ -20735,15 +20735,15 @@ learn about Common Lisp, some books stand out:
 
 [326d]: #SB-MANUAL:@STEP-BY-STEP-EXAMPLE-OF-THE-FOREIGN-FUNCTION-INTERFACE%20MGL-PAX:SECTION "Step-by-step Example of the Foreign Function Interface"
 
-[327a]: http://www.lispworks.com/documentation/HyperSpec/Body/s_progv.htm "PROGV (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[327a]: https://metaspec.dev/s_progv.html "PROGV (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3289]: #SB-GRAY:STREAM-FRESH-LINE%20GENERIC-FUNCTION "SB-GRAY:STREAM-FRESH-LINE GENERIC-FUNCTION"
 
-[329a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_del_pk.htm "DELETE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[329a]: https://metaspec.dev/f_delete-package.html "DELETE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
-[32e3]: http://www.lispworks.com/documentation/HyperSpec/Body/t_ch.htm "CHARACTER (MGL-PAX:CLHS CLASS)"
+[32e3]: https://metaspec.dev/t_character.html "CHARACTER (MGL-PAX:CLHS CLASS)"
 
-[32eb]: http://www.lispworks.com/documentation/HyperSpec/Body/f_invo_1.htm "INVOKE-RESTART (MGL-PAX:CLHS FUNCTION)"
+[32eb]: https://metaspec.dev/f_invoke-restart.html "INVOKE-RESTART (MGL-PAX:CLHS FUNCTION)"
 
 [32f2]: #SB-SYS:DEFER-DEADLINE%20FUNCTION "SB-SYS:DEFER-DEADLINE FUNCTION"
 
@@ -20751,17 +20751,17 @@ learn about Common Lisp, some books stand out:
 
 [339d]: #SB-MANUAL:@FOREIGN-VARIABLES%20MGL-PAX:SECTION "Foreign Variables"
 
-[3473]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_s.htm "FIND-SYMBOL (MGL-PAX:CLHS FUNCTION)"
+[3473]: https://metaspec.dev/f_find-symbol.html "FIND-SYMBOL (MGL-PAX:CLHS FUNCTION)"
 
 [3485]: #SB-MANUAL:@MORE-ABOUT-TYPES%20MGL-PAX:SECTION "More About Types"
 
-[3498]: http://www.lispworks.com/documentation/HyperSpec/Body/f_finish.htm "FINISH-OUTPUT (MGL-PAX:CLHS FUNCTION)"
+[3498]: https://metaspec.dev/f_finish-output.html "FINISH-OUTPUT (MGL-PAX:CLHS FUNCTION)"
 
 [356e]: #SB-EXT:DISABLE-DEBUGGER%20FUNCTION "SB-EXT:DISABLE-DEBUGGER FUNCTION"
 
-[35b1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_makunb.htm "MAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
+[35b1]: https://metaspec.dev/f_makunbound.html "MAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
 
-[35b8]: http://www.lispworks.com/documentation/HyperSpec/Body/a_not.htm "NOT (MGL-PAX:CLHS NIL)"
+[35b8]: https://metaspec.dev/x_not.html "NOT (MGL-PAX:CLHS NIL)"
 
 [35cf]: #SB-MANUAL:@SB-SIMD-ASSOCIATIVES%20MGL-PAX:SECTION "Associatives"
 
@@ -20775,9 +20775,9 @@ learn about Common Lisp, some books stand out:
 
 [36f6]: #SB-MANUAL:@INSTALLING-SBCL%20MGL-PAX:SECTION "Installing SBCL"
 
-[36fc]: http://www.lispworks.com/documentation/HyperSpec/Body/f_floorc.htm "ROUND (MGL-PAX:CLHS FUNCTION)"
+[36fc]: https://metaspec.dev/f_floor.html "ROUND (MGL-PAX:CLHS FUNCTION)"
 
-[3705]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_4.htm "SYMBOL-PLIST (MGL-PAX:CLHS FUNCTION)"
+[3705]: https://metaspec.dev/f_symbol-plist.html "SYMBOL-PLIST (MGL-PAX:CLHS FUNCTION)"
 
 [3727]: #SB-MANUAL:@WORD-INTEGERS%20MGL-PAX:SECTION "Word Integers"
 
@@ -20785,27 +20785,27 @@ learn about Common Lisp, some books stand out:
 
 [37e3]: #SB-MANUAL:@SLOT-ACCESS%20MGL-PAX:SECTION "Slot Access"
 
-[3808]: http://www.lispworks.com/documentation/HyperSpec/Body/f_terpri.htm "FRESH-LINE (MGL-PAX:CLHS FUNCTION)"
+[3808]: https://metaspec.dev/f_terpri.html "FRESH-LINE (MGL-PAX:CLHS FUNCTION)"
 
 [3824]: #FUNCTION%20DREF:FOREIGN-TYPE "FUNCTION DREF:FOREIGN-TYPE"
 
 [382e]: #SB-SYS:SYSTEM-AREA-POINTER%20DREF:FOREIGN-TYPE "SB-SYS:SYSTEM-AREA-POINTER DREF:FOREIGN-TYPE"
 
-[38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
+[38a2]: https://metaspec.dev/x_eql.html "EQL (MGL-PAX:CLHS NIL)"
 
 [38bd]: #SB-SEQUENCE:CONCATENATE%20GENERIC-FUNCTION "SB-SEQUENCE:CONCATENATE GENERIC-FUNCTION"
 
-[392d]: http://www.lispworks.com/documentation/HyperSpec/Body/s_catch.htm "CATCH (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[392d]: https://metaspec.dev/s_catch.html "CATCH (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3986]: #SB-ALIEN:EXTERN-ALIEN%20MGL-PAX:MACRO "SB-ALIEN:EXTERN-ALIEN MGL-PAX:MACRO"
 
 [3a4f]: #SB-MANUAL:@EXITING-THE-DEBUGGER%20MGL-PAX:SECTION "Exiting the Debugger"
 
-[3a4f0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_c_1.htm "READ-CHAR-NO-HANG (MGL-PAX:CLHS FUNCTION)"
+[3a4f0]: https://metaspec.dev/f_read-char-no-hang.html "READ-CHAR-NO-HANG (MGL-PAX:CLHS FUNCTION)"
 
 [3ac6]: #SB-ALIEN:DEFINE-ALIEN-VARIABLE%20MGL-PAX:MACRO "SB-ALIEN:DEFINE-ALIEN-VARIABLE MGL-PAX:MACRO"
 
-[3ac8]: http://www.lispworks.com/documentation/HyperSpec/Body/e_pkg_er.htm "PACKAGE-ERROR (MGL-PAX:CLHS CONDITION)"
+[3ac8]: https://metaspec.dev/t_package-error.html "PACKAGE-ERROR (MGL-PAX:CLHS CONDITION)"
 
 [3ae3]: #SB-SEQUENCE:MAKE-SEQUENCE-ITERATOR%20GENERIC-FUNCTION "SB-SEQUENCE:MAKE-SEQUENCE-ITERATOR GENERIC-FUNCTION"
 
@@ -20823,9 +20823,9 @@ learn about Common Lisp, some books stand out:
 
 [3cb2]: #SB-MANUAL:@MEMBER-TYPES%20MGL-PAX:SECTION "`member` Types"
 
-[3cde]: http://www.lispworks.com/documentation/HyperSpec/Body/t_fixnum.htm "FIXNUM (MGL-PAX:CLHS TYPE)"
+[3cde]: https://metaspec.dev/t_fixnum.html "FIXNUM (MGL-PAX:CLHS TYPE)"
 
-[3d00]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stm_ex.htm "STREAM-EXTERNAL-FORMAT (MGL-PAX:CLHS FUNCTION)"
+[3d00]: https://metaspec.dev/f_stream-external-format.html "STREAM-EXTERNAL-FORMAT (MGL-PAX:CLHS FUNCTION)"
 
 [3d3c]: #SB-EXT:WITH-LOCKED-HASH-TABLE%20MGL-PAX:MACRO "SB-EXT:WITH-LOCKED-HASH-TABLE MGL-PAX:MACRO"
 
@@ -20845,13 +20845,13 @@ learn about Common Lisp, some books stand out:
 
 [3eaf]: #SB-MANUAL:@OPERATIONS-ON-FOREIGN-VALUES%20MGL-PAX:SECTION "Operations On Foreign Values"
 
-[3eef]: http://www.lispworks.com/documentation/HyperSpec/Body/s_ret_fr.htm "RETURN-FROM (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[3eef]: https://metaspec.dev/s_return-from.html "RETURN-FROM (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3f01]: #SB-EXT:LATE-DEPRECATION-WARNING%20CONDITION "SB-EXT:LATE-DEPRECATION-WARNING CONDITION"
 
-[3f2e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pr_obj.htm "PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[3f2e]: https://metaspec.dev/f_print-object.html "PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
-[3fb5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm "EQUAL (MGL-PAX:CLHS FUNCTION)"
+[3fb5]: https://metaspec.dev/f_equal.html "EQUAL (MGL-PAX:CLHS FUNCTION)"
 
 [3fde]: #SB-EXT:*DEFAULT-SOURCE-EXTERNAL-FORMAT*%20VARIABLE "SB-EXT:*DEFAULT-SOURCE-EXTERNAL-FORMAT* VARIABLE"
 
@@ -20865,7 +20865,7 @@ learn about Common Lisp, some books stand out:
 
 [412d]: #SB-SYS:SAP-REF-WORD%20FUNCTION "SB-SYS:SAP-REF-WORD FUNCTION"
 
-[4143]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stgeq_.htm "STRING= (MGL-PAX:CLHS FUNCTION)"
+[4143]: https://metaspec.dev/f_stringeq.html "STRING= (MGL-PAX:CLHS FUNCTION)"
 
 [41a3]: #SB-SYS:DEADLINE-TIMEOUT%20CONDITION "SB-SYS:DEADLINE-TIMEOUT CONDITION"
 
@@ -20873,7 +20873,7 @@ learn about Common Lisp, some books stand out:
 
 [41b7]: #SB-CONCURRENCY:FRLOCK-WRITE%20MGL-PAX:MACRO "SB-CONCURRENCY:FRLOCK-WRITE MGL-PAX:MACRO"
 
-[425d]: http://www.lispworks.com/documentation/HyperSpec/Body/m_and.htm "AND (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[425d]: https://metaspec.dev/m_and.html "AND (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [4272]: #SB-MANUAL:@STYLE-WARNINGS%20MGL-PAX:SECTION "Style Warnings"
 
@@ -20883,11 +20883,11 @@ learn about Common Lisp, some books stand out:
 
 [432c]: pax-manual.md#MGL-PAX:DOCUMENT%20FUNCTION "MGL-PAX:DOCUMENT FUNCTION"
 
-[4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[4336]: https://metaspec.dev/chap-3.html#sec_3_4_1 "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [4362]: #SB-THREAD:*INTERRUPT-HANDLER*%20VARIABLE "SB-THREAD:*INTERRUPT-HANDLER* VARIABLE"
 
-[4482]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_seq.htm "READ-SEQUENCE (MGL-PAX:CLHS FUNCTION)"
+[4482]: https://metaspec.dev/f_read-sequence.html "READ-SEQUENCE (MGL-PAX:CLHS FUNCTION)"
 
 [4491]: #SB-MANUAL:@SB-INTROSPECT-FUNCTIONS%20MGL-PAX:SECTION "Functions"
 
@@ -20895,17 +20895,17 @@ learn about Common Lisp, some books stand out:
 
 [44af]: #SB-MANUAL:@RECOGNIZED-IDIOMS%20MGL-PAX:SECTION "Recognized Idioms"
 
-[451a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_smp_ar.htm "SIMPLE-ARRAY (MGL-PAX:CLHS TYPE)"
+[451a]: https://metaspec.dev/t_simple-array.html "SIMPLE-ARRAY (MGL-PAX:CLHS TYPE)"
 
-[452a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_has.htm "MAKE-HASH-TABLE (MGL-PAX:CLHS FUNCTION)"
+[452a]: https://metaspec.dev/f_make-hash-table.html "MAKE-HASH-TABLE (MGL-PAX:CLHS FUNCTION)"
 
 [456d]: #SB-MANUAL:@EFFICIENCY-MISCELLANEA%20MGL-PAX:SECTION "Efficiency Miscellanea"
 
 [45a4]: #SB-INTROSPECT:DEFINITION-SOURCE-DESCRIPTION%20%28MGL-PAX:STRUCTURE-ACCESSOR%20SB-INTROSPECT:DEFINITION-SOURCE%29 "SB-INTROSPECT:DEFINITION-SOURCE-DESCRIPTION (MGL-PAX:STRUCTURE-ACCESSOR SB-INTROSPECT:DEFINITION-SOURCE)"
 
-[45ae]: http://www.lispworks.com/documentation/HyperSpec/Body/f_floorc.htm "TRUNCATE (MGL-PAX:CLHS FUNCTION)"
+[45ae]: https://metaspec.dev/f_floor.html "TRUNCATE (MGL-PAX:CLHS FUNCTION)"
 
-[45c0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_get_se.htm "GET-SETF-EXPANSION (MGL-PAX:CLHS FUNCTION)"
+[45c0]: https://metaspec.dev/f_get-setf-expansion.html "GET-SETF-EXPANSION (MGL-PAX:CLHS FUNCTION)"
 
 [460c]: #SB-SEQUENCE:PROTOCOL-UNIMPLEMENTED%20CONDITION "SB-SEQUENCE:PROTOCOL-UNIMPLEMENTED CONDITION"
 
@@ -20917,7 +20917,7 @@ learn about Common Lisp, some books stand out:
 
 [46a0]: #SB-MANUAL:@STYLE-RECOMMENDATIONS%20MGL-PAX:SECTION "Style Recommendations"
 
-[46c0]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defi_1.htm "DEFINE-SYMBOL-MACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[46c0]: https://metaspec.dev/m_define-symbol-macro.html "DEFINE-SYMBOL-MACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [4707]: #SB-GRAY:STREAM-PEEK-CHAR%20GENERIC-FUNCTION "SB-GRAY:STREAM-PEEK-CHAR GENERIC-FUNCTION"
 
@@ -20927,23 +20927,23 @@ learn about Common Lisp, some books stand out:
 
 [47fe]: #SB-MANUAL:@OPTIMIZATION-OPPORTUNITIES%20MGL-PAX:SECTION "Optimization Opportunities"
 
-[4853]: http://www.lispworks.com/documentation/HyperSpec/Body/s_let_l.htm "LET (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[4853]: https://metaspec.dev/s_let.html "LET (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [48f6]: #SB-MANUAL:@SB-ACLREPL-CUSTOMIZATION%20MGL-PAX:SECTION "Customization"
 
-[48fa]: http://www.lispworks.com/documentation/HyperSpec/Body/f_chareq.htm "CHAR= (MGL-PAX:CLHS FUNCTION)"
+[48fa]: https://metaspec.dev/f_chareq.html "CHAR= (MGL-PAX:CLHS FUNCTION)"
 
-[4912]: http://www.lispworks.com/documentation/HyperSpec/Body/f_get_in.htm "GET-INTERNAL-REAL-TIME (MGL-PAX:CLHS FUNCTION)"
+[4912]: https://metaspec.dev/f_get-internal-real-time.html "GET-INTERNAL-REAL-TIME (MGL-PAX:CLHS FUNCTION)"
 
-[49f5]: http://www.lispworks.com/documentation/HyperSpec/Body/s_let_l.htm "LET* (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[49f5]: https://metaspec.dev/s_let.html "LET* (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [4a74]: #SB-MANUAL:@BROWSING-LIVE-WITH-PAX%20MGL-PAX:SECTION "Browsing Live with PAX"
 
 [4a85]: #SB-MANUAL:@OPERATIONS-VIOLATING-PACKAGE-LOCKS%20MGL-PAX:SECTION "Operations Violating Package Locks"
 
-[4a86]: http://www.lispworks.com/documentation/HyperSpec/Body/f_subseq.htm "SUBSEQ (MGL-PAX:CLHS FUNCTION)"
+[4a86]: https://metaspec.dev/f_subseq.html "SUBSEQ (MGL-PAX:CLHS FUNCTION)"
 
-[4a9d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_slt_bo.htm "SLOT-BOUNDP (MGL-PAX:CLHS FUNCTION)"
+[4a9d]: https://metaspec.dev/f_slot-boundp.html "SLOT-BOUNDP (MGL-PAX:CLHS FUNCTION)"
 
 [4ab3]: #SB-ALIEN:VOID%20DREF:FOREIGN-TYPE "SB-ALIEN:VOID DREF:FOREIGN-TYPE"
 
@@ -20961,7 +20961,7 @@ learn about Common Lisp, some books stand out:
 
 [4d23]: #SB-THREAD:TERMINATE-THREAD%20FUNCTION "SB-THREAD:TERMINATE-THREAD FUNCTION"
 
-[4d51]: http://www.lispworks.com/documentation/HyperSpec/Body/d_optimi.htm "OPTIMIZE (MGL-PAX:CLHS DECLARATION)"
+[4d51]: https://metaspec.dev/d_optimize.html "OPTIMIZE (MGL-PAX:CLHS DECLARATION)"
 
 [4d55]: #SB-MANUAL:@SB-ACLREPL-USAGE%20MGL-PAX:SECTION "Usage"
 
@@ -20971,19 +20971,19 @@ learn about Common Lisp, some books stand out:
 
 [4dad]: #SB-MANUAL:@DIAGNOSTIC-SEVERITY%20MGL-PAX:SECTION "Diagnostic Severity"
 
-[4dc9]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_p.htm "FIND-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[4dc9]: https://metaspec.dev/f_find-package.html "FIND-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
-[4dee]: http://www.lispworks.com/documentation/HyperSpec/Body/t_number.htm "NUMBER (MGL-PAX:CLHS CLASS)"
+[4dee]: https://metaspec.dev/t_number.html "NUMBER (MGL-PAX:CLHS CLASS)"
 
-[4df2]: http://www.lispworks.com/documentation/HyperSpec/Body/t_nil.htm "NIL (MGL-PAX:CLHS TYPE)"
+[4df2]: https://metaspec.dev/t_nil.html "NIL (MGL-PAX:CLHS TYPE)"
 
 [4dff]: #SB-MANUAL:@WEAK-POINTERS%20MGL-PAX:SECTION "Weak Pointers"
 
-[4e46]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_.htm "FIND (MGL-PAX:CLHS FUNCTION)"
+[4e46]: https://metaspec.dev/f_find.html "FIND (MGL-PAX:CLHS FUNCTION)"
 
 [4e78]: #SB-MANUAL:@DETERMINISTIC-PROFILER%20MGL-PAX:SECTION "Deterministic Profiler"
 
-[4e8c]: http://www.lispworks.com/documentation/HyperSpec/Body/d_optimi.htm "SPACE (MGL-PAX:CLHS DECLARATION)"
+[4e8c]: https://metaspec.dev/d_optimize.html "SPACE (MGL-PAX:CLHS DECLARATION)"
 
 [4f11]: #SB-INTROSPECT:DEFINITION-SOURCE%20STRUCTURE "SB-INTROSPECT:DEFINITION-SOURCE STRUCTURE"
 
@@ -20997,15 +20997,15 @@ learn about Common Lisp, some books stand out:
 
 [5165]: #SB-MANUAL:@GRAY-STREAMS%20MGL-PAX:SECTION "Gray Streams"
 
-[51c3]: http://www.lispworks.com/documentation/HyperSpec/Body/t_method.htm "METHOD (MGL-PAX:CLHS CLASS)"
+[51c3]: https://metaspec.dev/t_method.html "METHOD (MGL-PAX:CLHS CLASS)"
 
-[51fe]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_c.htm "FIND-CLASS (MGL-PAX:CLHS FUNCTION)"
+[51fe]: https://metaspec.dev/f_find-class.html "FIND-CLASS (MGL-PAX:CLHS FUNCTION)"
 
-[523d]: http://www.lispworks.com/documentation/HyperSpec/Body/a_comple.htm "COMPLEX (MGL-PAX:CLHS NIL)"
+[523d]: https://metaspec.dev/x_complex.html "COMPLEX (MGL-PAX:CLHS NIL)"
 
 [52f0]: #SB-MANUAL:@RUNNING-EXTERNAL-PROGRAMS%20MGL-PAX:SECTION "Running External Programs"
 
-[5333]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "> (MGL-PAX:CLHS FUNCTION)"
+[5333]: https://metaspec.dev/f_eq_2.html "> (MGL-PAX:CLHS FUNCTION)"
 
 [538a]: #SB-MANUAL:@TYPE-DECLARATION-CHECKING%20MGL-PAX:SECTION "Type Declaration Checking"
 
@@ -21029,7 +21029,7 @@ learn about Common Lisp, some books stand out:
 
 [560e]: #SB-MANUAL:@GLOBAL-AND-ALWAYS-BOUND-VARIABLES%20MGL-PAX:SECTION "Global and Always-bound Variables"
 
-[561a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_unsgn_.htm "UNSIGNED-BYTE (MGL-PAX:CLHS TYPE)"
+[561a]: https://metaspec.dev/t_unsigned-byte.html "UNSIGNED-BYTE (MGL-PAX:CLHS TYPE)"
 
 [5667]: #SB-GRAY:FUNDAMENTAL-INPUT-STREAM%20CLASS "SB-GRAY:FUNDAMENTAL-INPUT-STREAM CLASS"
 
@@ -21041,23 +21041,23 @@ learn about Common Lisp, some books stand out:
 
 [56e2]: #SB-CONCURRENCY:FRLOCK%20STRUCTURE "SB-CONCURRENCY:FRLOCK STRUCTURE"
 
-[56f5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_clear_.htm "CLEAR-INPUT (MGL-PAX:CLHS FUNCTION)"
+[56f5]: https://metaspec.dev/f_clear-input.html "CLEAR-INPUT (MGL-PAX:CLHS FUNCTION)"
 
-[570e]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpar.htm "DEFPARAMETER (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[570e]: https://metaspec.dev/m_defparameter.html "DEFPARAMETER (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[5710]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "<= (MGL-PAX:CLHS FUNCTION)"
+[5710]: https://metaspec.dev/f_eq_2.html "<= (MGL-PAX:CLHS FUNCTION)"
 
 [5746]: #SB-MANUAL:@PACKAGE-LOCKS%20MGL-PAX:SECTION "Package Locks"
 
 [57a6]: #SB-MANUAL:@GETTING-EXISTING-PROGRAMS-TO-RUN%20MGL-PAX:SECTION "Getting Existing Programs to Run"
 
-[5842]: http://www.lispworks.com/documentation/HyperSpec/Body/f_finish.htm "FORCE-OUTPUT (MGL-PAX:CLHS FUNCTION)"
+[5842]: https://metaspec.dev/f_finish-output.html "FORCE-OUTPUT (MGL-PAX:CLHS FUNCTION)"
 
 [5848]: #SB-MANUAL:@DECLARATIONS-AS-ASSERTIONS%20MGL-PAX:SECTION "Declarations as Assertions"
 
-[5854]: http://www.lispworks.com/documentation/HyperSpec/Body/m_cond.htm "COND (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[5854]: https://metaspec.dev/m_cond.html "COND (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[5866]: http://www.lispworks.com/documentation/HyperSpec/Body/a_null.htm "NULL (MGL-PAX:CLHS NIL)"
+[5866]: https://metaspec.dev/x_null.html "NULL (MGL-PAX:CLHS NIL)"
 
 [5888]: #SB-EXT:DEPRECATED%20DECLARATION "SB-EXT:DEPRECATED DECLARATION"
 
@@ -21065,59 +21065,59 @@ learn about Common Lisp, some books stand out:
 
 [58d6]: #SB-UNICODE:NORMALIZE-STRING%20FUNCTION "SB-UNICODE:NORMALIZE-STRING FUNCTION"
 
-[5986]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stg_up.htm "STRING-UPCASE (MGL-PAX:CLHS FUNCTION)"
+[5986]: https://metaspec.dev/f_string-upcase.html "STRING-UPCASE (MGL-PAX:CLHS FUNCTION)"
 
 [59a9]: #SB-EXT:DEFGLOBAL%20MGL-PAX:MACRO "SB-EXT:DEFGLOBAL MGL-PAX:MACRO"
 
-[59ab]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_ge.htm "STANDARD-GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
+[59ab]: https://metaspec.dev/t_standard-generic-function.html "STANDARD-GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
 
 [5a0f]: #SB-ALIEN:LONG%20DREF:FOREIGN-TYPE "SB-ALIEN:LONG DREF:FOREIGN-TYPE"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
-[5a85]: http://www.lispworks.com/documentation/HyperSpec/Body/f_slt_va.htm "SLOT-VALUE (MGL-PAX:CLHS FUNCTION)"
+[5a85]: https://metaspec.dev/f_slot-value.html "SLOT-VALUE (MGL-PAX:CLHS FUNCTION)"
 
 [5a9f]: #SB-MANUAL:@TIMERS%20MGL-PAX:SECTION "Timers"
 
 [5abd]: #SB-MANUAL:@STRUCTURE-TYPES%20MGL-PAX:SECTION "Structure Types"
 
-[5b0b]: http://www.lispworks.com/documentation/HyperSpec/Body/m_return.htm "RETURN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[5b0b]: https://metaspec.dev/m_return.html "RETURN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[5b72]: http://www.lispworks.com/documentation/HyperSpec/Body/e_divisi.htm "DIVISION-BY-ZERO (MGL-PAX:CLHS CONDITION)"
+[5b72]: https://metaspec.dev/t_division-by-zero.html "DIVISION-BY-ZERO (MGL-PAX:CLHS CONDITION)"
 
 [5c43]: #SB-MANUAL:@EXSEQ-ITERATOR-PROTOCOL%20MGL-PAX:SECTION "Iterator Protocol"
 
 [5c73]: #SB-MANUAL:@GRAY-STREAMS-EXAMPLES%20MGL-PAX:SECTION "Gray Streams Examples"
 
-[5c81]: http://www.lispworks.com/documentation/HyperSpec/Body/m_tpcase.htm "TYPECASE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[5c81]: https://metaspec.dev/m_typecase.html "TYPECASE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [5ca7]: #SB-MANUAL:@NON-DESCRIPTOR-VARIABLES%20MGL-PAX:SECTION "Non-descriptor Variables"
 
 [5cbb]: #SB-MANUAL:@STACK-ALLOCATION%20MGL-PAX:SECTION "Stack Allocation"
 
-[5cc0]: http://www.lispworks.com/documentation/HyperSpec/Body/a_values.htm "VALUES (MGL-PAX:CLHS NIL)"
+[5cc0]: https://metaspec.dev/x_values.html "VALUES (MGL-PAX:CLHS NIL)"
 
 [5cde]: #SB-MANUAL:@SB-INTROSPECT-TYPES%20MGL-PAX:SECTION "Types and Classes"
 
-[5d2b]: http://www.lispworks.com/documentation/HyperSpec/Body/m_do_do.htm "DO (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[5d2b]: https://metaspec.dev/m_do.html "DO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[5d5b]: http://www.lispworks.com/documentation/HyperSpec/Body/11_aabe.htm "\"11.1.1.2.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[5d5b]: https://metaspec.dev/chap-11.html#sec_11_1_1_2_5 "\"11.1.1.2.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [5da0]: #SB-ALIEN:DEFINE-ALIEN-ROUTINE%20MGL-PAX:MACRO "SB-ALIEN:DEFINE-ALIEN-ROUTINE MGL-PAX:MACRO"
 
 [5da8]: #SB-MANUAL:@SB-INTROSPECT-ALLOCATION%20MGL-PAX:SECTION "Allocation"
 
-[5dd7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pkg_er.htm "PACKAGE-ERROR-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[5dd7]: https://metaspec.dev/f_package-error-package.html "PACKAGE-ERROR-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
-[5df9]: http://www.lispworks.com/documentation/HyperSpec/Body/d_optimi.htm "DEBUG (MGL-PAX:CLHS DECLARATION)"
+[5df9]: https://metaspec.dev/d_optimize.html "DEBUG (MGL-PAX:CLHS DECLARATION)"
 
 [5e0f]: #SB-EXT:DEFCONSTANT-UNEQL%20CONDITION "SB-EXT:DEFCONSTANT-UNEQL CONDITION"
 
 [5e65]: #SB-MANUAL:@FILENAMES%20MGL-PAX:SECTION "Filenames"
 
-[5eb2]: http://www.lispworks.com/documentation/HyperSpec/Body/m_tpcase.htm "ETYPECASE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[5eb2]: https://metaspec.dev/m_typecase.html "ETYPECASE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[5ed1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pkg.htm "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
+[5ed1]: https://metaspec.dev/v_stpackagest.html "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
 
 [5ef5]: #ARRAY%20DREF:FOREIGN-TYPE "ARRAY DREF:FOREIGN-TYPE"
 
@@ -21147,17 +21147,17 @@ learn about Common Lisp, some books stand out:
 
 [615c]: #SB-MANUAL:@STARTING-SBCL%20MGL-PAX:SECTION "Starting SBCL"
 
-[6166]: http://www.lispworks.com/documentation/HyperSpec/Body/m_w_comp.htm "WITH-COMPILATION-UNIT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[6166]: https://metaspec.dev/m_with-compilation-unit.html "WITH-COMPILATION-UNIT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [61cd]: #SB-GRAY:STREAM-READ-CHAR%20GENERIC-FUNCTION "SB-GRAY:STREAM-READ-CHAR GENERIC-FUNCTION"
 
 [6227]: #SB-MANUAL:@SB-CONCURRENCY-GATES%20MGL-PAX:SECTION "Gates"
 
-[6234]: http://www.lispworks.com/documentation/HyperSpec/Body/v_featur.htm "*FEATURES* (MGL-PAX:CLHS VARIABLE)"
+[6234]: https://metaspec.dev/v_stfeaturesst.html "*FEATURES* (MGL-PAX:CLHS VARIABLE)"
 
 [6239]: #SB-MANUAL:@PACKAGE-LOCK-CONCEPTS%20MGL-PAX:SECTION "Package Lock Concepts"
 
-[625d]: http://www.lispworks.com/documentation/HyperSpec/Body/m_multip.htm "MULTIPLE-VALUE-BIND (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[625d]: https://metaspec.dev/m_multiple-value-bind.html "MULTIPLE-VALUE-BIND (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [62fa]: #SB-MANUAL:@INTRODUCTION%20MGL-PAX:SECTION "Introduction"
 
@@ -21167,7 +21167,7 @@ learn about Common Lisp, some books stand out:
 
 [6389]: #SB-EXT:ATOMIC-PUSH%20MGL-PAX:MACRO "SB-EXT:ATOMIC-PUSH MGL-PAX:MACRO"
 
-[63b7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_upper_.htm "BOTH-CASE-P (MGL-PAX:CLHS FUNCTION)"
+[63b7]: https://metaspec.dev/f_upper-case-p.html "BOTH-CASE-P (MGL-PAX:CLHS FUNCTION)"
 
 [63f3]: #SB-MANUAL:@TIMEOUT-PARAMETERS%20MGL-PAX:SECTION "Timeout Parameters"
 
@@ -21177,39 +21177,39 @@ learn about Common Lisp, some books stand out:
 
 [6494]: #SB-MANUAL:@SYNCHRONOUS-TIMEOUTS%20MGL-PAX:SECTION "Synchronous Timeouts"
 
-[64b3]: http://www.lispworks.com/documentation/HyperSpec/Body/a_vector.htm "VECTOR (MGL-PAX:CLHS NIL)"
+[64b3]: https://metaspec.dev/x_vector.html "VECTOR (MGL-PAX:CLHS NIL)"
 
 [64fa]: #SB-MANUAL:@FOREIGN-TYPES%20MGL-PAX:SECTION "Foreign Types"
 
 [64ff]: #SB-MANUAL:@LOCAL-CALL-RETURN-VALUES%20MGL-PAX:SECTION "Local Call Return Values"
 
-[650d]: http://www.lispworks.com/documentation/HyperSpec/Body/a_lambda.htm "LAMBDA (MGL-PAX:CLHS NIL)"
+[650d]: https://metaspec.dev/x_lambda.html "LAMBDA (MGL-PAX:CLHS NIL)"
 
 [6534]: #SB-CONCURRENCY:RECEIVE-PENDING-MESSAGES%20FUNCTION "SB-CONCURRENCY:RECEIVE-PENDING-MESSAGES FUNCTION"
 
-[6547]: http://www.lispworks.com/documentation/HyperSpec/Body/f_open.htm "OPEN (MGL-PAX:CLHS FUNCTION)"
+[6547]: https://metaspec.dev/f_open.html "OPEN (MGL-PAX:CLHS FUNCTION)"
 
-[65e2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sqrt_.htm "SQRT (MGL-PAX:CLHS FUNCTION)"
+[65e2]: https://metaspec.dev/f_sqrt.html "SQRT (MGL-PAX:CLHS FUNCTION)"
 
-[663f]: http://www.lispworks.com/documentation/HyperSpec/Body/t_null.htm "NULL (MGL-PAX:CLHS CLASS)"
+[663f]: https://metaspec.dev/t_null.html "NULL (MGL-PAX:CLHS CLASS)"
 
-[6651]: http://www.lispworks.com/documentation/HyperSpec/Body/f_descri.htm "DESCRIBE (MGL-PAX:CLHS FUNCTION)"
+[6651]: https://metaspec.dev/f_describe.html "DESCRIBE (MGL-PAX:CLHS FUNCTION)"
 
 [6652]: #SB-EXT:DISABLE-PACKAGE-LOCKS%20DECLARATION "SB-EXT:DISABLE-PACKAGE-LOCKS DECLARATION"
 
 [668f]: #SB-MANUAL:@FUNCTION-TRACING%20MGL-PAX:SECTION "Function Tracing"
 
-[669b]: http://www.lispworks.com/documentation/HyperSpec/Body/a_error.htm "ERROR (MGL-PAX:CLHS NIL)"
+[669b]: https://metaspec.dev/x_error.html "ERROR (MGL-PAX:CLHS NIL)"
 
 [67c8]: #SB-MANUAL:@STACK-FRAMES%20MGL-PAX:SECTION "Stack Frames"
 
 [67d5]: #SB-MANUAL:@COMPLEX-ARGUMENT-SYNTAX%20MGL-PAX:SECTION "Complex Argument Syntax"
 
-[6832]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defmet.htm "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[6832]: https://metaspec.dev/m_defmethod.html "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [686b]: #SB-MANUAL:@SPECIALIZED-STRUCTURE-SLOTS%20MGL-PAX:SECTION "Specialized Structure Slots"
 
-[68cc]: http://www.lispworks.com/documentation/HyperSpec/Body/a_string.htm "STRING (MGL-PAX:CLHS NIL)"
+[68cc]: https://metaspec.dev/x_string.html "STRING (MGL-PAX:CLHS NIL)"
 
 [68f1]: #DOCUMENTATION%20GENERIC-FUNCTION "DOCUMENTATION GENERIC-FUNCTION"
 
@@ -21217,9 +21217,9 @@ learn about Common Lisp, some books stand out:
 
 [6a68]: #SB-MANUAL:@CONTRIBUTED-MODULES%20MGL-PAX:SECTION "Contributed Modules"
 
-[6a98]: http://www.lispworks.com/documentation/HyperSpec/Body/f_clas_1.htm "CLASS-OF (MGL-PAX:CLHS FUNCTION)"
+[6a98]: https://metaspec.dev/f_class-of.html "CLASS-OF (MGL-PAX:CLHS FUNCTION)"
 
-[6af6]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PPRINT (MGL-PAX:CLHS FUNCTION)"
+[6af6]: https://metaspec.dev/f_write.html "PPRINT (MGL-PAX:CLHS FUNCTION)"
 
 [6b7c]: #SB-EXT:NATIVE-NAMESTRING%20FUNCTION "SB-EXT:NATIVE-NAMESTRING FUNCTION"
 
@@ -21229,9 +21229,9 @@ learn about Common Lisp, some books stand out:
 
 [6bfb]: #SB-MANUAL:@SB-GROVEL%20MGL-PAX:SECTION "sb-grovel"
 
-[6c37]: http://www.lispworks.com/documentation/HyperSpec/Body/f_boundp.htm "BOUNDP (MGL-PAX:CLHS FUNCTION)"
+[6c37]: https://metaspec.dev/f_boundp.html "BOUNDP (MGL-PAX:CLHS FUNCTION)"
 
-[6c3c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_stg_up.htm "STRING-DOWNCASE (MGL-PAX:CLHS FUNCTION)"
+[6c3c]: https://metaspec.dev/f_string-upcase.html "STRING-DOWNCASE (MGL-PAX:CLHS FUNCTION)"
 
 [6c6d]: #SB-MANUAL:@SB-POSIX-EXTENSIONS-TO-POSIX%20MGL-PAX:SECTION "Extensions to POSIX"
 
@@ -21241,7 +21241,7 @@ learn about Common Lisp, some books stand out:
 
 [6d34]: #SB-MANUAL:@EXIT-ON-ERRORS%20MGL-PAX:SECTION "Exit on Errors"
 
-[6d46]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_m.htm "FIND-METHOD (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[6d46]: https://metaspec.dev/f_find-method.html "FIND-METHOD (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [6d68]: #SB-THREAD:WITH-RECURSIVE-LOCK%20MGL-PAX:MACRO "SB-THREAD:WITH-RECURSIVE-LOCK MGL-PAX:MACRO"
 
@@ -21253,13 +21253,13 @@ learn about Common Lisp, some books stand out:
 
 [6ef5]: #SB-MANUAL:@BLOCK-COMPILATION-DECLARATIONS%20MGL-PAX:SECTION "Block Compilation Declarations"
 
-[6f51]: http://www.lispworks.com/documentation/HyperSpec/Body/r_muffle.htm "MUFFLE-WARNING (MGL-PAX:CLHS RESTART)"
+[6f51]: https://metaspec.dev/r_muffle-warning.html "MUFFLE-WARNING (MGL-PAX:CLHS RESTART)"
 
 [6f5c]: #SB-ALIEN:SLOT%20FUNCTION "SB-ALIEN:SLOT FUNCTION"
 
-[6f91]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fnp.htm "FUNCTIONP (MGL-PAX:CLHS FUNCTION)"
+[6f91]: https://metaspec.dev/f_functionp.html "FUNCTIONP (MGL-PAX:CLHS FUNCTION)"
 
-[6f95]: http://www.lispworks.com/documentation/HyperSpec/Body/f_file_p.htm "FILE-POSITION (MGL-PAX:CLHS FUNCTION)"
+[6f95]: https://metaspec.dev/f_file-position.html "FILE-POSITION (MGL-PAX:CLHS FUNCTION)"
 
 [6fc8]: #SB-MANUAL:@PARTS-OF-SBCL%20MGL-PAX:SECTION "Parts of SBCL"
 
@@ -21269,7 +21269,7 @@ learn about Common Lisp, some books stand out:
 
 [71b3]: #SB-THREAD:RELEASE-MUTEX%20FUNCTION "SB-THREAD:RELEASE-MUTEX FUNCTION"
 
-[7206]: http://www.lispworks.com/documentation/HyperSpec/Body/f_map.htm "MAP (MGL-PAX:CLHS FUNCTION)"
+[7206]: https://metaspec.dev/f_map.html "MAP (MGL-PAX:CLHS FUNCTION)"
 
 [721e]: #SB-MANUAL:@ENABLING-AND-DISABLING-THE-DEBUGGER%20MGL-PAX:SECTION "Enabling and Disabling the Debugger"
 
@@ -21279,7 +21279,7 @@ learn about Common Lisp, some books stand out:
 
 [72f1]: #SB-EXT:RESTRICT-COMPILER-POLICY%20FUNCTION "SB-EXT:RESTRICT-COMPILER-POLICY FUNCTION"
 
-[7334]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpar.htm "DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[7334]: https://metaspec.dev/m_defparameter.html "DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [7341]: #SB-ALIEN:SIGNED%20DREF:FOREIGN-TYPE "SB-ALIEN:SIGNED DREF:FOREIGN-TYPE"
 
@@ -21299,11 +21299,11 @@ learn about Common Lisp, some books stand out:
 
 [74c7]: #SB-MANUAL:@STARTING-AND-STOPPING%20MGL-PAX:SECTION "Starting and Stopping"
 
-[752f]: http://www.lispworks.com/documentation/HyperSpec/Body/v_defaul.htm "*DEFAULT-PATHNAME-DEFAULTS* (MGL-PAX:CLHS VARIABLE)"
+[752f]: https://metaspec.dev/v_stdefault-pathname-defaultsst.html "*DEFAULT-PATHNAME-DEFAULTS* (MGL-PAX:CLHS VARIABLE)"
 
 [758d]: #SB-EXT:PROCESS%20STRUCTURE "SB-EXT:PROCESS STRUCTURE"
 
-[7598]: http://www.lispworks.com/documentation/HyperSpec/Body/f_break.htm "BREAK (MGL-PAX:CLHS FUNCTION)"
+[7598]: https://metaspec.dev/f_break.html "BREAK (MGL-PAX:CLHS FUNCTION)"
 
 [75d3]: #SB-MANUAL:@SEMAPHORES%20MGL-PAX:SECTION "Semaphores"
 
@@ -21317,13 +21317,13 @@ learn about Common Lisp, some books stand out:
 
 [76ea]: #SB-EXT:PROCESS-INPUT%20%28MGL-PAX:STRUCTURE-ACCESSOR%20PROCESS%29 "SB-EXT:PROCESS-INPUT (MGL-PAX:STRUCTURE-ACCESSOR PROCESS)"
 
-[7742]: http://www.lispworks.com/documentation/HyperSpec/Body/t_hash_t.htm "HASH-TABLE (MGL-PAX:CLHS CLASS)"
+[7742]: https://metaspec.dev/t_hash-table.html "HASH-TABLE (MGL-PAX:CLHS CLASS)"
 
 [777e]: #SB-MANUAL:@DESCRIPTOR%20MGL-PAX:SECTION "Descriptor"
 
-[782a]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_pre.htm "*PRINT-PRETTY* (MGL-PAX:CLHS VARIABLE)"
+[782a]: https://metaspec.dev/v_stprint-prettyst.html "*PRINT-PRETTY* (MGL-PAX:CLHS VARIABLE)"
 
-[783a]: http://www.lispworks.com/documentation/HyperSpec/Body/a_pn.htm "PATHNAME (MGL-PAX:CLHS NIL)"
+[783a]: https://metaspec.dev/x_pathname.html "PATHNAME (MGL-PAX:CLHS NIL)"
 
 [7866]: #SB-MANUAL:@CONSTANT-FOLDING%20MGL-PAX:SECTION "Constant Folding"
 
@@ -21337,17 +21337,17 @@ learn about Common Lisp, some books stand out:
 
 [7a5c]: #SB-GRAY:STREAM-START-LINE-P%20GENERIC-FUNCTION "SB-GRAY:STREAM-START-LINE-P GENERIC-FUNCTION"
 
-[7ab4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_logand.htm "LOGAND (MGL-PAX:CLHS FUNCTION)"
+[7ab4]: https://metaspec.dev/f_logand.html "LOGAND (MGL-PAX:CLHS FUNCTION)"
 
 [7ae0]: #SB-EXT:NAME-CONFLICT%20CONDITION "SB-EXT:NAME-CONFLICT CONDITION"
 
-[7af6]: http://www.lispworks.com/documentation/HyperSpec/Body/f_chg_cl.htm "CHANGE-CLASS (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[7af6]: https://metaspec.dev/f_change-class.html "CHANGE-CLASS (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [7b24]: #SB-EXT:FREEZE-TYPE%20DECLARATION "SB-EXT:FREEZE-TYPE DECLARATION"
 
 [7bca]: #SB-THREAD:MAKE-LISTENER-THREAD%20FUNCTION "SB-THREAD:MAKE-LISTENER-THREAD FUNCTION"
 
-[7c9f]: http://www.lispworks.com/documentation/HyperSpec/Body/d_type.htm "TYPE (MGL-PAX:CLHS DECLARATION)"
+[7c9f]: https://metaspec.dev/d_type.html "TYPE (MGL-PAX:CLHS DECLARATION)"
 
 [7cc7]: #SB-MANUAL:@DEFINING-FOREIGN-TYPES%20MGL-PAX:SECTION "Defining Foreign Types"
 
@@ -21357,13 +21357,13 @@ learn about Common Lisp, some books stand out:
 
 [7d66]: #SB-MANUAL:@METAOBJECT-PROTOCOL-EXTENSIONS%20MGL-PAX:SECTION "Metaobject Protocol Extensions"
 
-[7dc0]: http://www.lispworks.com/documentation/HyperSpec/Body/v_char_c.htm "CHAR-CODE-LIMIT (MGL-PAX:CLHS MGL-PAX:CONSTANT)"
+[7dc0]: https://metaspec.dev/v_char-code-limit.html "CHAR-CODE-LIMIT (MGL-PAX:CLHS MGL-PAX:CONSTANT)"
 
-[7ebc]: http://www.lispworks.com/documentation/HyperSpec/Body/01_dde.htm "\"1.4.4.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[7ebc]: https://metaspec.dev/chap-1.html#sec_1_4_4_5 "\"1.4.4.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [7edc]: #SB-MANUAL:@FOREIGN-TYPES-AND-LISP-TYPES%20MGL-PAX:SECTION "Foreign Types and Lisp Types"
 
-[7f21]: http://www.lispworks.com/documentation/HyperSpec/Body/e_floa_3.htm "FLOATING-POINT-UNDERFLOW (MGL-PAX:CLHS CONDITION)"
+[7f21]: https://metaspec.dev/t_floating-point-underflow.html "FLOATING-POINT-UNDERFLOW (MGL-PAX:CLHS CONDITION)"
 
 [7f27]: #SB-EXT:EXIT%20FUNCTION "SB-EXT:EXIT FUNCTION"
 
@@ -21371,13 +21371,13 @@ learn about Common Lisp, some books stand out:
 
 [7f6c]: #SB-MANUAL:@FOREIGN-THREADS%20MGL-PAX:SECTION "Foreign Threads"
 
-[7f9a]: http://www.lispworks.com/documentation/HyperSpec/Body/m_deftp.htm "DEFTYPE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[7f9a]: https://metaspec.dev/m_deftype.html "DEFTYPE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[7fae]: http://www.lispworks.com/documentation/HyperSpec/Body/s_tagbod.htm "TAGBODY (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[7fae]: https://metaspec.dev/s_tagbody.html "TAGBODY (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [80bc]: #SB-MANUAL:@FURTHER-RESOURCES%20MGL-PAX:SECTION "Further Resources"
 
-[80ef]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_by.htm "WRITE-BYTE (MGL-PAX:CLHS FUNCTION)"
+[80ef]: https://metaspec.dev/f_write-byte.html "WRITE-BYTE (MGL-PAX:CLHS FUNCTION)"
 
 [820d]: #SB-MANUAL:@NON-DESCRIPTOR%20MGL-PAX:SECTION "Non-descriptor"
 
@@ -21387,13 +21387,13 @@ learn about Common Lisp, some books stand out:
 
 [8294]: #SB-MANUAL:@BLOCK-COMPILATION-SEMANTICS%20MGL-PAX:SECTION "Block Compilation Semantics"
 
-[82ae]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mem_m.htm "MEMBER (MGL-PAX:CLHS FUNCTION)"
+[82ae]: https://metaspec.dev/f_member.html "MEMBER (MGL-PAX:CLHS FUNCTION)"
 
 [82b0]: #SB-EXT:*SYSINIT-PATHNAME-FUNCTION*%20VARIABLE "SB-EXT:*SYSINIT-PATHNAME-FUNCTION* VARIABLE"
 
 [831e]: #SB-THREAD:HOLDING-MUTEX-P%20FUNCTION "SB-THREAD:HOLDING-MUTEX-P FUNCTION"
 
-[83e1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cnd.htm "CONDITION (MGL-PAX:CLHS CONDITION)"
+[83e1]: https://metaspec.dev/t_condition.html "CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [8424]: #SB-EXT:WORD%20DREF:FOREIGN-TYPE "SB-EXT:WORD DREF:FOREIGN-TYPE"
 
@@ -21415,27 +21415,27 @@ learn about Common Lisp, some books stand out:
 
 [86be]: #SB-POSIX:SYSCALL-ERROR%20CONDITION "SB-POSIX:SYSCALL-ERROR CONDITION"
 
-[86d8]: http://www.lispworks.com/documentation/HyperSpec/Body/t_base_s.htm "BASE-STRING (MGL-PAX:CLHS TYPE)"
+[86d8]: https://metaspec.dev/t_base-string.html "BASE-STRING (MGL-PAX:CLHS TYPE)"
 
 [8723]: #SB-MANUAL:@BEYOND-THE-ANSI-STANDARD%20MGL-PAX:SECTION "Beyond the ANSI Standard"
 
 [873a]: #SB-EXT:UNMUFFLE-CONDITIONS%20DECLARATION "SB-EXT:UNMUFFLE-CONDITIONS DECLARATION"
 
-[87a5]: http://www.lispworks.com/documentation/HyperSpec/Body/a_contin.htm "CONTINUE (MGL-PAX:CLHS NIL)"
+[87a5]: https://metaspec.dev/x_continue.html "CONTINUE (MGL-PAX:CLHS NIL)"
 
 [87b6]: #SB-GRAY:FUNDAMENTAL-OUTPUT-STREAM%20CLASS "SB-GRAY:FUNDAMENTAL-OUTPUT-STREAM CLASS"
 
-[8808]: http://www.lispworks.com/documentation/HyperSpec/Body/a_or.htm "OR (MGL-PAX:CLHS NIL)"
+[8808]: https://metaspec.dev/x_or.html "OR (MGL-PAX:CLHS NIL)"
 
 [8866]: #SB-MANUAL:@CONSING%20MGL-PAX:SECTION "Consing"
 
-[88f1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_rd_def.htm "*READ-DEFAULT-FLOAT-FORMAT* (MGL-PAX:CLHS VARIABLE)"
+[88f1]: https://metaspec.dev/v_stread-default-float-formatst.html "*READ-DEFAULT-FLOAT-FORMAT* (MGL-PAX:CLHS VARIABLE)"
 
-[8901]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sleep.htm "SLEEP (MGL-PAX:CLHS FUNCTION)"
+[8901]: https://metaspec.dev/f_sleep.html "SLEEP (MGL-PAX:CLHS FUNCTION)"
 
 [8933]: #SB-MANUAL:@DEFINING-CONSTANTS%20MGL-PAX:SECTION "Defining Constants"
 
-[8934]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defcon.htm "DEFCONSTANT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[8934]: https://metaspec.dev/m_defconstant.html "DEFCONSTANT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [8936]: #SB-MANUAL:@RUNNING-WITHOUT-INSTALLATION%20MGL-PAX:SECTION "Running without Installation"
 
@@ -21443,25 +21443,25 @@ learn about Common Lisp, some books stand out:
 
 [8a24]: #SB-GRAY:STREAM-CLEAR-INPUT%20GENERIC-FUNCTION "SB-GRAY:STREAM-CLEAR-INPUT GENERIC-FUNCTION"
 
-[8a51]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_lin.htm "READ-LINE (MGL-PAX:CLHS FUNCTION)"
+[8a51]: https://metaspec.dev/f_read-line.html "READ-LINE (MGL-PAX:CLHS FUNCTION)"
 
 [8a60]: #SB-SYS:CANCEL-DEADLINE%20FUNCTION "SB-SYS:CANCEL-DEADLINE FUNCTION"
 
-[8a67]: http://www.lispworks.com/documentation/HyperSpec/Body/f_logica.htm "LOGICAL-PATHNAME-TRANSLATIONS (MGL-PAX:CLHS FUNCTION)"
+[8a67]: https://metaspec.dev/f_logical-pathname-translations.html "LOGICAL-PATHNAME-TRANSLATIONS (MGL-PAX:CLHS FUNCTION)"
 
 [8aa7]: #SB-EXT:PROCESS-OUTPUT%20%28MGL-PAX:STRUCTURE-ACCESSOR%20PROCESS%29 "SB-EXT:PROCESS-OUTPUT (MGL-PAX:STRUCTURE-ACCESSOR PROCESS)"
 
-[8ac8]: http://www.lispworks.com/documentation/HyperSpec/Body/f_sl.htm "/ (MGL-PAX:CLHS FUNCTION)"
+[8ac8]: https://metaspec.dev/f_sl.html "/ (MGL-PAX:CLHS FUNCTION)"
 
-[8ae0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_identi.htm "IDENTITY (MGL-PAX:CLHS FUNCTION)"
+[8ae0]: https://metaspec.dev/f_identity.html "IDENTITY (MGL-PAX:CLHS FUNCTION)"
 
 [8b52]: #SB-MANUAL:@HANDLING-OF-TYPES%20MGL-PAX:SECTION "Handling of Types"
 
-[8c02]: http://www.lispworks.com/documentation/HyperSpec/Body/e_floa_2.htm "FLOATING-POINT-OVERFLOW (MGL-PAX:CLHS CONDITION)"
+[8c02]: https://metaspec.dev/t_floating-point-overflow.html "FLOATING-POINT-OVERFLOW (MGL-PAX:CLHS CONDITION)"
 
 [8c75]: #COMPILE%20FUNCTION "COMPILE FUNCTION"
 
-[8c8e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cell_e.htm "CELL-ERROR-NAME (MGL-PAX:CLHS FUNCTION)"
+[8c8e]: https://metaspec.dev/f_cell-error-name.html "CELL-ERROR-NAME (MGL-PAX:CLHS FUNCTION)"
 
 [8cb6]: #STREAM-ELEMENT-TYPE%20GENERIC-FUNCTION "STREAM-ELEMENT-TYPE GENERIC-FUNCTION"
 
@@ -21471,47 +21471,47 @@ learn about Common Lisp, some books stand out:
 
 [8f19]: dref-manual.md#DREF:LOCATE%20FUNCTION "DREF:LOCATE FUNCTION"
 
-[8f46]: http://www.lispworks.com/documentation/HyperSpec/Body/f_import.htm "IMPORT (MGL-PAX:CLHS FUNCTION)"
+[8f46]: https://metaspec.dev/f_import.html "IMPORT (MGL-PAX:CLHS FUNCTION)"
 
-[8f49]: http://www.lispworks.com/documentation/HyperSpec/Body/f_signal.htm "SIGNAL (MGL-PAX:CLHS FUNCTION)"
+[8f49]: https://metaspec.dev/f_signal.html "SIGNAL (MGL-PAX:CLHS FUNCTION)"
 
 [8f7a]: #SB-MANUAL:@READER-EXTENSIONS%20MGL-PAX:SECTION "Reader Extensions"
 
-[8f7a8]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pr_lev.htm "*PRINT-LENGTH* (MGL-PAX:CLHS VARIABLE)"
+[8f7a8]: https://metaspec.dev/v_stprint-levelst.html "*PRINT-LENGTH* (MGL-PAX:CLHS VARIABLE)"
 
 [9015]: #SB-MANUAL:@BUILDING-SBCL%20MGL-PAX:SECTION "Building SBCL"
 
-[9048]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_1.htm "SYMBOL-FUNCTION (MGL-PAX:CLHS FUNCTION)"
+[9048]: https://metaspec.dev/f_symbol-function.html "SYMBOL-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 
-[90ca]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ash.htm "ASH (MGL-PAX:CLHS FUNCTION)"
+[90ca]: https://metaspec.dev/f_ash.html "ASH (MGL-PAX:CLHS FUNCTION)"
 
 [9119]: #SB-MANUAL:@BUILD-OPTIONS%20MGL-PAX:SECTION "Build Options"
 
 [913b]: #SB-DEBUG:MAP-BACKTRACE%20FUNCTION "SB-DEBUG:MAP-BACKTRACE FUNCTION"
 
-[9172]: http://www.lispworks.com/documentation/HyperSpec/Body/t_t.htm "T (MGL-PAX:CLHS CLASS)"
+[9172]: https://metaspec.dev/t_t.html "T (MGL-PAX:CLHS CLASS)"
 
 [91e1]: #SB-MANUAL:@BINARY-DISTRIBUTION%20MGL-PAX:SECTION "Binary Distribution"
 
-[9236]: http://www.lispworks.com/documentation/HyperSpec/Body/f_in_stm.htm "INPUT-STREAM-P (MGL-PAX:CLHS FUNCTION)"
+[9236]: https://metaspec.dev/f_input-stream-p.html "INPUT-STREAM-P (MGL-PAX:CLHS FUNCTION)"
 
 [9266]: #SB-MANUAL:@BEYOND-THIS-MANUAL%20MGL-PAX:SECTION "Beyond this Manual"
 
-[9271]: http://www.lispworks.com/documentation/HyperSpec/Body/a_list.htm "LIST (MGL-PAX:CLHS NIL)"
+[9271]: https://metaspec.dev/x_list.html "LIST (MGL-PAX:CLHS NIL)"
 
 [929c]: #SB-THREAD:RELEASE-FOREGROUND%20FUNCTION "SB-THREAD:RELEASE-FOREGROUND FUNCTION"
 
-[92ab]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ar.htm "MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"
+[92ab]: https://metaspec.dev/f_make-array.html "MAKE-ARRAY (MGL-PAX:CLHS FUNCTION)"
 
 [92e5]: #SB-MANUAL:@ERRORS-DURING-MACROEXPANSION%20MGL-PAX:SECTION "Errors During Macroexpansion"
 
-[92f9]: http://www.lispworks.com/documentation/HyperSpec/Body/t_base_c.htm "BASE-CHAR (MGL-PAX:CLHS TYPE)"
+[92f9]: https://metaspec.dev/t_base-char.html "BASE-CHAR (MGL-PAX:CLHS TYPE)"
 
 [9306]: #SB-EXT:FLOAT-DENORMALIZED-P%20FUNCTION "SB-EXT:FLOAT-DENORMALIZED-P FUNCTION"
 
 [93a1]: #SB-COVER:MERGE-COVERAGE%20FUNCTION "SB-COVER:MERGE-COVERAGE FUNCTION"
 
-[93a7]: http://www.lispworks.com/documentation/HyperSpec/Body/v_ld_prs.htm "*LOAD-VERBOSE* (MGL-PAX:CLHS VARIABLE)"
+[93a7]: https://metaspec.dev/v_stload-printst.html "*LOAD-VERBOSE* (MGL-PAX:CLHS VARIABLE)"
 
 [93bb]: #SB-EXT:CODE-DELETION-NOTE%20CONDITION "SB-EXT:CODE-DELETION-NOTE CONDITION"
 
@@ -21519,19 +21519,19 @@ learn about Common Lisp, some books stand out:
 
 [93f4]: #SB-GRAY:FUNDAMENTAL-STREAM%20CLASS "SB-GRAY:FUNDAMENTAL-STREAM CLASS"
 
-[93f7]: http://www.lispworks.com/documentation/HyperSpec/Body/m_psetq.htm "PSETQ (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[93f7]: https://metaspec.dev/m_psetq.html "PSETQ (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[9427]: http://www.lispworks.com/documentation/HyperSpec/Body/m_time.htm "TIME (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9427]: https://metaspec.dev/m_time.html "TIME (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [943e]: #SB-MANUAL:@FASL-FORMAT%20MGL-PAX:SECTION "Fasl Format"
 
-[94b8]: http://www.lispworks.com/documentation/HyperSpec/Body/a_and.htm "AND (MGL-PAX:CLHS NIL)"
+[94b8]: https://metaspec.dev/x_and.html "AND (MGL-PAX:CLHS NIL)"
 
 [94f7]: #SB-MANUAL:@DEPRECATED-INTERFACES-IN-SBCL%20MGL-PAX:SECTION "Deprecated Interfaces in SBCL"
 
-[9514]: http://www.lispworks.com/documentation/HyperSpec/Body/d_inline.htm "NOTINLINE (MGL-PAX:CLHS DECLARATION)"
+[9514]: https://metaspec.dev/d_inline.html "NOTINLINE (MGL-PAX:CLHS DECLARATION)"
 
-[951a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_file_w.htm "FILE-WRITE-DATE (MGL-PAX:CLHS FUNCTION)"
+[951a]: https://metaspec.dev/f_file-write-date.html "FILE-WRITE-DATE (MGL-PAX:CLHS FUNCTION)"
 
 [9578]: #SB-MANUAL:@CONTROLLING-VERBOSITY%20MGL-PAX:SECTION "Controlling Verbosity"
 
@@ -21547,45 +21547,45 @@ learn about Common Lisp, some books stand out:
 
 [96e3]: #SB-MANUAL:@REPRESENTATION-EFFICIENCY-NOTES%20MGL-PAX:SECTION "Representation Efficiency Notes"
 
-[97ee]: http://www.lispworks.com/documentation/HyperSpec/Body/m_assert.htm "ASSERT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[97ee]: https://metaspec.dev/m_assert.html "ASSERT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [980e]: #SB-EXT:PROCESS-EXIT-CODE%20FUNCTION "SB-EXT:PROCESS-EXIT-CODE FUNCTION"
 
 [9867]: #SB-THREAD:INTERRUPT-THREAD%20FUNCTION "SB-THREAD:INTERRUPT-THREAD FUNCTION"
 
-[986c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rm_rm.htm "DELETE (MGL-PAX:CLHS FUNCTION)"
+[986c]: https://metaspec.dev/f_remove.html "DELETE (MGL-PAX:CLHS FUNCTION)"
 
 [99a3]: #SB-SEQUENCE:EMPTYP%20GENERIC-FUNCTION "SB-SEQUENCE:EMPTYP GENERIC-FUNCTION"
 
-[99b6]: http://www.lispworks.com/documentation/HyperSpec/Body/t_float.htm "FLOAT (MGL-PAX:CLHS CLASS)"
+[99b6]: https://metaspec.dev/t_float.html "FLOAT (MGL-PAX:CLHS CLASS)"
 
-[9a0c]: http://www.lispworks.com/documentation/HyperSpec/Body/m_prog_.htm "PROG (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9a0c]: https://metaspec.dev/m_prog.html "PROG (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [9a2a]: #SB-SYS:WITH-DEADLINE%20MGL-PAX:MACRO "SB-SYS:WITH-DEADLINE MGL-PAX:MACRO"
 
-[9a70]: http://www.lispworks.com/documentation/HyperSpec/Body/e_progra.htm "PROGRAM-ERROR (MGL-PAX:CLHS CONDITION)"
+[9a70]: https://metaspec.dev/t_program-error.html "PROGRAM-ERROR (MGL-PAX:CLHS CONDITION)"
 
-[9ac2]: http://www.lispworks.com/documentation/HyperSpec/Body/m_w_open.htm "WITH-OPEN-FILE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9ac2]: https://metaspec.dev/m_with-open-file.html "WITH-OPEN-FILE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [9ac6]: #SB-EXT:*EXIT-HOOKS*%20VARIABLE "SB-EXT:*EXIT-HOOKS* VARIABLE"
 
-[9ad9]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cell_e.htm "CELL-ERROR (MGL-PAX:CLHS CONDITION)"
+[9ad9]: https://metaspec.dev/t_cell-error.html "CELL-ERROR (MGL-PAX:CLHS CONDITION)"
 
-[9b12]: http://www.lispworks.com/documentation/HyperSpec/Body/t_intege.htm "INTEGER (MGL-PAX:CLHS CLASS)"
+[9b12]: https://metaspec.dev/t_integer.html "INTEGER (MGL-PAX:CLHS CLASS)"
 
-[9b43]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpkg.htm "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9b43]: https://metaspec.dev/m_defpackage.html "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[9b70]: http://www.lispworks.com/documentation/HyperSpec/Body/t_meth_1.htm "METHOD-COMBINATION (MGL-PAX:CLHS CLASS)"
+[9b70]: https://metaspec.dev/t_method-combination.html "METHOD-COMBINATION (MGL-PAX:CLHS CLASS)"
 
 [9bed]: #SB-THREAD:SYMBOL-VALUE-IN-THREAD%20FUNCTION "SB-THREAD:SYMBOL-VALUE-IN-THREAD FUNCTION"
 
 [9c07]: #SB-MANUAL:@PROFILING%20MGL-PAX:SECTION "Profiling"
 
-[9caa]: http://www.lispworks.com/documentation/HyperSpec/Body/f_tp_of.htm "TYPE-OF (MGL-PAX:CLHS FUNCTION)"
+[9caa]: https://metaspec.dev/f_type-of.html "TYPE-OF (MGL-PAX:CLHS FUNCTION)"
 
 [9cb3]: #SB-EXT:DEPRECATION-CONDITION%20CONDITION "SB-EXT:DEPRECATION-CONDITION CONDITION"
 
-[9cc8]: http://www.lispworks.com/documentation/HyperSpec/Body/f_unrd_c.htm "UNREAD-CHAR (MGL-PAX:CLHS FUNCTION)"
+[9cc8]: https://metaspec.dev/f_unread-char.html "UNREAD-CHAR (MGL-PAX:CLHS FUNCTION)"
 
 [9cd7]: #SB-MANUAL:@TRACE-FILES%20MGL-PAX:SECTION "Trace Files"
 
@@ -21595,43 +21595,43 @@ learn about Common Lisp, some books stand out:
 
 [9e55]: #SB-EXT:SAVE-LISP-AND-DIE%20FUNCTION "SB-EXT:SAVE-LISP-AND-DIE FUNCTION"
 
-[9ef0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_seq.htm "WRITE-SEQUENCE (MGL-PAX:CLHS FUNCTION)"
+[9ef0]: https://metaspec.dev/f_write-sequence.html "WRITE-SEQUENCE (MGL-PAX:CLHS FUNCTION)"
 
-[9fb4]: http://www.lispworks.com/documentation/HyperSpec/Body/d_inline.htm "INLINE (MGL-PAX:CLHS DECLARATION)"
+[9fb4]: https://metaspec.dev/d_inline.html "INLINE (MGL-PAX:CLHS DECLARATION)"
 
-[9fbc]: http://www.lispworks.com/documentation/HyperSpec/Body/f_peek_c.htm "PEEK-CHAR (MGL-PAX:CLHS FUNCTION)"
+[9fbc]: https://metaspec.dev/f_peek-char.html "PEEK-CHAR (MGL-PAX:CLHS FUNCTION)"
 
-[9fe7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ed.htm "ED (MGL-PAX:CLHS FUNCTION)"
+[9fe7]: https://metaspec.dev/f_ed.html "ED (MGL-PAX:CLHS FUNCTION)"
 
 [a005]: #SB-MANUAL:@FOREIGN-DATA-STRUCTURE-EXAMPLES%20MGL-PAX:SECTION "Foreign Data Structure Examples"
 
 [a064]: #SB-MANUAL:@SB-GROVEL-TRAPS%20MGL-PAX:SECTION "Traps and Pitfalls"
 
-[a11d]: http://www.lispworks.com/documentation/HyperSpec/Body/v_ld_pns.htm "*LOAD-PATHNAME* (MGL-PAX:CLHS VARIABLE)"
+[a11d]: https://metaspec.dev/v_stload-pathnamest.html "*LOAD-PATHNAME* (MGL-PAX:CLHS VARIABLE)"
 
-[a138]: http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[a138]: https://metaspec.dev/m_setf.html "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [a1c3]: #SB-COVER:RESTORE-COVERAGE%20FUNCTION "SB-COVER:RESTORE-COVERAGE FUNCTION"
 
-[a22e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pars_1.htm "PARSE-NAMESTRING (MGL-PAX:CLHS FUNCTION)"
+[a22e]: https://metaspec.dev/f_parse-namestring.html "PARSE-NAMESTRING (MGL-PAX:CLHS FUNCTION)"
 
-[a237]: http://www.lispworks.com/documentation/HyperSpec/Body/t_cons.htm "CONS (MGL-PAX:CLHS CLASS)"
+[a237]: https://metaspec.dev/t_cons.html "CONS (MGL-PAX:CLHS CLASS)"
 
 [a270]: #SB-MANUAL:@FINDING-DEFINITIONS%20MGL-PAX:SECTION "Finding Definitions"
 
 [a35b]: #SB-MANUAL:@SB-SIMD-SPECIALIZED-SCALAR-OPERATIONS%20MGL-PAX:SECTION "Specialized Scalar Operations"
 
-[a370]: http://www.lispworks.com/documentation/HyperSpec/Body/m_tracec.htm "UNTRACE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[a370]: https://metaspec.dev/m_trace.html "UNTRACE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [a3b7]: #SB-MANUAL:@CHARACTER-OUTPUT-STREAM-METHODS%20MGL-PAX:SECTION "Character Output Stream Methods"
 
 [a3be]: #SB-CONCURRENCY:CLOSE-GATE%20FUNCTION "SB-CONCURRENCY:CLOSE-GATE FUNCTION"
 
-[a485]: http://www.lispworks.com/documentation/HyperSpec/Body/f_inspec.htm "INSPECT (MGL-PAX:CLHS FUNCTION)"
+[a485]: https://metaspec.dev/f_inspect.html "INSPECT (MGL-PAX:CLHS FUNCTION)"
 
 [a4d8]: #SB-MANUAL:@GENERIC-ARITHMETIC%20MGL-PAX:SECTION "Generic Arithmetic"
 
-[a51f]: http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm "FUNCTION (MGL-PAX:CLHS NIL)"
+[a51f]: https://metaspec.dev/x_function.html "FUNCTION (MGL-PAX:CLHS NIL)"
 
 [a530]: #SB-MANUAL:@BINARY-STREAM-METHODS%20MGL-PAX:SECTION "Binary Stream Methods"
 
@@ -21647,13 +21647,13 @@ learn about Common Lisp, some books stand out:
 
 [a625]: #SB-DEBUG:VAR%20FUNCTION "SB-DEBUG:VAR FUNCTION"
 
-[a64e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm ">= (MGL-PAX:CLHS FUNCTION)"
+[a64e]: https://metaspec.dev/f_eq_2.html ">= (MGL-PAX:CLHS FUNCTION)"
 
 [a72b]: #SB-MANUAL:@SB-GROVEL-STRUCTURES%20MGL-PAX:SECTION "Programming with sb-grovel's Structure Types"
 
-[a78a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_map_in.htm "MAP-INTO (MGL-PAX:CLHS FUNCTION)"
+[a78a]: https://metaspec.dev/f_map-into.html "MAP-INTO (MGL-PAX:CLHS FUNCTION)"
 
-[a79d]: http://www.lispworks.com/documentation/HyperSpec/Body/t_member.htm "MEMBER (MGL-PAX:CLHS TYPE)"
+[a79d]: https://metaspec.dev/t_member.html "MEMBER (MGL-PAX:CLHS TYPE)"
 
 [a812]: #SB-MANUAL:@ASDF%20MGL-PAX:SECTION "ASDF"
 
@@ -21663,41 +21663,41 @@ learn about Common Lisp, some books stand out:
 
 [a837]: #SB-MANUAL:@RANDOM-NUMBER-GENERATION%20MGL-PAX:SECTION "Random Number Generation"
 
-[a838]: http://www.lispworks.com/documentation/HyperSpec/Body/a_abort.htm "ABORT (MGL-PAX:CLHS NIL)"
+[a838]: https://metaspec.dev/x_abort.html "ABORT (MGL-PAX:CLHS NIL)"
 
-[a843]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_ob.htm "STANDARD-OBJECT (MGL-PAX:CLHS CLASS)"
+[a843]: https://metaspec.dev/t_standard-object.html "STANDARD-OBJECT (MGL-PAX:CLHS CLASS)"
 
 [a867]: #SB-MANUAL:@SB-ACLREPL-EXAMPLE-INITIALIZATION%20MGL-PAX:SECTION "Example Initialization"
 
 [a887]: #SB-ALIEN:ALIEN-CALLABLE-FUNCTION%20FUNCTION "SB-ALIEN:ALIEN-CALLABLE-FUNCTION FUNCTION"
 
-[a917]: http://www.lispworks.com/documentation/HyperSpec/Body/f_ar_ele.htm "ARRAY-ELEMENT-TYPE (MGL-PAX:CLHS FUNCTION)"
+[a917]: https://metaspec.dev/f_array-element-type.html "ARRAY-ELEMENT-TYPE (MGL-PAX:CLHS FUNCTION)"
 
 [a9a5]: #SB-MANUAL:@STOPPING-SBCL%20MGL-PAX:SECTION "Stopping SBCL"
 
 [a9ee]: #SB-MANUAL:@NETWORKING%20MGL-PAX:SECTION "Networking"
 
-[aa56]: http://www.lispworks.com/documentation/HyperSpec/Body/m_dotime.htm "DOTIMES (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[aa56]: https://metaspec.dev/m_dotimes.html "DOTIMES (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[aa84]: http://www.lispworks.com/documentation/HyperSpec/Body/f_logand.htm "LOGXOR (MGL-PAX:CLHS FUNCTION)"
+[aa84]: https://metaspec.dev/f_logand.html "LOGXOR (MGL-PAX:CLHS FUNCTION)"
 
 [aab4]: #SB-MANUAL:@SUPPORTED-PLATFORMS%20MGL-PAX:SECTION "Supported Platforms"
 
-[ab6d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_tn.htm "TRUENAME (MGL-PAX:CLHS FUNCTION)"
+[ab6d]: https://metaspec.dev/f_truename.html "TRUENAME (MGL-PAX:CLHS FUNCTION)"
 
 [abb0]: #SB-MANUAL:@CONTROLLING-GC%20MGL-PAX:SECTION "Controlling GC"
 
-[abd8]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pos_p.htm "POSITION-IF (MGL-PAX:CLHS FUNCTION)"
+[abd8]: https://metaspec.dev/f_position.html "POSITION-IF (MGL-PAX:CLHS FUNCTION)"
 
-[abfd]: http://www.lispworks.com/documentation/HyperSpec/Body/e_tp_err.htm "TYPE-ERROR (MGL-PAX:CLHS CONDITION)"
+[abfd]: https://metaspec.dev/t_type-error.html "TYPE-ERROR (MGL-PAX:CLHS CONDITION)"
 
 [ac09]: #SB-PROFILE:REPORT%20FUNCTION "SB-PROFILE:REPORT FUNCTION"
 
-[acd7]: http://www.lispworks.com/documentation/HyperSpec/Body/v_rnd_st.htm "*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)"
+[acd7]: https://metaspec.dev/v_strandom-statest.html "*RANDOM-STATE* (MGL-PAX:CLHS VARIABLE)"
 
-[ad6d]: http://www.lispworks.com/documentation/HyperSpec/Body/e_stm_er.htm "STREAM-ERROR (MGL-PAX:CLHS CONDITION)"
+[ad6d]: https://metaspec.dev/t_stream-error.html "STREAM-ERROR (MGL-PAX:CLHS CONDITION)"
 
-[ad78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_format.htm "FORMAT (MGL-PAX:CLHS FUNCTION)"
+[ad78]: https://metaspec.dev/f_format.html "FORMAT (MGL-PAX:CLHS FUNCTION)"
 
 [adab]: #SB-EXT:ENABLE-DEBUGGER%20FUNCTION "SB-EXT:ENABLE-DEBUGGER FUNCTION"
 
@@ -21705,19 +21705,19 @@ learn about Common Lisp, some books stand out:
 
 [ae1f]: #SB-GRAY:STREAM-TERPRI%20GENERIC-FUNCTION "SB-GRAY:STREAM-TERPRI GENERIC-FUNCTION"
 
-[ae23]: http://www.lispworks.com/documentation/HyperSpec/Body/t_seq.htm "SEQUENCE (MGL-PAX:CLHS CLASS)"
+[ae23]: https://metaspec.dev/t_sequence.html "SEQUENCE (MGL-PAX:CLHS CLASS)"
 
 [ae28]: #SB-THREAD:GRAB-MUTEX%20FUNCTION "SB-THREAD:GRAB-MUTEX FUNCTION"
 
 [ae2e]: #SB-EXT:WEAK-POINTER%20CLASS "SB-EXT:WEAK-POINTER CLASS"
 
-[ae44]: http://www.lispworks.com/documentation/HyperSpec/Body/r_abort.htm "ABORT (MGL-PAX:CLHS RESTART)"
+[ae44]: https://metaspec.dev/r_abort.html "ABORT (MGL-PAX:CLHS RESTART)"
 
-[ae5f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_listen.htm "LISTEN (MGL-PAX:CLHS FUNCTION)"
+[ae5f]: https://metaspec.dev/f_listen.html "LISTEN (MGL-PAX:CLHS FUNCTION)"
 
 [aea4]: #STEP%20MGL-PAX:MACRO "STEP MGL-PAX:MACRO"
 
-[af00]: http://www.lispworks.com/documentation/HyperSpec/Body/e_seriou.htm "SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"
+[af00]: https://metaspec.dev/t_serious-condition.html "SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [af2a]: #SB-MANUAL:@COUNT-TRAILING-ZEROS%20MGL-PAX:SECTION "Count Trailing Zeros"
 
@@ -21739,7 +21739,7 @@ learn about Common Lisp, some books stand out:
 
 [b2c8]: #SB-MANUAL:@IMPLEMENTATION-ON-LINUX-X86OIDS%20MGL-PAX:SECTION "Implementation on Linux x86oids"
 
-[b2f8]: http://www.lispworks.com/documentation/HyperSpec/Body/c_sequen.htm "\"17.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[b2f8]: https://metaspec.dev/chap-17.html#sec_17_3 "\"17.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [b385]: #SB-ALIEN:CAST%20MGL-PAX:MACRO "SB-ALIEN:CAST MGL-PAX:MACRO"
 
@@ -21747,21 +21747,21 @@ learn about Common Lisp, some books stand out:
 
 [b488]: #SB-EXT:TIMEOUT%20CONDITION "SB-EXT:TIMEOUT CONDITION"
 
-[b4f0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_intern.htm "INTERN (MGL-PAX:CLHS FUNCTION)"
+[b4f0]: https://metaspec.dev/f_intern.html "INTERN (MGL-PAX:CLHS FUNCTION)"
 
 [b50b]: #SB-EXT:GC%20FUNCTION "SB-EXT:GC FUNCTION"
 
 [b555]: #SB-MANUAL:@LOADING-SHARED-OBJECT-FILES%20MGL-PAX:SECTION "Loading Shared Object Files"
 
-[b5ec]: http://www.lispworks.com/documentation/HyperSpec/Body/f_load.htm "LOAD (MGL-PAX:CLHS FUNCTION)"
+[b5ec]: https://metaspec.dev/f_load.html "LOAD (MGL-PAX:CLHS FUNCTION)"
 
-[b5f2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_apropo.htm "APROPOS (MGL-PAX:CLHS FUNCTION)"
+[b5f2]: https://metaspec.dev/f_apropos.html "APROPOS (MGL-PAX:CLHS FUNCTION)"
 
-[b5f9]: http://www.lispworks.com/documentation/HyperSpec/Body/f__.htm "- (MGL-PAX:CLHS FUNCTION)"
+[b5f9]: https://metaspec.dev/f_-.html "- (MGL-PAX:CLHS FUNCTION)"
 
 [b607]: #SB-MANUAL:@SB-INTROSPECT-VARIABLES%20MGL-PAX:SECTION "Special Variables"
 
-[b6e4]: http://www.lispworks.com/documentation/HyperSpec/Body/m_pop.htm "POP (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[b6e4]: https://metaspec.dev/m_pop.html "POP (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [b715]: #SB-THREAD:JOIN-THREAD-ERROR%20CONDITION "SB-THREAD:JOIN-THREAD-ERROR CONDITION"
 
@@ -21769,7 +21769,7 @@ learn about Common Lisp, some books stand out:
 
 [b795]: #SB-MANUAL:@WAITQUEUES-AND-CONDITION-VARIABLES%20MGL-PAX:SECTION "Waitqueues and Condition Variables"
 
-[b79a]: http://www.lispworks.com/documentation/HyperSpec/Body/v_rdtabl.htm "*READTABLE* (MGL-PAX:CLHS VARIABLE)"
+[b79a]: https://metaspec.dev/v_streadtablest.html "*READTABLE* (MGL-PAX:CLHS VARIABLE)"
 
 [b7da]: #SB-MANUAL:@GARBAGE-COLLECTION%20MGL-PAX:SECTION "Garbage Collection"
 
@@ -21779,7 +21779,7 @@ learn about Common Lisp, some books stand out:
 
 [b934]: #SB-MANUAL:@BUILD-PREREQUISITES%20MGL-PAX:SECTION "Build Prerequisites"
 
-[b93c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_string.htm "STRING (MGL-PAX:CLHS CLASS)"
+[b93c]: https://metaspec.dev/t_string.html "STRING (MGL-PAX:CLHS CLASS)"
 
 [ba6a]: #SB-CONCURRENCY:FRLOCK-READ%20MGL-PAX:MACRO "SB-CONCURRENCY:FRLOCK-READ MGL-PAX:MACRO"
 
@@ -21803,11 +21803,11 @@ learn about Common Lisp, some books stand out:
 
 [bc041]: #SB-MANUAL:@SB-POSIX-FUNCTION-RETURN-VALUES%20MGL-PAX:SECTION "Function Return Values"
 
-[bc41]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cmp.htm "COMPILE (MGL-PAX:CLHS FUNCTION)"
+[bc41]: https://metaspec.dev/f_compile.html "COMPILE (MGL-PAX:CLHS FUNCTION)"
 
-[bcb6]: http://www.lispworks.com/documentation/HyperSpec/Body/e_warnin.htm "WARNING (MGL-PAX:CLHS CONDITION)"
+[bcb6]: https://metaspec.dev/t_warning.html "WARNING (MGL-PAX:CLHS CONDITION)"
 
-[bccf]: http://www.lispworks.com/documentation/HyperSpec/Body/f_terpri.htm "TERPRI (MGL-PAX:CLHS FUNCTION)"
+[bccf]: https://metaspec.dev/f_terpri.html "TERPRI (MGL-PAX:CLHS FUNCTION)"
 
 [bcf9]: #SB-THREAD:JOIN-THREAD%20FUNCTION "SB-THREAD:JOIN-THREAD FUNCTION"
 
@@ -21821,7 +21821,7 @@ learn about Common Lisp, some books stand out:
 
 [bfb2]: #SB-ALIEN:STRUCT%20DREF:FOREIGN-TYPE "SB-ALIEN:STRUCT DREF:FOREIGN-TYPE"
 
-[bfc5]: http://www.lispworks.com/documentation/HyperSpec/Body/t_ban.htm "BOOLEAN (MGL-PAX:CLHS TYPE)"
+[bfc5]: https://metaspec.dev/t_boolean.html "BOOLEAN (MGL-PAX:CLHS TYPE)"
 
 [bff9]: #SB-MANUAL:@UNICODE-PROPERTY-ACCESS%20MGL-PAX:SECTION "Unicode property access"
 
@@ -21829,7 +21829,7 @@ learn about Common Lisp, some books stand out:
 
 [c015]: #SB-MANUAL:@UNICODE-STRING-OPERATIONS%20MGL-PAX:SECTION "Unicode String operations"
 
-[c036]: http://www.lispworks.com/documentation/HyperSpec/Body/m_case_.htm "ECASE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[c036]: https://metaspec.dev/m_case.html "ECASE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [c052]: #SB-POSIX:FILENAME%20TYPE "SB-POSIX:FILENAME TYPE"
 
@@ -21841,7 +21841,7 @@ learn about Common Lisp, some books stand out:
 
 [c0ba]: #ED%20FUNCTION "ED FUNCTION"
 
-[c0c3]: http://www.lispworks.com/documentation/HyperSpec/Body/f_log.htm "LOG (MGL-PAX:CLHS FUNCTION)"
+[c0c3]: https://metaspec.dev/f_log.html "LOG (MGL-PAX:CLHS FUNCTION)"
 
 [c14c]: #SB-DEBUG:PRINT-BACKTRACE%20FUNCTION "SB-DEBUG:PRINT-BACKTRACE FUNCTION"
 
@@ -21849,11 +21849,11 @@ learn about Common Lisp, some books stand out:
 
 [c1bc]: #SB-EXT:COMPARE-AND-SWAP%20MGL-PAX:MACRO "SB-EXT:COMPARE-AND-SWAP MGL-PAX:MACRO"
 
-[c241]: http://www.lispworks.com/documentation/HyperSpec/Body/t_file_s.htm "FILE-STREAM (MGL-PAX:CLHS CLASS)"
+[c241]: https://metaspec.dev/t_file-stream.html "FILE-STREAM (MGL-PAX:CLHS CLASS)"
 
 [c276]: #SB-MANUAL:@INLINE-EXPANSION-RECORDING%20MGL-PAX:SECTION "Inline Expansion Recording"
 
-[c27f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_floorc.htm "FLOOR (MGL-PAX:CLHS FUNCTION)"
+[c27f]: https://metaspec.dev/f_floor.html "FLOOR (MGL-PAX:CLHS FUNCTION)"
 
 [c297]: #SB-MANUAL:@DEPRECATION%20MGL-PAX:SECTION "Deprecation"
 
@@ -21861,29 +21861,29 @@ learn about Common Lisp, some books stand out:
 
 [c2e4]: #SB-MANUAL:@SB-SIMPLE-STREAMS%20MGL-PAX:SECTION "Simple Streams"
 
-[c2ef]: http://www.lispworks.com/documentation/HyperSpec/Body/s_flet_.htm "LABELS (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[c2ef]: https://metaspec.dev/s_flet.html "LABELS (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[c31a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_slt_un.htm "SLOT-UNBOUND (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[c31a]: https://metaspec.dev/f_slot-unbound.html "SLOT-UNBOUND (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
-[c37a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_floorc.htm "CEILING (MGL-PAX:CLHS FUNCTION)"
+[c37a]: https://metaspec.dev/f_floor.html "CEILING (MGL-PAX:CLHS FUNCTION)"
 
 [c381]: #SB-MANUAL:@CALLING-LISP-FROM-C%20MGL-PAX:SECTION "Calling Lisp From C"
 
 [c397]: #SB-MANUAL:@DEBUG-INFORMATION%20MGL-PAX:SECTION "Debug Information"
 
-[c3a0]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "< (MGL-PAX:CLHS FUNCTION)"
+[c3a0]: https://metaspec.dev/f_eq_2.html "< (MGL-PAX:CLHS FUNCTION)"
 
 [c3d5]: #SB-MANUAL:@LOCAL-FOREIGN-VARIABLES%20MGL-PAX:SECTION "Local Foreign Variables"
 
 [c3fd]: #SB-THREAD:WITH-MUTEX%20MGL-PAX:MACRO "SB-THREAD:WITH-MUTEX MGL-PAX:MACRO"
 
-[c474]: http://www.lispworks.com/documentation/HyperSpec/Body/t_sgn_by.htm "SIGNED-BYTE (MGL-PAX:CLHS TYPE)"
+[c474]: https://metaspec.dev/t_signed-byte.html "SIGNED-BYTE (MGL-PAX:CLHS TYPE)"
 
 [c4cf]: #VALUES%20DECLARATION "VALUES DECLARATION"
 
 [c54e]: #SB-MANUAL:@IMPLEMENTATION-PACKAGES%20MGL-PAX:SECTION "Implementation Packages"
 
-[c5ae]: http://www.lispworks.com/documentation/HyperSpec/Body/f_docume.htm "DOCUMENTATION (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[c5ae]: https://metaspec.dev/f_documentation.html "DOCUMENTATION (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [c60f]: #SB-MANUAL:@METHODS-COMMON-TO-ALL-STREAMS%20MGL-PAX:SECTION "Methods Common to All Streams"
 
@@ -21893,21 +21893,21 @@ learn about Common Lisp, some books stand out:
 
 [c6d1]: #SB-MANUAL:@TAIL-POSITION%20MGL-PAX:SECTION "Tail Position"
 
-[c77f]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_cl.htm "STANDARD-CLASS (MGL-PAX:CLHS CLASS)"
+[c77f]: https://metaspec.dev/t_standard-class.html "STANDARD-CLASS (MGL-PAX:CLHS CLASS)"
 
 [c7f3]: #SB-MANUAL:@SHEBANG-SCRIPTS%20MGL-PAX:SECTION "Shebang Scripts"
 
 [c7f6]: #SB-MANUAL:@INTROSPECTING-DEPRECATION-INFORMATION%20MGL-PAX:SECTION "Introspecting Deprecation Information"
 
-[c7f7]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defgen.htm "DEFGENERIC (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[c7f7]: https://metaspec.dev/m_defgeneric.html "DEFGENERIC (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [c886]: #SB-ALIEN:ALIEN-FUNCALL%20FUNCTION "SB-ALIEN:ALIEN-FUNCALL FUNCTION"
 
 [c892]: #SB-EXT:SYMBOL-PACKAGE-LOCKED-ERROR%20CONDITION "SB-EXT:SYMBOL-PACKAGE-LOCKED-ERROR CONDITION"
 
-[c8c1]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_n.htm#namespace "\"namespace\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[c8c1]: https://metaspec.dev/chap-26.html#gl_n.htm#namespace "\"namespace\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[c93f]: http://www.lispworks.com/documentation/HyperSpec/Body/s_unwind.htm "UNWIND-PROTECT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[c93f]: https://metaspec.dev/s_unwind-protect.html "UNWIND-PROTECT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [c97f]: #SB-EXT:PROCESS-ALIVE-P%20FUNCTION "SB-EXT:PROCESS-ALIVE-P FUNCTION"
 
@@ -21919,7 +21919,7 @@ learn about Common Lisp, some books stand out:
 
 [cab3]: #SB-ALIEN:ENUM%20DREF:FOREIGN-TYPE "SB-ALIEN:ENUM DREF:FOREIGN-TYPE"
 
-[cac1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_er.htm "SIMPLE-ERROR (MGL-PAX:CLHS CONDITION)"
+[cac1]: https://metaspec.dev/t_simple-error.html "SIMPLE-ERROR (MGL-PAX:CLHS CONDITION)"
 
 [cb60]: #SB-CONCURRENCY:QUEUE%20STRUCTURE "SB-CONCURRENCY:QUEUE STRUCTURE"
 
@@ -21931,31 +21931,31 @@ learn about Common Lisp, some books stand out:
 
 [cd51]: #SB-ALIEN:INT%20DREF:FOREIGN-TYPE "SB-ALIEN:INT DREF:FOREIGN-TYPE"
 
-[cd68]: http://www.lispworks.com/documentation/HyperSpec/Body/t_ratio.htm "RATIO (MGL-PAX:CLHS CLASS)"
+[cd68]: https://metaspec.dev/t_ratio.html "RATIO (MGL-PAX:CLHS CLASS)"
 
 [ce81]: #SB-MANUAL:@DEPRECATION-EXAMPLES%20MGL-PAX:SECTION "Deprecation Examples"
 
 [cecd]: #SB-MANUAL:@UNICODE-SUPPORT%20MGL-PAX:SECTION "Unicode Support"
 
-[cee6]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_5.htm "SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"
+[cee6]: https://metaspec.dev/f_symbol-value.html "SYMBOL-VALUE (MGL-PAX:CLHS FUNCTION)"
 
 [cf07]: #SB-MANUAL:@SB-SIMD-LOADS-AND-STORES%20MGL-PAX:SECTION "Loads and Stores"
 
-[cf46]: http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm "LONG-FLOAT (MGL-PAX:CLHS TYPE)"
+[cf46]: https://metaspec.dev/t_short-float.html "LONG-FLOAT (MGL-PAX:CLHS TYPE)"
 
 [cfa8]: #SB-MANUAL:@BREAKPOINT-COMMANDS%20MGL-PAX:SECTION "Breakpoint Commands"
 
-[cfbd]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "/= (MGL-PAX:CLHS FUNCTION)"
+[cfbd]: https://metaspec.dev/f_eq_2.html "/= (MGL-PAX:CLHS FUNCTION)"
 
 [cfdf]: #SB-MANUAL:@BARRIERS%20MGL-PAX:SECTION "Barriers"
 
-[d07c]: http://www.lispworks.com/documentation/HyperSpec/Body/d_declar.htm "DECLARATION (MGL-PAX:CLHS DECLARATION)"
+[d07c]: https://metaspec.dev/d_declaration.html "DECLARATION (MGL-PAX:CLHS DECLARATION)"
 
 [d116]: #SB-POSIX:FILE-DESCRIPTOR%20TYPE "SB-POSIX:FILE-DESCRIPTOR TYPE"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
-[d234]: http://www.lispworks.com/documentation/HyperSpec/Body/v_ld_pns.htm "*LOAD-TRUENAME* (MGL-PAX:CLHS VARIABLE)"
+[d234]: https://metaspec.dev/v_stload-pathnamest.html "*LOAD-TRUENAME* (MGL-PAX:CLHS VARIABLE)"
 
 [d240]: #SB-GRAY:STREAM-WRITE-SEQUENCE%20GENERIC-FUNCTION "SB-GRAY:STREAM-WRITE-SEQUENCE GENERIC-FUNCTION"
 
@@ -21963,7 +21963,7 @@ learn about Common Lisp, some books stand out:
 
 [d293]: #SB-MANUAL:@EXTERNAL-FORMATS%20MGL-PAX:SECTION "External Formats"
 
-[d2d8]: http://www.lispworks.com/documentation/HyperSpec/Body/s_block.htm "BLOCK (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[d2d8]: https://metaspec.dev/s_block.html "BLOCK (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [d32d]: #SB-ALIEN:DEFINE-ALIEN-CALLABLE%20MGL-PAX:MACRO "SB-ALIEN:DEFINE-ALIEN-CALLABLE MGL-PAX:MACRO"
 
@@ -21971,9 +21971,9 @@ learn about Common Lisp, some books stand out:
 
 [d3c0]: #SB-MANUAL:@COMMERCIAL-SUPPORT%20MGL-PAX:SECTION "Commercial Support"
 
-[d3da]: http://www.lispworks.com/documentation/HyperSpec/Body/f_provid.htm "REQUIRE (MGL-PAX:CLHS FUNCTION)"
+[d3da]: https://metaspec.dev/f_provide.html "REQUIRE (MGL-PAX:CLHS FUNCTION)"
 
-[d3e1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_procla.htm "PROCLAIM (MGL-PAX:CLHS FUNCTION)"
+[d3e1]: https://metaspec.dev/f_proclaim.html "PROCLAIM (MGL-PAX:CLHS FUNCTION)"
 
 [d3ed]: #SB-POSIX:FILENAME-DESIGNATOR%20TYPE "SB-POSIX:FILENAME-DESIGNATOR TYPE"
 
@@ -21981,7 +21981,7 @@ learn about Common Lisp, some books stand out:
 
 [d41e]: #SB-MANUAL:@GRAY-STREAMS-CLASSES%20MGL-PAX:SECTION "Gray Streams classes"
 
-[d451]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_pr.htm "PRINT (MGL-PAX:CLHS FUNCTION)"
+[d451]: https://metaspec.dev/f_write.html "PRINT (MGL-PAX:CLHS FUNCTION)"
 
 [d4fc]: #SB-MANUAL:@SB-POSIX-LISP-OBJECTS-AND-C-STRUCTURES%20MGL-PAX:SECTION "Lisp Objects and C structures"
 
@@ -21989,23 +21989,23 @@ learn about Common Lisp, some books stand out:
 
 [d59d]: #SB-MANUAL:@SB-CONCURRENCY-FRLOCKS%20MGL-PAX:SECTION "Fast Read Locks"
 
-[d5a2]: http://www.lispworks.com/documentation/HyperSpec/Body/f_car_c.htm "CAR (MGL-PAX:CLHS FUNCTION)"
+[d5a2]: https://metaspec.dev/f_car.html "CAR (MGL-PAX:CLHS FUNCTION)"
 
-[d5a9]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stream.htm "STREAM (MGL-PAX:CLHS CLASS)"
+[d5a9]: https://metaspec.dev/t_stream.html "STREAM (MGL-PAX:CLHS CLASS)"
 
 [d5b0]: #SB-MANUAL:@CONTRIBUTING%20MGL-PAX:SECTION "Contributing"
 
 [d5fd]: #SB-MANUAL:@UNDERSTANDING-COMPILER-DIAGNOSTICS%20MGL-PAX:SECTION "Understanding Compiler Diagnostics"
 
-[d64d]: http://www.lispworks.com/documentation/HyperSpec/Body/f_svref.htm "SVREF (MGL-PAX:CLHS FUNCTION)"
+[d64d]: https://metaspec.dev/f_svref.html "SVREF (MGL-PAX:CLHS FUNCTION)"
 
 [d6aa]: #SB-GRAY:FUNDAMENTAL-CHARACTER-INPUT-STREAM%20CLASS "SB-GRAY:FUNDAMENTAL-CHARACTER-INPUT-STREAM CLASS"
 
-[d6c7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_unionc.htm "UNION (MGL-PAX:CLHS FUNCTION)"
+[d6c7]: https://metaspec.dev/f_union.html "UNION (MGL-PAX:CLHS FUNCTION)"
 
 [d7be]: #SB-MANUAL:@COMMON-LISP-BOOKS%20MGL-PAX:SECTION "Common Lisp Books"
 
-[d813]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_fro.htm "READ-FROM-STRING (MGL-PAX:CLHS FUNCTION)"
+[d813]: https://metaspec.dev/f_read-from-string.html "READ-FROM-STRING (MGL-PAX:CLHS FUNCTION)"
 
 [d8d0]: #SB-MANUAL:@WHY-DEPRECATE%3F%20MGL-PAX:SECTION "Why Deprecate?"
 
@@ -22015,9 +22015,9 @@ learn about Common Lisp, some books stand out:
 
 [da1d]: #SB-CONCURRENCY:GATE%20STRUCTURE "SB-CONCURRENCY:GATE STRUCTURE"
 
-[da60]: http://www.lispworks.com/documentation/HyperSpec/Body/e_file_e.htm "FILE-ERROR (MGL-PAX:CLHS CONDITION)"
+[da60]: https://metaspec.dev/t_file-error.html "FILE-ERROR (MGL-PAX:CLHS CONDITION)"
 
-[daac]: http://www.lispworks.com/documentation/HyperSpec/Body/f_subtpp.htm "SUBTYPEP (MGL-PAX:CLHS FUNCTION)"
+[daac]: https://metaspec.dev/f_subtypep.html "SUBTYPEP (MGL-PAX:CLHS FUNCTION)"
 
 [daf5]: #SB-MANUAL:@LOCAL-FUNCTION-TYPE-INFERENCE%20MGL-PAX:SECTION "Local Function Type Inference"
 
@@ -22025,17 +22025,17 @@ learn about Common Lisp, some books stand out:
 
 [db0e]: #SB-EXT:ALWAYS-BOUND%20DECLARATION "SB-EXT:ALWAYS-BOUND DECLARATION"
 
-[db3f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_rnd.htm "MAKE-RANDOM-STATE (MGL-PAX:CLHS FUNCTION)"
+[db3f]: https://metaspec.dev/f_make-random-state.html "MAKE-RANDOM-STATE (MGL-PAX:CLHS FUNCTION)"
 
 [db73]: #SB-GRAY:STREAM-READ-LINE%20GENERIC-FUNCTION "SB-GRAY:STREAM-READ-LINE GENERIC-FUNCTION"
 
 [db7a]: #SB-MANUAL:@STATISTICAL-PROFILER%20MGL-PAX:SECTION "Statistical Profiler"
 
-[db8c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_bignum.htm "BIGNUM (MGL-PAX:CLHS TYPE)"
+[db8c]: https://metaspec.dev/t_bignum.html "BIGNUM (MGL-PAX:CLHS TYPE)"
 
 [dc36]: #SB-MANUAL:@FIXNUMS%20MGL-PAX:SECTION "Fixnums"
 
-[dc3d]: http://www.lispworks.com/documentation/HyperSpec/Body/t_smp_ve.htm "SIMPLE-VECTOR (MGL-PAX:CLHS TYPE)"
+[dc3d]: https://metaspec.dev/t_simple-vector.html "SIMPLE-VECTOR (MGL-PAX:CLHS TYPE)"
 
 [dcc9]: #SB-MANUAL:@DEBUGGING-SESSIONS%20MGL-PAX:SECTION "Debugging Sessions"
 
@@ -22043,21 +22043,21 @@ learn about Common Lisp, some books stand out:
 
 [dcf3]: #SB-MANUAL:@SOURCE-DISTRIBUTION%20MGL-PAX:SECTION "Source Distribution"
 
-[dd55]: http://www.lispworks.com/documentation/HyperSpec/Body/t_and.htm "AND (MGL-PAX:CLHS TYPE)"
+[dd55]: https://metaspec.dev/t_and.html "AND (MGL-PAX:CLHS TYPE)"
 
 [dd74]: #SB-MANUAL:@AMOP-COMPATIBILITY-OF-METAOBJECT-PROTOCOL%20MGL-PAX:SECTION "AMOP Compatibility of Metaobject Protocol"
 
-[dd7a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_cha.htm "READ-CHAR (MGL-PAX:CLHS FUNCTION)"
+[dd7a]: https://metaspec.dev/f_read-char.html "READ-CHAR (MGL-PAX:CLHS FUNCTION)"
 
 [dd87]: #SB-MANUAL:@SB-SIMD-CONSTRUCTORS%20MGL-PAX:SECTION "Constructors"
 
 [de0a]: #SB-ALIEN:MAKE-ALIEN-STRING%20FUNCTION "SB-ALIEN:MAKE-ALIEN-STRING FUNCTION"
 
-[de40]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cp_seq.htm "COPY-SEQ (MGL-PAX:CLHS FUNCTION)"
+[de40]: https://metaspec.dev/f_copy-seq.html "COPY-SEQ (MGL-PAX:CLHS FUNCTION)"
 
-[de46]: http://www.lispworks.com/documentation/HyperSpec/Body/e_floa_1.htm "FLOATING-POINT-INEXACT (MGL-PAX:CLHS CONDITION)"
+[de46]: https://metaspec.dev/t_floating-point-inexact.html "FLOATING-POINT-INEXACT (MGL-PAX:CLHS CONDITION)"
 
-[de5c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_invoke.htm "INVOKE-DEBUGGER (MGL-PAX:CLHS FUNCTION)"
+[de5c]: https://metaspec.dev/f_invoke-debugger.html "INVOKE-DEBUGGER (MGL-PAX:CLHS FUNCTION)"
 
 [de7a]: #SB-MANUAL:@UNUSED-EXPRESSION-ELIMINATION%20MGL-PAX:SECTION "Unused Expression Elimination"
 
@@ -22071,7 +22071,7 @@ learn about Common Lisp, some books stand out:
 
 [e009]: #SB-EXT:SEED-RANDOM-STATE%20FUNCTION "SB-EXT:SEED-RANDOM-STATE FUNCTION"
 
-[e012]: http://www.lispworks.com/documentation/HyperSpec/Body/f_car_c.htm "CDR (MGL-PAX:CLHS FUNCTION)"
+[e012]: https://metaspec.dev/f_car.html "CDR (MGL-PAX:CLHS FUNCTION)"
 
 [e030]: #SB-MANUAL:@EXTENDED-SLOT-ACCESS%20MGL-PAX:SECTION "Extended Slot Access"
 
@@ -22079,17 +22079,17 @@ learn about Common Lisp, some books stand out:
 
 [e0fd]: #SB-CONCURRENCY:WAIT-ON-GATE%20FUNCTION "SB-CONCURRENCY:WAIT-ON-GATE FUNCTION"
 
-[e113]: http://www.lispworks.com/documentation/HyperSpec/Body/f_nthcdr.htm "NTHCDR (MGL-PAX:CLHS FUNCTION)"
+[e113]: https://metaspec.dev/f_nthcdr.html "NTHCDR (MGL-PAX:CLHS FUNCTION)"
 
-[e11a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_get__1.htm "GET-INTERNAL-RUN-TIME (MGL-PAX:CLHS FUNCTION)"
+[e11a]: https://metaspec.dev/f_get-internal-run-time.html "GET-INTERNAL-RUN-TIME (MGL-PAX:CLHS FUNCTION)"
 
 [e1d1]: #SB-EXT:*BLOCK-COMPILE-DEFAULT*%20VARIABLE "SB-EXT:*BLOCK-COMPILE-DEFAULT* VARIABLE"
 
-[e1fa]: http://www.lispworks.com/documentation/HyperSpec/Issues/iss176_w.htm "\"ISSUE:FUNCTION-TYPE-ARGUMENT-TYPE-SEMANTICS\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[e1fa]: https://metaspec.dev/i_function-type-argument-type-semantics.html "\"ISSUE:FUNCTION-TYPE-ARGUMENT-TYPE-SEMANTICS\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[e22b]: http://www.lispworks.com/documentation/HyperSpec/Body/f_aref.htm "AREF (MGL-PAX:CLHS FUNCTION)"
+[e22b]: https://metaspec.dev/f_aref.html "AREF (MGL-PAX:CLHS FUNCTION)"
 
-[e258]: http://www.lispworks.com/documentation/HyperSpec/Body/m_incf_.htm "INCF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[e258]: https://metaspec.dev/m_incf.html "INCF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [e297]: #SB-THREAD:MUTEX-OWNER%20FUNCTION "SB-THREAD:MUTEX-OWNER FUNCTION"
 
@@ -22097,29 +22097,29 @@ learn about Common Lisp, some books stand out:
 
 [e2a7]: #SB-THREAD:MUTEX%20STRUCTURE "SB-THREAD:MUTEX STRUCTURE"
 
-[e2d1]: http://www.lispworks.com/documentation/HyperSpec/Body/t_or.htm "OR (MGL-PAX:CLHS TYPE)"
+[e2d1]: https://metaspec.dev/t_or.html "OR (MGL-PAX:CLHS TYPE)"
 
 [e30a]: #SB-MANUAL:@METAOBJECT-PROTOCOL%20MGL-PAX:SECTION "Metaobject Protocol"
 
-[e30b]: http://www.lispworks.com/documentation/HyperSpec/Body/f_comput.htm "COMPUTE-APPLICABLE-METHODS (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[e30b]: https://metaspec.dev/f_compute-applicable-methods.html "COMPUTE-APPLICABLE-METHODS (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [e3d5]: #SB-SYS:SYSTEM-AREA-POINTER%20CLASS "SB-SYS:SYSTEM-AREA-POINTER CLASS"
 
 [e494]: #SB-MANUAL:@INITIALIZATION-AND-EXIT-HOOKS%20MGL-PAX:SECTION "Initialization and Exit Hooks"
 
-[e52f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq_sle.htm "= (MGL-PAX:CLHS FUNCTION)"
+[e52f]: https://metaspec.dev/f_eq_2.html "= (MGL-PAX:CLHS FUNCTION)"
 
 [e5a1]: #SB-GRAY:FUNDAMENTAL-BINARY-STREAM%20CLASS "SB-GRAY:FUNDAMENTAL-BINARY-STREAM CLASS"
 
-[e5af]: http://www.lispworks.com/documentation/HyperSpec/Body/t_symbol.htm "SYMBOL (MGL-PAX:CLHS CLASS)"
+[e5af]: https://metaspec.dev/t_symbol.html "SYMBOL (MGL-PAX:CLHS CLASS)"
 
-[e5fc]: http://www.lispworks.com/documentation/HyperSpec/Body/f_assocc.htm "ASSOC (MGL-PAX:CLHS FUNCTION)"
+[e5fc]: https://metaspec.dev/f_assoc.html "ASSOC (MGL-PAX:CLHS FUNCTION)"
 
-[e608]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stu_cl.htm "STRUCTURE-CLASS (MGL-PAX:CLHS CLASS)"
+[e608]: https://metaspec.dev/t_structure-class.html "STRUCTURE-CLASS (MGL-PAX:CLHS CLASS)"
 
-[e725]: http://www.lispworks.com/documentation/HyperSpec/Body/m_step.htm "STEP (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[e725]: https://metaspec.dev/m_step.html "STEP (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[e760]: http://www.lispworks.com/documentation/HyperSpec/Body/s_throw.htm "THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[e760]: https://metaspec.dev/s_throw.html "THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [e761]: #SB-MANUAL:@EXSEQ-SIMPLE-ITERATOR-PROTOCOL%20MGL-PAX:SECTION "Simple Iterator Protocol"
 
@@ -22129,7 +22129,7 @@ learn about Common Lisp, some books stand out:
 
 [e7bf]: #WITH-COMPILATION-UNIT%20MGL-PAX:MACRO "WITH-COMPILATION-UNIT MGL-PAX:MACRO"
 
-[e7ee]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*STANDARD-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
+[e7ee]: https://metaspec.dev/v_stdebug-iost.html "*STANDARD-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
 [e7f0]: #SB-MANUAL:@THREADING%2FMISCELLANEOUS-OPERATIONS%20MGL-PAX:SECTION "Miscellaneous Operations"
 
@@ -22139,21 +22139,21 @@ learn about Common Lisp, some books stand out:
 
 [e8a0]: #SB-THREAD:MAIN-THREAD-P%20FUNCTION "SB-THREAD:MAIN-THREAD-P FUNCTION"
 
-[e8d7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_endp.htm "ENDP (MGL-PAX:CLHS FUNCTION)"
+[e8d7]: https://metaspec.dev/f_endp.html "ENDP (MGL-PAX:CLHS FUNCTION)"
 
-[e924]: http://www.lispworks.com/documentation/HyperSpec/Body/f_macro_.htm "MACRO-FUNCTION (MGL-PAX:CLHS FUNCTION)"
+[e924]: https://metaspec.dev/f_macro-function.html "MACRO-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 
-[e945]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_by.htm "READ-BYTE (MGL-PAX:CLHS FUNCTION)"
+[e945]: https://metaspec.dev/f_read-byte.html "READ-BYTE (MGL-PAX:CLHS FUNCTION)"
 
-[e964]: http://www.lispworks.com/documentation/HyperSpec/Body/f_slt_ma.htm "SLOT-MAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
+[e964]: https://metaspec.dev/f_slot-makunbound.html "SLOT-MAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
 
-[ea6c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_smp_st.htm "SIMPLE-STRING (MGL-PAX:CLHS TYPE)"
+[ea6c]: https://metaspec.dev/t_simple-string.html "SIMPLE-STRING (MGL-PAX:CLHS TYPE)"
 
 [eab4]: #SB-MANUAL:@COMPILER%20MGL-PAX:SECTION "Compiler"
 
-[eac1]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defstr.htm "DEFSTRUCT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[eac1]: https://metaspec.dev/m_defstruct.html "DEFSTRUCT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[ead6]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defcla.htm "DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[ead6]: https://metaspec.dev/m_defclass.html "DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [eaf9]: #SB-MANUAL:@LET-CALL%20MGL-PAX:SECTION "Let Call"
 
@@ -22161,9 +22161,9 @@ learn about Common Lisp, some books stand out:
 
 [eb59]: #SB-MANUAL:@MAPPING-AND-ITERATION%20MGL-PAX:SECTION "Mapping and Iteration"
 
-[ebb7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_hash_5.htm "HASH-TABLE-TEST (MGL-PAX:CLHS FUNCTION)"
+[ebb7]: https://metaspec.dev/f_hash-table-test.html "HASH-TABLE-TEST (MGL-PAX:CLHS FUNCTION)"
 
-[ebea]: http://www.lispworks.com/documentation/HyperSpec/Body/m_declai.htm "DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[ebea]: https://metaspec.dev/m_declaim.html "DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [ebf7]: #SB-POSIX:FILE-DESCRIPTOR-DESIGNATOR%20TYPE "SB-POSIX:FILE-DESCRIPTOR-DESIGNATOR TYPE"
 
@@ -22171,27 +22171,27 @@ learn about Common Lisp, some books stand out:
 
 [ec2e]: #SB-MANUAL:@TAIL-CALL%20MGL-PAX:SECTION "Tail Call"
 
-[edce]: http://www.lispworks.com/documentation/HyperSpec/Body/f_logand.htm "LOGNOT (MGL-PAX:CLHS FUNCTION)"
+[edce]: https://metaspec.dev/f_logand.html "LOGNOT (MGL-PAX:CLHS FUNCTION)"
 
-[ee36]: http://www.lispworks.com/documentation/HyperSpec/Body/f_char_.htm "CHAR (MGL-PAX:CLHS FUNCTION)"
+[ee36]: https://metaspec.dev/f_char.html "CHAR (MGL-PAX:CLHS FUNCTION)"
 
-[ee75]: http://www.lispworks.com/documentation/HyperSpec/Body/v_break_.htm "*BREAK-ON-SIGNALS* (MGL-PAX:CLHS VARIABLE)"
+[ee75]: https://metaspec.dev/v_stbreak-on-signalsst.html "*BREAK-ON-SIGNALS* (MGL-PAX:CLHS VARIABLE)"
 
-[eea4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fdefin.htm "FDEFINITION (MGL-PAX:CLHS FUNCTION)"
+[eea4]: https://metaspec.dev/f_fdefinition.html "FDEFINITION (MGL-PAX:CLHS FUNCTION)"
 
 [eec4]: #SB-MANUAL:@GC-INTROSPECTION-AND-TUNING%20MGL-PAX:SECTION "GC Introspection and Tuning"
 
-[eee2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_float.htm "FLOAT (MGL-PAX:CLHS NIL)"
+[eee2]: https://metaspec.dev/x_float.html "FLOAT (MGL-PAX:CLHS NIL)"
 
 [ef5a]: #SB-MANUAL:@SB-SIMD-CONDITIONALS%20MGL-PAX:SECTION "Conditionals"
 
 [ef88]: #SB-EXT:*MUFFLED-WARNINGS*%20VARIABLE "SB-EXT:*MUFFLED-WARNINGS* VARIABLE"
 
-[efe2]: http://www.lispworks.com/documentation/HyperSpec/Body/t_generi.htm "GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
+[efe2]: https://metaspec.dev/t_generic-function.html "GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
 
 [effb]: #SB-MANUAL:@TYPE-RESTRICTIONS%20MGL-PAX:SECTION "Type Restrictions"
 
-[f044]: http://www.lispworks.com/documentation/HyperSpec/Body/a_ration.htm "RATIONAL (MGL-PAX:CLHS NIL)"
+[f044]: https://metaspec.dev/x_rational.html "RATIONAL (MGL-PAX:CLHS NIL)"
 
 [f0db]: #SB-MANUAL:@PACKAGE-LOCK-VIOLATIONS%20MGL-PAX:SECTION "Package Lock Violations"
 
@@ -22201,15 +22201,15 @@ learn about Common Lisp, some books stand out:
 
 [f17f]: #SB-ALIEN:DEFINE-ALIEN-TYPE%20MGL-PAX:MACRO "SB-ALIEN:DEFINE-ALIEN-TYPE MGL-PAX:MACRO"
 
-[f275]: http://www.lispworks.com/documentation/HyperSpec/Body/f_list_.htm "LIST* (MGL-PAX:CLHS FUNCTION)"
+[f275]: https://metaspec.dev/f_list.html "LIST* (MGL-PAX:CLHS FUNCTION)"
 
 [f2cd]: #SINGLE-FLOAT%20DREF:FOREIGN-TYPE "SINGLE-FLOAT DREF:FOREIGN-TYPE"
 
-[f2e5]: http://www.lispworks.com/documentation/HyperSpec/Body/s_go.htm "GO (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f2e5]: https://metaspec.dev/s_go.html "GO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [f2ea]: #SB-MANUAL:@OPERATIONS-SUPPORTING-TIMEOUTS-AND-DEADLINES%20MGL-PAX:SECTION "Operations Supporting Timeouts and Deadlines"
 
-[f2f5]: http://www.lispworks.com/documentation/HyperSpec/Body/e_smp_cn.htm "SIMPLE-CONDITION (MGL-PAX:CLHS CONDITION)"
+[f2f5]: https://metaspec.dev/t_simple-condition.html "SIMPLE-CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [f3cc]: #SB-INTROSPECT:FIND-DEFINITION-SOURCES-BY-NAME%20FUNCTION "SB-INTROSPECT:FIND-DEFINITION-SOURCES-BY-NAME FUNCTION"
 
@@ -22217,7 +22217,7 @@ learn about Common Lisp, some books stand out:
 
 [f432]: #SB-MANUAL:@COERCING-FOREIGN-VALUES%20MGL-PAX:SECTION "Coercing Foreign Values"
 
-[f472]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f472]: https://metaspec.dev/m_defun.html "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [f474]: #SB-MANUAL:@DEFAULT-TOPLEVEL%20MGL-PAX:SECTION "Default Toplevel"
 
@@ -22269,17 +22269,17 @@ learn about Common Lisp, some books stand out:
 
 [fd3d]: #SB-MANUAL:@SPECIALIZED-ARRAYS%20MGL-PAX:SECTION "Specialized Arrays"
 
-[fd8a]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pl.htm "+ (MGL-PAX:CLHS FUNCTION)"
+[fd8a]: https://metaspec.dev/f_pl.html "+ (MGL-PAX:CLHS FUNCTION)"
 
 [fdf7]: #SB-ALIEN:C-STRING%20DREF:FOREIGN-TYPE "SB-ALIEN:C-STRING DREF:FOREIGN-TYPE"
 
 [fe40]: #SB-GRAY:STREAM-READ-CHAR-NO-HANG%20GENERIC-FUNCTION "SB-GRAY:STREAM-READ-CHAR-NO-HANG GENERIC-FUNCTION"
 
-[fe58]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rd_rd.htm "READ (MGL-PAX:CLHS FUNCTION)"
+[fe58]: https://metaspec.dev/f_read.html "READ (MGL-PAX:CLHS FUNCTION)"
 
 [fe9c]: #SB-MANUAL:@TRACING-LIVE-OBJECTS-BACK-TO-ROOTS%20MGL-PAX:SECTION "Tracing Live Objects Back to Roots"
 
-[fe9f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rest.htm "REST (MGL-PAX:CLHS FUNCTION)"
+[fe9f]: https://metaspec.dev/f_rest.html "REST (MGL-PAX:CLHS FUNCTION)"
 
 [fef5]: #SB-MANUAL:@INET-DOMAIN-SOCKETS%20MGL-PAX:SECTION "INET Domain Sockets"
 

@@ -3159,17 +3159,17 @@ the details, see the Elisp function `slime-goto-source-location`.
     The value of this macro form is a function of no arguments that
     returns its own [`source-location`][32da].
 
-[006c]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defi_4.htm "DEFINE-METHOD-COMBINATION (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[006c]: https://metaspec.dev/m_define-method-combination.html "DEFINE-METHOD-COMBINATION (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [00d4]: #MGL-PAX:ACCESSOR%20MGL-PAX:LOCATIVE "MGL-PAX:ACCESSOR MGL-PAX:LOCATIVE"
 
 [021a]: #%22dref%22%20ASDF%2FSYSTEM:SYSTEM "\"dref\" ASDF/SYSTEM:SYSTEM"
 
-[023a]: http://www.lispworks.com/documentation/HyperSpec/Issues/iss049_w.htm "\"ISSUE:CLOS-CONDITIONS\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[023a]: https://metaspec.dev/i_clos-conditions.html "\"ISSUE:CLOS-CONDITIONS\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[0376]: http://www.lispworks.com/documentation/HyperSpec/Body/a_member.htm "MEMBER (MGL-PAX:CLHS NIL)"
+[0376]: https://metaspec.dev/x_member.html "MEMBER (MGL-PAX:CLHS NIL)"
 
-[059c]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_o.htm#ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[059c]: https://metaspec.dev/chap-26.html#gl_o.htm#ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [0617]: #DREF:XREF%3D%20FUNCTION "DREF:XREF= FUNCTION"
 
@@ -3185,19 +3185,19 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [0c7e]: #%22dref%2Ffull%22%20ASDF%2FSYSTEM:SYSTEM "\"dref/full\" ASDF/SYSTEM:SYSTEM"
 
-[0d07]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_2.htm "SYMBOL-NAME (MGL-PAX:CLHS FUNCTION)"
+[0d07]: https://metaspec.dev/f_symbol-name.html "SYMBOL-NAME (MGL-PAX:CLHS FUNCTION)"
 
 [0db5]: #DREF-EXT:SETF-DREF%20CLASS "DREF-EXT:SETF-DREF CLASS"
 
 [0fa3]: pax-manual.md#MGL-PAX:@LOCATIVE-ALIASES%20MGL-PAX:SECTION "Locative Aliases"
 
-[0ff7]: http://www.lispworks.com/documentation/HyperSpec/Body/04_.htm "\"4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[0ff7]: https://metaspec.dev/chap-4.html "\"4\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [1048]: #DREF:BACKEND%20FUNCTION "DREF:BACKEND FUNCTION"
 
 [10a7]: #DREF-EXT:CHECK-LOCATIVE-ARGS%20MGL-PAX:MACRO "DREF-EXT:CHECK-LOCATIVE-ARGS MGL-PAX:MACRO"
 
-[119e]: http://www.lispworks.com/documentation/HyperSpec/Body/t_fn.htm "FUNCTION (MGL-PAX:CLHS CLASS)"
+[119e]: https://metaspec.dev/t_function.html "FUNCTION (MGL-PAX:CLHS CLASS)"
 
 [1281]: #DREF:DEFSTRUCT*%20MGL-PAX:MACRO "DREF:DEFSTRUCT* MGL-PAX:MACRO"
 
@@ -3207,13 +3207,13 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [14a4]: #DREF:BACKEND%20SETF "DREF:BACKEND SETF"
 
-[14cb]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defmac.htm "DEFMACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[14cb]: https://metaspec.dev/m_defmacro.html "DEFMACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [14ea]: #DREF:@REFERENCES%20MGL-PAX:SECTION "References"
 
 [1538]: #DREF:XREF%20CLASS "DREF:XREF CLASS"
 
-[1574]: http://www.lispworks.com/documentation/HyperSpec/Body/s_declar.htm "DECLARE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[1574]: https://metaspec.dev/a_declare.html "DECLARE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [16b6]: #DREF-EXT:DEFINE-LOCATOR%20MGL-PAX:MACRO "DREF-EXT:DEFINE-LOCATOR MGL-PAX:MACRO"
 
@@ -3229,13 +3229,13 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [1d59]: #DREF:@FUNCTIONLIKE-LOCATIVES%20MGL-PAX:SECTION "Locatives for Functions and Methods"
 
-[1d5a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_pkg.htm "PACKAGE (MGL-PAX:CLHS CLASS)"
+[1d5a]: https://metaspec.dev/t_package.html "PACKAGE (MGL-PAX:CLHS CLASS)"
 
 [1db8]: #DREF-EXT:SORT-REFERENCES%20FUNCTION "DREF-EXT:SORT-REFERENCES FUNCTION"
 
 [1e36]: #DREF:DREF-NAME%20%28MGL-PAX:READER%20DREF:DREF%29 "DREF:DREF-NAME (MGL-PAX:READER DREF:DREF)"
 
-[1f37]: http://www.lispworks.com/documentation/HyperSpec/Body/t_class.htm "CLASS (MGL-PAX:CLHS CLASS)"
+[1f37]: https://metaspec.dev/t_class.html "CLASS (MGL-PAX:CLHS CLASS)"
 
 [2060]: #CLASS%20MGL-PAX:LOCATIVE "CLASS MGL-PAX:LOCATIVE"
 
@@ -3243,9 +3243,9 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [2143]: #DREF:@DEFINITION%20MGL-PAX:GLOSSARY-TERM "definition"
 
-[23a8]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#defining_form "\"defining form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[23a8]: https://metaspec.dev/chap-26.html#gl_d.htm#defining_form "\"defining form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[23d5]: http://www.lispworks.com/documentation/HyperSpec/Body/m_define.htm "DEFINE-COMPILER-MACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[23d5]: https://metaspec.dev/m_define-compiler-macro.html "DEFINE-COMPILER-MACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [2415]: pax-manual.md "PAX Manual"
 
@@ -3257,15 +3257,15 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [292a]: pax-manual.md#MGL-PAX:@PAX-LOCATIVES%20MGL-PAX:SECTION "PAX Locatives"
 
-[29a1]: http://www.lispworks.com/documentation/HyperSpec/Body/07_fb.htm "\"7.6.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[29a1]: https://metaspec.dev/chap-7.html#sec_7_6_2 "\"7.6.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [2ab8]: #DREF-EXT:CALL-LOOKUP%20MGL-PAX:MACRO "DREF-EXT:CALL-LOOKUP MGL-PAX:MACRO"
 
-[2b8b]: http://www.lispworks.com/documentation/HyperSpec/Body/t_satisf.htm "SATISFIES (MGL-PAX:CLHS TYPE)"
+[2b8b]: https://metaspec.dev/t_satisfies.html "SATISFIES (MGL-PAX:CLHS TYPE)"
 
 [2c45]: #DREF-EXT:METHOD-DREF%20CLASS "DREF-EXT:METHOD-DREF CLASS"
 
-[2ff3]: http://www.lispworks.com/documentation/HyperSpec/Body/f_equalp.htm "EQUALP (MGL-PAX:CLHS FUNCTION)"
+[2ff3]: https://metaspec.dev/f_equalp.html "EQUALP (MGL-PAX:CLHS FUNCTION)"
 
 [30ad]: #DREF:LISP-LOCATIVE-TYPES%20FUNCTION "DREF:LISP-LOCATIVE-TYPES FUNCTION"
 
@@ -3275,15 +3275,15 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [34b9]: #DREF-EXT:SYMBOL-LOCATIVE-DREF%20CLASS "DREF-EXT:SYMBOL-LOCATIVE-DREF CLASS"
 
-[35a2]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[35a2]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[36e9]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[36e9]: https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [3824]: sbcl-manual.md#FUNCTION%20DREF:FOREIGN-TYPE "FUNCTION DREF:FOREIGN-TYPE"
 
-[38a2]: http://www.lispworks.com/documentation/HyperSpec/Body/a_eql.htm "EQL (MGL-PAX:CLHS NIL)"
+[38a2]: https://metaspec.dev/x_eql.html "EQL (MGL-PAX:CLHS NIL)"
 
-[38e4]: http://www.lispworks.com/documentation/HyperSpec/Body/t_rst.htm "RESTART (MGL-PAX:CLHS CLASS)"
+[38e4]: https://metaspec.dev/t_restart.html "RESTART (MGL-PAX:CLHS CLASS)"
 
 [39c2]: #DREF-EXT:SOURCE-LOCATION-BUFFER%20FUNCTION "DREF-EXT:SOURCE-LOCATION-BUFFER FUNCTION"
 
@@ -3291,9 +3291,9 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [3bdc]: #DREF-EXT:MAKE-SOURCE-LOCATION%20FUNCTION "DREF-EXT:MAKE-SOURCE-LOCATION FUNCTION"
 
-[3c8a]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_o.htm#object "\"object\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[3c8a]: https://metaspec.dev/chap-26.html#gl_o.htm#object "\"object\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[3fb5]: http://www.lispworks.com/documentation/HyperSpec/Body/f_equal.htm "EQUAL (MGL-PAX:CLHS FUNCTION)"
+[3fb5]: https://metaspec.dev/f_equal.html "EQUAL (MGL-PAX:CLHS FUNCTION)"
 
 [408d]: #DREF:@CONDITION-SYSTEM-LOCATIVES%20MGL-PAX:SECTION "Locatives for the Condition System"
 
@@ -3301,7 +3301,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [432c]: pax-manual.md#MGL-PAX:DOCUMENT%20FUNCTION "MGL-PAX:DOCUMENT FUNCTION"
 
-[4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[4336]: https://metaspec.dev/chap-3.html#sec_3_4_1 "\"3.4.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [43bd]: #DREF:@REFERENCE%20MGL-PAX:GLOSSARY-TERM "reference"
 
@@ -3309,27 +3309,27 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [462c]: #DREF:@VARIABLELIKE-LOCATIVES%20MGL-PAX:SECTION "Locatives for Variables"
 
-[46c0]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defi_1.htm "DEFINE-SYMBOL-MACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[46c0]: https://metaspec.dev/m_define-symbol-macro.html "DEFINE-SYMBOL-MACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [4796]: #LAMBDA%20MGL-PAX:LOCATIVE "LAMBDA MGL-PAX:LOCATIVE"
 
 [49b5]: #DREF-EXT:DEFINE-LOOKUP%20MGL-PAX:MACRO "DREF-EXT:DEFINE-LOOKUP MGL-PAX:MACRO"
 
-[4b93]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pkg_ni.htm "PACKAGE-NICKNAMES (MGL-PAX:CLHS FUNCTION)"
+[4b93]: https://metaspec.dev/f_package-nicknames.html "PACKAGE-NICKNAMES (MGL-PAX:CLHS FUNCTION)"
 
 [4c16]: #DREF-EXT:@EXTENDING-LOCATE%20MGL-PAX:SECTION "Extending `locate`"
 
-[4dc9]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_p.htm "FIND-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[4dc9]: https://metaspec.dev/f_find-package.html "FIND-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
 [4dd7]: #PACKAGE%20MGL-PAX:LOCATIVE "PACKAGE MGL-PAX:LOCATIVE"
 
 [5119]: pax-manual.md#MGL-PAX:GLOSSARY-TERM%20MGL-PAX:LOCATIVE "MGL-PAX:GLOSSARY-TERM MGL-PAX:LOCATIVE"
 
-[515e]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_c.htm#compound_type_specifier "\"compound type specifier\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[515e]: https://metaspec.dev/chap-26.html#gl_c.htm#compound_type_specifier "\"compound type specifier\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[5191]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_f.htm#function_name "\"function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[5191]: https://metaspec.dev/chap-26.html#gl_f.htm#function_name "\"function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[51c3]: http://www.lispworks.com/documentation/HyperSpec/Body/t_method.htm "METHOD (MGL-PAX:CLHS CLASS)"
+[51c3]: https://metaspec.dev/t_method.html "METHOD (MGL-PAX:CLHS CLASS)"
 
 [5447]: #DREF:XREF-NAME%20%28MGL-PAX:READER%20DREF:XREF%29 "DREF:XREF-NAME (MGL-PAX:READER DREF:XREF)"
 
@@ -3349,7 +3349,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [59cf]: #DREF-EXT:COMPILER-MACRO-DREF%20CLASS "DREF-EXT:COMPILER-MACRO-DREF CLASS"
 
-[5a82]: http://www.lispworks.com/documentation/HyperSpec/Body/f_eq.htm "EQ (MGL-PAX:CLHS FUNCTION)"
+[5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
 [5ab8]: #DREF-EXT:SETF-METHOD-DREF%20CLASS "DREF-EXT:SETF-METHOD-DREF CLASS"
 
@@ -3359,17 +3359,17 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [5df4]: #DREF:SETF-COMPILER-MACRO%20MGL-PAX:LOCATIVE "DREF:SETF-COMPILER-MACRO MGL-PAX:LOCATIVE"
 
-[5ed1]: http://www.lispworks.com/documentation/HyperSpec/Body/v_pkg.htm "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
+[5ed1]: https://metaspec.dev/v_stpackagest.html "*PACKAGE* (MGL-PAX:CLHS VARIABLE)"
 
 [5f91]: #DREF-EXT:DEFINITION-PROPERTY%20FUNCTION "DREF-EXT:DEFINITION-PROPERTY FUNCTION"
 
 [5fc4]: #DREF:@NAME%20MGL-PAX:GLOSSARY-TERM "name"
 
-[6067]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[6067]: https://metaspec.dev/chap-26.html#gl_d.htm#destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[609c]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fmakun.htm "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
+[609c]: https://metaspec.dev/f_fmakunbound.html "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
 
-[62e7]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#dynamic_environment "\"dynamic environment\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[62e7]: https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_environment "\"dynamic environment\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [6334]: #DREF-EXT:LOCATE-ERROR%20CONDITION "DREF-EXT:LOCATE-ERROR CONDITION"
 
@@ -3381,11 +3381,11 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [662d]: #DREF:@BASIC-OPERATIONS%20MGL-PAX:SECTION "Basic Operations"
 
-[66dc]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defset.htm "DEFSETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[66dc]: https://metaspec.dev/m_defsetf.html "DEFSETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [672f]: pax-manual.md#MGL-PAX:SECTION%20MGL-PAX:LOCATIVE "MGL-PAX:SECTION MGL-PAX:LOCATIVE"
 
-[6832]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defmet.htm "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[6832]: https://metaspec.dev/m_defmethod.html "DEFMETHOD (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [68b4]: #DREF-EXT:DEFINE-PSEUDO-LOCATIVE-TYPE%20MGL-PAX:MACRO "DREF-EXT:DEFINE-PSEUDO-LOCATIVE-TYPE MGL-PAX:MACRO"
 
@@ -3395,23 +3395,23 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [6a02]: named-readtables-manual.md#EDITOR-HINTS.NAMED-READTABLES:DEFREADTABLE%20MGL-PAX:MACRO "EDITOR-HINTS.NAMED-READTABLES:DEFREADTABLE MGL-PAX:MACRO"
 
-[6a98]: http://www.lispworks.com/documentation/HyperSpec/Body/f_clas_1.htm "CLASS-OF (MGL-PAX:CLHS FUNCTION)"
+[6a98]: https://metaspec.dev/f_class-of.html "CLASS-OF (MGL-PAX:CLHS FUNCTION)"
 
 [6aa6]: #DREF-EXT:DTYPE-DREF%20CLASS "DREF-EXT:DTYPE-DREF CLASS"
 
 [6c83]: #VARIABLE%20MGL-PAX:LOCATIVE "VARIABLE MGL-PAX:LOCATIVE"
 
-[6d46]: http://www.lispworks.com/documentation/HyperSpec/Body/f_find_m.htm "FIND-METHOD (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[6d46]: https://metaspec.dev/f_find-method.html "FIND-METHOD (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [6e04]: #DECLARATION%20MGL-PAX:LOCATIVE "DECLARATION MGL-PAX:LOCATIVE"
 
-[6e6e]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_pkg.htm "MAKE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[6e6e]: https://metaspec.dev/f_make-package.html "MAKE-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
 [6ec3]: #DREF-EXT:SOURCE-LOCATION-SNIPPET%20FUNCTION "DREF-EXT:SOURCE-LOCATION-SNIPPET FUNCTION"
 
 [6f15]: #DREF:@DISSECTING-REFERENCES%20MGL-PAX:SECTION "Dissecting References"
 
-[6f95]: http://www.lispworks.com/documentation/HyperSpec/Body/f_file_p.htm "FILE-POSITION (MGL-PAX:CLHS FUNCTION)"
+[6f95]: https://metaspec.dev/f_file-position.html "FILE-POSITION (MGL-PAX:CLHS FUNCTION)"
 
 [6fdb]: pax-manual.md#%22mgl-pax%22%20ASDF%2FSYSTEM:SYSTEM "\"mgl-pax\" ASDF/SYSTEM:SYSTEM"
 
@@ -3419,9 +3419,9 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [718a]: named-readtables-manual.md#%22named-readtables%22%20ASDF%2FSYSTEM:SYSTEM "\"named-readtables\" ASDF/SYSTEM:SYSTEM"
 
-[7328]: http://www.lispworks.com/documentation/HyperSpec/Body/f_apropo.htm "APROPOS-LIST (MGL-PAX:CLHS FUNCTION)"
+[7328]: https://metaspec.dev/f_apropos.html "APROPOS-LIST (MGL-PAX:CLHS FUNCTION)"
 
-[7334]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpar.htm "DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[7334]: https://metaspec.dev/m_defparameter.html "DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [7506]: #READTABLE%20MGL-PAX:LOCATIVE "READTABLE MGL-PAX:LOCATIVE"
 
@@ -3435,23 +3435,23 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [7ac8]: #DREF:@LOCATIVE%20MGL-PAX:GLOSSARY-TERM "locative"
 
-[7c9f]: http://www.lispworks.com/documentation/HyperSpec/Body/d_type.htm "TYPE (MGL-PAX:CLHS DECLARATION)"
+[7c9f]: https://metaspec.dev/d_type.html "TYPE (MGL-PAX:CLHS DECLARATION)"
 
 [7e92]: #DREF:DREF%20FUNCTION "DREF:DREF FUNCTION"
 
-[7f9a]: http://www.lispworks.com/documentation/HyperSpec/Body/m_deftp.htm "DEFTYPE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[7f9a]: https://metaspec.dev/m_deftype.html "DEFTYPE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [80a8]: #DREF-EXT:LOCATIVE-TYPE-DIRECT-SUPERS%20FUNCTION "DREF-EXT:LOCATIVE-TYPE-DIRECT-SUPERS FUNCTION"
 
-[817d]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_d.htm#deftype_lambda_list "\"deftype lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[817d]: https://metaspec.dev/chap-26.html#gl_d.htm#deftype_lambda_list "\"deftype lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [8269]: pax-manual.md#MGL-PAX:DOCUMENT-OBJECT*%20GENERIC-FUNCTION "MGL-PAX:DOCUMENT-OBJECT* GENERIC-FUNCTION"
 
 [82e0]: #METHOD-COMBINATION%20MGL-PAX:LOCATIVE "METHOD-COMBINATION MGL-PAX:LOCATIVE"
 
-[830e]: http://www.lispworks.com/documentation/HyperSpec/Body/03_df.htm "\"3.4.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[830e]: https://metaspec.dev/chap-3.html#sec_3_4_6 "\"3.4.6\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[83e1]: http://www.lispworks.com/documentation/HyperSpec/Body/e_cnd.htm "CONDITION (MGL-PAX:CLHS CONDITION)"
+[83e1]: https://metaspec.dev/t_condition.html "CONDITION (MGL-PAX:CLHS CONDITION)"
 
 [840e]: #DREF:XREF-LOCATIVE-TYPE%20FUNCTION "DREF:XREF-LOCATIVE-TYPE FUNCTION"
 
@@ -3461,15 +3461,15 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [85ba]: #DREF:DTYPE%20MGL-PAX:LOCATIVE "DREF:DTYPE MGL-PAX:LOCATIVE"
 
-[867c]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#setf_function_name "\"setf function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[867c]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_function_name "\"setf function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[86cc]: http://www.lispworks.com/documentation/HyperSpec/Body/a_use_va.htm "USE-VALUE (MGL-PAX:CLHS NIL)"
+[86cc]: https://metaspec.dev/x_use-value.html "USE-VALUE (MGL-PAX:CLHS NIL)"
 
 [87fc]: #DREF-EXT:@INITIAL-DEFINITION%20MGL-PAX:SECTION "Initial Definition"
 
 [884d]: #DREF:@BACKENDS%20MGL-PAX:SECTION "Backends"
 
-[8934]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defcon.htm "DEFCONSTANT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[8934]: https://metaspec.dev/m_defconstant.html "DEFCONSTANT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [8f19]: #DREF:LOCATE%20FUNCTION "DREF:LOCATE FUNCTION"
 
@@ -3483,7 +3483,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [951a]: #DREF-EXT:MAP-DEFINITIONS-OF-TYPE%20GENERIC-FUNCTION "DREF-EXT:MAP-DEFINITIONS-OF-TYPE GENERIC-FUNCTION"
 
-[954a]: http://www.lispworks.com/documentation/HyperSpec/Body/t_not.htm "NOT (MGL-PAX:CLHS TYPE)"
+[954a]: https://metaspec.dev/t_not.html "NOT (MGL-PAX:CLHS TYPE)"
 
 [963f]: #DREF:DTYPEP%20FUNCTION "DREF:DTYPEP FUNCTION"
 
@@ -3493,19 +3493,19 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [99b0]: #DREF:LOCATIVE-TYPES%20FUNCTION "DREF:LOCATIVE-TYPES FUNCTION"
 
-[99b05]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[99b05]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[9a71]: http://www.lispworks.com/documentation/HyperSpec/Body/f_specia.htm "SPECIAL-OPERATOR-P (MGL-PAX:CLHS FUNCTION)"
+[9a71]: https://metaspec.dev/f_special-operator-p.html "SPECIAL-OPERATOR-P (MGL-PAX:CLHS FUNCTION)"
 
-[9b12]: http://www.lispworks.com/documentation/HyperSpec/Body/t_intege.htm "INTEGER (MGL-PAX:CLHS CLASS)"
+[9b12]: https://metaspec.dev/t_integer.html "INTEGER (MGL-PAX:CLHS CLASS)"
 
-[9b43]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defpkg.htm "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[9b43]: https://metaspec.dev/m_defpackage.html "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[9b70]: http://www.lispworks.com/documentation/HyperSpec/Body/t_meth_1.htm "METHOD-COMBINATION (MGL-PAX:CLHS CLASS)"
+[9b70]: https://metaspec.dev/t_method-combination.html "METHOD-COMBINATION (MGL-PAX:CLHS CLASS)"
 
 [9bf9]: #DREF:@REVERSE-DEFINITION-ORDER%20MGL-PAX:GLOSSARY-TERM "reverse definition order"
 
-[9caa]: http://www.lispworks.com/documentation/HyperSpec/Body/f_tp_of.htm "TYPE-OF (MGL-PAX:CLHS FUNCTION)"
+[9caa]: https://metaspec.dev/f_type-of.html "TYPE-OF (MGL-PAX:CLHS FUNCTION)"
 
 [9d60]: #DREF-EXT:@EXTENSION-TUTORIAL%20MGL-PAX:SECTION "Extension Tutorial"
 
@@ -3515,21 +3515,21 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [a11d]: #DREF:@LOCATIVE-TYPE%20MGL-PAX:GLOSSARY-TERM "locative type"
 
-[a138]: http://www.lispworks.com/documentation/HyperSpec/Body/m_setf_.htm "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[a138]: https://metaspec.dev/m_setf.html "SETF (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [a22e]: #DREF:DREF-LOCATIVE-TYPE%20FUNCTION "DREF:DREF-LOCATIVE-TYPE FUNCTION"
 
-[a26f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_consta.htm "CONSTANTP (MGL-PAX:CLHS FUNCTION)"
+[a26f]: https://metaspec.dev/f_constantp.html "CONSTANTP (MGL-PAX:CLHS FUNCTION)"
 
 [a459]: #DREF:@DTYPES%20MGL-PAX:SECTION "`dtype`s"
 
-[a51f]: http://www.lispworks.com/documentation/HyperSpec/Body/a_fn.htm "FUNCTION (MGL-PAX:CLHS NIL)"
+[a51f]: https://metaspec.dev/x_function.html "FUNCTION (MGL-PAX:CLHS NIL)"
 
-[a541]: http://www.lispworks.com/documentation/HyperSpec/Body/f_wr_to_.htm "PRINC-TO-STRING (MGL-PAX:CLHS FUNCTION)"
+[a541]: https://metaspec.dev/f_write-to-string.html "PRINC-TO-STRING (MGL-PAX:CLHS FUNCTION)"
 
 [a584]: #DREF:@LINKS-AND-SYSTEMS%20MGL-PAX:SECTION "Links and Systems"
 
-[a657]: http://www.lispworks.com/documentation/HyperSpec/Body/t_atom.htm "ATOM (MGL-PAX:CLHS TYPE)"
+[a657]: https://metaspec.dev/t_atom.html "ATOM (MGL-PAX:CLHS TYPE)"
 
 [a70d]: #DREF:XREF-LOCATIVE%20%28MGL-PAX:READER%20DREF:XREF%29 "DREF:XREF-LOCATIVE (MGL-PAX:READER DREF:XREF)"
 
@@ -3541,7 +3541,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [ad35]: #DREF-EXT:VARIABLE-DREF%20CLASS "DREF-EXT:VARIABLE-DREF CLASS"
 
-[ad78]: http://www.lispworks.com/documentation/HyperSpec/Body/f_format.htm "FORMAT (MGL-PAX:CLHS FUNCTION)"
+[ad78]: https://metaspec.dev/f_format.html "FORMAT (MGL-PAX:CLHS FUNCTION)"
 
 [ad80]: #DREF:@INTRODUCTION%20MGL-PAX:SECTION "Introduction"
 
@@ -3563,9 +3563,9 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [b7fc]: pax-manual.md#MGL-PAX:@APROPOS%20MGL-PAX:SECTION "Apropos"
 
-[b8d5]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_f.htm#format_control "\"format control\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b8d5]: https://metaspec.dev/chap-26.html#gl_f.htm#format_control "\"format control\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[b93c]: http://www.lispworks.com/documentation/HyperSpec/Body/t_string.htm "STRING (MGL-PAX:CLHS CLASS)"
+[b93c]: https://metaspec.dev/t_string.html "STRING (MGL-PAX:CLHS CLASS)"
 
 [ba62]: #FUNCTION%20MGL-PAX:LOCATIVE "FUNCTION MGL-PAX:LOCATIVE"
 
@@ -3585,15 +3585,15 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [c497]: #DREF-EXT:NTH-VALUE-OR-WITH-OBJ-OR-DEF%20MGL-PAX:MACRO "DREF-EXT:NTH-VALUE-OR-WITH-OBJ-OR-DEF MGL-PAX:MACRO"
 
-[c575]: http://www.lispworks.com/documentation/HyperSpec/Body/f_cmp_ma.htm "COMPILER-MACRO-FUNCTION (MGL-PAX:CLHS FUNCTION)"
+[c575]: https://metaspec.dev/f_compiler-macro-function.html "COMPILER-MACRO-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 
-[c5ae]: http://www.lispworks.com/documentation/HyperSpec/Body/f_docume.htm "DOCUMENTATION (MGL-PAX:CLHS GENERIC-FUNCTION)"
+[c5ae]: https://metaspec.dev/f_documentation.html "DOCUMENTATION (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
 [c635]: #DREF:DEFINE-DTYPE%20MGL-PAX:MACRO "DREF:DEFINE-DTYPE MGL-PAX:MACRO"
 
 [c68e]: #DREF-EXT:@CAST-NAME-CHANGE%20MGL-PAX:SECTION "Cast Name Change"
 
-[c7f7]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defgen.htm "DEFGENERIC (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[c7f7]: https://metaspec.dev/m_defgeneric.html "DEFGENERIC (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [c819]: #MGL-PAX:CONSTANT%20MGL-PAX:LOCATIVE "MGL-PAX:CONSTANT MGL-PAX:LOCATIVE"
 
@@ -3607,25 +3607,25 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [cc04f]: #MGL-PAX:READER%20MGL-PAX:LOCATIVE "MGL-PAX:READER MGL-PAX:LOCATIVE"
 
-[cc32]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_m.htm#macro_lambda_list "\"macro lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[cc32]: https://metaspec.dev/chap-26.html#gl_m.htm#macro_lambda_list "\"macro lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [cda7]: #DREF:XREF%20FUNCTION "DREF:XREF FUNCTION"
 
 [cf03]: #DREF-EXT:SORT-LOCATIVE-TYPES%20FUNCTION "DREF-EXT:SORT-LOCATIVE-TYPES FUNCTION"
 
-[d162]: http://www.lispworks.com/documentation/HyperSpec/Body/e_error.htm "ERROR (MGL-PAX:CLHS CONDITION)"
+[d162]: https://metaspec.dev/t_error.html "ERROR (MGL-PAX:CLHS CONDITION)"
 
-[d2cb]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defi_3.htm "DEFINE-SETF-EXPANDER (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[d2cb]: https://metaspec.dev/m_define-setf-expander.html "DEFINE-SETF-EXPANDER (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [d3b3]: #DREF-EXT:RESOLVE*%20GENERIC-FUNCTION "DREF-EXT:RESOLVE* GENERIC-FUNCTION"
 
-[d3e1]: http://www.lispworks.com/documentation/HyperSpec/Body/f_procla.htm "PROCLAIM (MGL-PAX:CLHS FUNCTION)"
+[d3e1]: https://metaspec.dev/f_proclaim.html "PROCLAIM (MGL-PAX:CLHS FUNCTION)"
 
 [d45d]: #DREF:@MACROLIKE-LOCATIVES%20MGL-PAX:SECTION "Locatives for Macros"
 
-[d646]: http://www.lispworks.com/documentation/HyperSpec/Body/t_rdtabl.htm "READTABLE (MGL-PAX:CLHS CLASS)"
+[d646]: https://metaspec.dev/t_readtable.html "READTABLE (MGL-PAX:CLHS CLASS)"
 
-[d6c7]: http://www.lispworks.com/documentation/HyperSpec/Body/f_unionc.htm "UNION (MGL-PAX:CLHS FUNCTION)"
+[d6c7]: https://metaspec.dev/f_union.html "UNION (MGL-PAX:CLHS FUNCTION)"
 
 [d83a]: #SETF%20MGL-PAX:LOCATIVE "SETF MGL-PAX:LOCATIVE"
 
@@ -3633,21 +3633,21 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [d9ad]: #DREF:ARGLIST-PARAMETERS*%20GENERIC-FUNCTION "DREF:ARGLIST-PARAMETERS* GENERIC-FUNCTION"
 
-[da2e]: http://www.lispworks.com/documentation/HyperSpec/Issues/iss048_w.htm "\"ISSUE:CLOS-CONDITIONS-AGAIN\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[da2e]: https://metaspec.dev/i_clos-conditions-again.html "\"ISSUE:CLOS-CONDITIONS-AGAIN\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [da65]: #STRUCTURE%20MGL-PAX:LOCATIVE "STRUCTURE MGL-PAX:LOCATIVE"
 
 [da93]: #DREF:@DREF-LOCATIVES%20MGL-PAX:SECTION "Locatives for DRef Constructs"
 
-[daac]: http://www.lispworks.com/documentation/HyperSpec/Body/f_subtpp.htm "SUBTYPEP (MGL-PAX:CLHS FUNCTION)"
+[daac]: https://metaspec.dev/f_subtypep.html "SUBTYPEP (MGL-PAX:CLHS FUNCTION)"
 
 [daacd]: #DREF-EXT:SOURCE-LOCATION-ADJUSTED-FILE-POSITION%20FUNCTION "DREF-EXT:SOURCE-LOCATION-ADJUSTED-FILE-POSITION FUNCTION"
 
-[db68]: http://www.lispworks.com/documentation/HyperSpec/Body/f_pkg_na.htm "PACKAGE-NAME (MGL-PAX:CLHS FUNCTION)"
+[db68]: https://metaspec.dev/f_package-name.html "PACKAGE-NAME (MGL-PAX:CLHS FUNCTION)"
 
-[dbd4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_vals_l.htm "VALUES-LIST (MGL-PAX:CLHS FUNCTION)"
+[dbd4]: https://metaspec.dev/f_values-list.html "VALUES-LIST (MGL-PAX:CLHS FUNCTION)"
 
-[dd55]: http://www.lispworks.com/documentation/HyperSpec/Body/t_and.htm "AND (MGL-PAX:CLHS TYPE)"
+[dd55]: https://metaspec.dev/t_and.html "AND (MGL-PAX:CLHS TYPE)"
 
 [df33]: #DREF-EXT:GENERIC-FUNCTION-DREF%20CLASS "DREF-EXT:GENERIC-FUNCTION-DREF CLASS"
 
@@ -3657,33 +3657,33 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [e1d4]: #DREF:@LISTING-DEFINITIONS%20MGL-PAX:SECTION "Listing Definitions"
 
-[e237]: http://www.lispworks.com/documentation/HyperSpec/Body/09_.htm "\"9\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+[e237]: https://metaspec.dev/chap-9.html "\"9\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[e2d1]: http://www.lispworks.com/documentation/HyperSpec/Body/t_or.htm "OR (MGL-PAX:CLHS TYPE)"
+[e2d1]: https://metaspec.dev/t_or.html "OR (MGL-PAX:CLHS TYPE)"
 
 [e548]: #MGL-PAX:WRITER%20MGL-PAX:LOCATIVE "MGL-PAX:WRITER MGL-PAX:LOCATIVE"
 
 [e576]: #DREF-EXT:FUNCTION-DREF%20CLASS "DREF-EXT:FUNCTION-DREF CLASS"
 
-[e5ab]: http://www.lispworks.com/documentation/HyperSpec/Body/f_symb_3.htm "SYMBOL-PACKAGE (MGL-PAX:CLHS FUNCTION)"
+[e5ab]: https://metaspec.dev/f_symbol-package.html "SYMBOL-PACKAGE (MGL-PAX:CLHS FUNCTION)"
 
-[e5af]: http://www.lispworks.com/documentation/HyperSpec/Body/t_symbol.htm "SYMBOL (MGL-PAX:CLHS CLASS)"
+[e5af]: https://metaspec.dev/t_symbol.html "SYMBOL (MGL-PAX:CLHS CLASS)"
 
-[e608]: http://www.lispworks.com/documentation/HyperSpec/Body/t_stu_cl.htm "STRUCTURE-CLASS (MGL-PAX:CLHS CLASS)"
+[e608]: https://metaspec.dev/t_structure-class.html "STRUCTURE-CLASS (MGL-PAX:CLHS CLASS)"
 
 [e6bd]: #DREF:ARGLIST%20FUNCTION "DREF:ARGLIST FUNCTION"
 
 [e742]: #DREF:DREF-ORIGIN%20%28MGL-PAX:READER%20DREF:DREF%29 "DREF:DREF-ORIGIN (MGL-PAX:READER DREF:DREF)"
 
-[e7ee]: http://www.lispworks.com/documentation/HyperSpec/Body/v_debug_.htm "*STANDARD-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
+[e7ee]: https://metaspec.dev/v_stdebug-iost.html "*STANDARD-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
-[e924]: http://www.lispworks.com/documentation/HyperSpec/Body/f_macro_.htm "MACRO-FUNCTION (MGL-PAX:CLHS FUNCTION)"
+[e924]: https://metaspec.dev/f_macro-function.html "MACRO-FUNCTION (MGL-PAX:CLHS FUNCTION)"
 
-[eac1]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defstr.htm "DEFSTRUCT (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[eac1]: https://metaspec.dev/m_defstruct.html "DEFSTRUCT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[ead6]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defcla.htm "DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[ead6]: https://metaspec.dev/m_defclass.html "DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[ebea]: http://www.lispworks.com/documentation/HyperSpec/Body/m_declai.htm "DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[ebea]: https://metaspec.dev/m_declaim.html "DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [ec6f]: #DREF-EXT:READER-DREF%20CLASS "DREF-EXT:READER-DREF CLASS"
 
@@ -3691,7 +3691,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [ee9b]: #DREF-EXT:DEFINE-SYMBOL-LOCATIVE-TYPE%20MGL-PAX:MACRO "DREF-EXT:DEFINE-SYMBOL-LOCATIVE-TYPE MGL-PAX:MACRO"
 
-[efe2]: http://www.lispworks.com/documentation/HyperSpec/Body/t_generi.htm "GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
+[efe2]: https://metaspec.dev/t_generic-function.html "GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"
 
 [f17f]: sbcl-manual.md#SB-ALIEN:DEFINE-ALIEN-TYPE%20MGL-PAX:MACRO "SB-ALIEN:DEFINE-ALIEN-TYPE MGL-PAX:MACRO"
 
@@ -3699,14 +3699,14 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [f423]: sbcl-manual.md#UNION%20DREF:FOREIGN-TYPE "UNION DREF:FOREIGN-TYPE"
 
-[f472]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defun.htm "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f472]: https://metaspec.dev/m_defun.html "DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [f494]: #DREF-EXT:@DEFINING-LOCATIVE-TYPES%20MGL-PAX:SECTION "Defining Locative Types"
 
 [f5a0]: #DREF:BACKEND-AVAILABLE-P%20FUNCTION "DREF:BACKEND-AVAILABLE-P FUNCTION"
 
-[f7e4]: http://www.lispworks.com/documentation/HyperSpec/Body/m_defi_5.htm "DEFINE-CONDITION (MGL-PAX:CLHS MGL-PAX:MACRO)"
+[f7e4]: https://metaspec.dev/m_define-condition.html "DEFINE-CONDITION (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
-[fe9f]: http://www.lispworks.com/documentation/HyperSpec/Body/f_rest.htm "REST (MGL-PAX:CLHS FUNCTION)"
+[fe9f]: https://metaspec.dev/f_rest.html "REST (MGL-PAX:CLHS FUNCTION)"
 
-[ffd0]: http://www.lispworks.com/documentation/HyperSpec/Body/26_glo_s.htm#system_class "\"system class\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[ffd0]: https://metaspec.dev/chap-26.html#gl_s.htm#system_class "\"system class\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
