@@ -481,7 +481,7 @@ and the API of packages.
 
 [0bd1]: sbcl-manual.md#COMPILE-FILE%20FUNCTION "COMPILE-FILE FUNCTION"
 
-[0f52]: https://metaspec.dev/chap-26.html#gl_t.htm#top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[0f52]: https://metaspec.dev/chap-26.html#gl_top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [125e]: https://metaspec.dev/m_in-package.html "IN-PACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
@@ -489,7 +489,7 @@ and the API of packages.
 
 [1ee4]: https://metaspec.dev/f_make-dispatch-macro-character.html "MAKE-DISPATCH-MACRO-CHARACTER (MGL-PAX:CLHS FUNCTION)"
 
-[27c6]: https://metaspec.dev/chap-26.html#gl_c.htm#compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[27c6]: https://metaspec.dev/chap-26.html#gl_compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [371c]: #EDITOR-HINTS.NAMED-READTABLES:READTABLE-ERROR%20CONDITION "EDITOR-HINTS.NAMED-READTABLES:READTABLE-ERROR CONDITION"
 

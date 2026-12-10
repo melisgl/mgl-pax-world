@@ -641,7 +641,7 @@ disjoint subclasses:</p>
 <li><p><a href="#TRY:TRIAL-START%20CONDITION" title="TRY:TRIAL-START CONDITION"><code>trial-start</code></a>, starting a <a href="#TRY:TRIAL%20CLASS" title="TRY:TRIAL CLASS"><code>trial</code></a> (by executing a <a href="#TRY:@TESTS%20MGL-PAX:SECTION" title="Tests">test</a>),</p></li>
 <li><p><a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a>, the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> of a <code>trial</code>,</p></li>
 <li><p><a href="#TRY:RESULT%20CONDITION" title="TRY:RESULT CONDITION"><code>result</code></a>, the <code>outcome</code> of a <a href="#TRY:@CHECKS%20MGL-PAX:SECTION" title="Checks">check</a>, and</p></li>
-<li><p><a href="#TRY:ERROR*%20CONDITION" title="TRY:ERROR* CONDITION"><code>error*</code></a>, an unexpected <a href="https://metaspec.dev/x_error.html" title="ERROR (MGL-PAX:CLHS NIL)"><code>cl:error</code></a> or unadorned <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>.</p></li>
+<li><p><a href="#TRY:ERROR*%20CONDITION" title="TRY:ERROR* CONDITION"><code>error*</code></a>, an unexpected <a href="https://metaspec.dev/x_error.html" title="ERROR (MGL-PAX:CLHS NIL)"><code>cl:error</code></a> or unadorned <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>.</p></li>
 </ul>
 
 <pre><code><span class="code"><span class="paren1">(<span class="code"><i><span class="symbol">let</span></i> <span class="paren2">(<span class="code"><span class="comment">;; We don't want to debug nor print a backtrace for the error below.
@@ -691,7 +691,7 @@ concrete event class, that marks the start of a <a href="#TRY:TRIAL%20CLASS" tit
 <li><p><a href="#TRY:UNHANDLED-ERROR%20CONDITION" title="TRY:UNHANDLED-ERROR CONDITION"><code>unhandled-error</code></a>, signalled when a <a href="https://metaspec.dev/x_error.html" title="ERROR (MGL-PAX:CLHS NIL)"><code>cl:error</code></a> reaches the handler set
   up by <a href="#TRY:DEFTEST%20MGL-PAX:MACRO" title="TRY:DEFTEST MGL-PAX:MACRO"><code>deftest</code></a> or <a href="#TRY:WITH-TEST%20MGL-PAX:MACRO" title="TRY:WITH-TEST MGL-PAX:MACRO"><code>with-test</code></a>, or when the debugger is invoked.</p></li>
 <li><p><a href="#TRY:NLX%20CONDITION" title="TRY:NLX CONDITION"><code>nlx</code></a>, signalled when no error was detected by the handler, but the
-  trial finishes with a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>.</p></li>
+  trial finishes with a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>.</p></li>
 </ul>
 
 <p>These are the 15 concrete event classes.</p>
@@ -1116,7 +1116,7 @@ cancels the effect of any enclosing <code>with-skip</code> with <code>skip</code
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/outcome.lisp#L258" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#TRY:FORCE-EXPECTED-SUCCESS%20FUNCTION" >force-expected-success</a></span></span> <span class="arglist">
 &amp;optional outcome</span></span></p>
-<a href="https://metaspec.dev/chap-26.html#gl_h.htm#handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
+<a href="https://metaspec.dev/chap-26.html#gl_handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
 <a href="#TRY:EXPECTED-RESULT-SUCCESS%20CONDITION" title="TRY:EXPECTED-RESULT-SUCCESS CONDITION"><code>expected-result-success</code></a> or <a href="#TRY:EXPECTED-VERDICT-SUCCESS%20CONDITION" title="TRY:EXPECTED-VERDICT-SUCCESS CONDITION"><code>expected-verdict-success</code></a> for when the
 <code>outcome</code> is a <a href="#TRY:RESULT%20CONDITION" title="TRY:RESULT CONDITION"><code>result</code></a> or a <a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a>, respectively.</li>
 </ul>
@@ -1127,7 +1127,7 @@ cancels the effect of any enclosing <code>with-skip</code> with <code>skip</code
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/outcome.lisp#L265" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#TRY:FORCE-UNEXPECTED-SUCCESS%20FUNCTION" >force-unexpected-success</a></span></span> <span class="arglist">
 &amp;optional outcome</span></span></p>
-<a href="https://metaspec.dev/chap-26.html#gl_h.htm#handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
+<a href="https://metaspec.dev/chap-26.html#gl_handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
 <a href="#TRY:UNEXPECTED-RESULT-SUCCESS%20CONDITION" title="TRY:UNEXPECTED-RESULT-SUCCESS CONDITION"><code>unexpected-result-success</code></a> or <a href="#TRY:UNEXPECTED-VERDICT-SUCCESS%20CONDITION" title="TRY:UNEXPECTED-VERDICT-SUCCESS CONDITION"><code>unexpected-verdict-success</code></a> for when the
 <code>outcome</code> is a <a href="#TRY:RESULT%20CONDITION" title="TRY:RESULT CONDITION"><code>result</code></a> or a <a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a>, respectively.</li>
 </ul>
@@ -1138,7 +1138,7 @@ cancels the effect of any enclosing <code>with-skip</code> with <code>skip</code
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/outcome.lisp#L272" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#TRY:FORCE-EXPECTED-FAILURE%20FUNCTION" >force-expected-failure</a></span></span> <span class="arglist">
 &amp;optional outcome</span></span></p>
-<a href="https://metaspec.dev/chap-26.html#gl_h.htm#handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
+<a href="https://metaspec.dev/chap-26.html#gl_handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
 <a href="#TRY:EXPECTED-RESULT-FAILURE%20CONDITION" title="TRY:EXPECTED-RESULT-FAILURE CONDITION"><code>expected-result-failure</code></a> or <a href="#TRY:EXPECTED-VERDICT-FAILURE%20CONDITION" title="TRY:EXPECTED-VERDICT-FAILURE CONDITION"><code>expected-verdict-failure</code></a> for when the
 <code>outcome</code> is a <a href="#TRY:RESULT%20CONDITION" title="TRY:RESULT CONDITION"><code>result</code></a> or a <a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a>, respectively.</li>
 </ul>
@@ -1149,7 +1149,7 @@ cancels the effect of any enclosing <code>with-skip</code> with <code>skip</code
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/outcome.lisp#L279" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#TRY:FORCE-UNEXPECTED-FAILURE%20FUNCTION" >force-unexpected-failure</a></span></span> <span class="arglist">
 &amp;optional outcome</span></span></p>
-<a href="https://metaspec.dev/chap-26.html#gl_h.htm#handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
+<a href="https://metaspec.dev/chap-26.html#gl_handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Handle</a> the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a> being signalled, and signal an
 <a href="#TRY:UNEXPECTED-RESULT-FAILURE%20CONDITION" title="TRY:UNEXPECTED-RESULT-FAILURE CONDITION"><code>unexpected-result-failure</code></a> or <a href="#TRY:UNEXPECTED-VERDICT-FAILURE%20CONDITION" title="TRY:UNEXPECTED-VERDICT-FAILURE CONDITION"><code>unexpected-verdict-failure</code></a> for when the
 <code>outcome</code> is a <a href="#TRY:RESULT%20CONDITION" title="TRY:RESULT CONDITION"><code>result</code></a> or a <a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a>, respectively.</li>
 </ul>
@@ -1274,7 +1274,7 @@ Change the <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><cod
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/outcome.lisp#L337" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#TRY:RETRY-CHECK%20FUNCTION" >retry-check</a></span></span> <span class="arglist">
 &amp;optional condition</span></span></p>
-Initiate a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to go reevaluate the forms
+Initiate a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to go reevaluate the forms
 wrapped by the check without signalling an <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a>.</li>
 </ul>
 
@@ -1583,7 +1583,7 @@ that case, any intervening trials are skipped.</p>
 ..
 ==&gt; #&lt;TRIAL <span class="paren1">(<span class="code"><i><span class="symbol">WITH-TEST</span></i> <span class="paren2">(<span class="code">OUTER</span>)</span></span>)</span> SKIP 0.000s ⋅1&gt;</span></code></pre>
 
-<p>Furthermore, all three restarts initiate a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to
+<p>Furthermore, all three restarts initiate a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to
 return from the trial. If during the unwinding of the stack, the
 non-local-exit is cancelled (see <a href="#TRY:@CANCELLED-NLX%20MGL-PAX:GLOSSARY-TERM" title="cancelled non-local exit">cancelled non-local exit</a>), the appropriate
 restart will be invoked upon returning from the trial. In the
@@ -1636,7 +1636,7 @@ dropped.</p>
 <p>When <code>condition</code> is a <a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a> for <code>trial</code>, <code>abort-trial</code> signals a new
 verdict of type <a href="#TRY:VERDICT-ABORT*%20CONDITION" title="TRY:VERDICT-ABORT* CONDITION"><code>verdict-abort*</code></a>. This behaviour is similar to that
 of <a href="#TRY:ABORT-CHECK%20FUNCTION" title="TRY:ABORT-CHECK FUNCTION"><code>abort-check</code></a>. Else, the <code>abort-trial</code> restart may record <code>condition</code>,
-then it initiates a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to return from the test
+then it initiates a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to return from the test
 function with <code>verdict-abort*</code>. If during the unwinding <a href="#TRY:SKIP-TRIAL%20FUNCTION" title="TRY:SKIP-TRIAL FUNCTION"><code>skip-trial</code></a>
 or <a href="#TRY:RETRY-TRIAL%20FUNCTION" title="TRY:RETRY-TRIAL FUNCTION"><code>retry-trial</code></a> is called, then the abort is cancelled.</p>
 Since <a href="#TRY:ABORT*%20CONDITION" title="TRY:ABORT* CONDITION"><code>abort*</code></a> is an <a href="#TRY:UNEXPECTED%20CONDITION" title="TRY:UNEXPECTED CONDITION"><code>unexpected</code></a> <a href="#TRY:EVENT%20CONDITION" title="TRY:EVENT CONDITION"><code>event</code></a>, <code>abort-trial</code> is rarely used
@@ -1659,7 +1659,7 @@ often suffice.</li>
 <p>When <code>condition</code> is a <a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a> for <code>trial</code>, <code>skip-trial</code> signals a new
 verdict of type <a href="#TRY:VERDICT-SKIP%20CONDITION" title="TRY:VERDICT-SKIP CONDITION"><code>verdict-skip</code></a>. This behaviour is similar to that of
 <a href="#TRY:SKIP-CHECK%20FUNCTION" title="TRY:SKIP-CHECK FUNCTION"><code>skip-check</code></a>. Else, the <code>skip-trial</code> restart may record <code>condition</code>, then
-it initiates a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to return from the test
+it initiates a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> to return from the test
 function with <code>verdict-skip</code>. If during the unwinding <a href="#TRY:ABORT-TRIAL%20FUNCTION" title="TRY:ABORT-TRIAL FUNCTION"><code>abort-trial</code></a> or
 <a href="#TRY:RETRY-TRIAL%20FUNCTION" title="TRY:RETRY-TRIAL FUNCTION"><code>retry-trial</code></a> is called, then the skip is cancelled.</p>
 
@@ -1694,7 +1694,7 @@ being started.</p>
 &amp;optional condition (trial (<a href="#TRY:CURRENT-TRIAL%20FUNCTION" title="TRY:CURRENT-TRIAL FUNCTION">current-trial</a>))</span></span></p>
 
 <p>Invoke the <code>retry-trial</code> restart of <a href="#TRY:RUNNINGP%20FUNCTION" title="TRY:RUNNINGP FUNCTION"><code>runningp</code></a> <code>trial</code>. The <code>retry-trial</code>
-restart may record <code>condition</code>, then it initiates a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local
+restart may record <code>condition</code>, then it initiates a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local
 exit</a> to go back to the beginning of the test function. If the
 non-local exit completes, then</p>
 
@@ -1810,7 +1810,7 @@ populated. Also, see <a href="#TRY:*PRINT-BACKTRACE*%20VARIABLE" title="TRY:*PRI
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/error.lisp#L41" title="View definition">[condition]</a></span> <span class="dref-name"> <a href="#TRY:NLX%20CONDITION" >nlx</a></span></span> <span class="arglist">
 <a href="#TRY:ERROR*%20CONDITION" title="TRY:ERROR* CONDITION">error*</a></span></span></p>
-Representing a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> of unknown
+Representing a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> of unknown
 origin, this is signalled if a <a href="#TRY:TRIAL%20CLASS" title="TRY:TRIAL CLASS"><code>trial</code></a> does not return normally
 although it should have because it was not dismissed (see <a href="#TRY:DISMISSAL%20CONDITION" title="TRY:DISMISSAL CONDITION"><code>dismissal</code></a>,
 <a href="#TRY:SKIP-TRIAL%20FUNCTION" title="TRY:SKIP-TRIAL FUNCTION"><code>skip-trial</code></a>, <a href="#TRY:ABORT-TRIAL%20FUNCTION" title="TRY:ABORT-TRIAL FUNCTION"><code>abort-trial</code></a>). In this case, there is no <a href="https://metaspec.dev/x_error.html" title="ERROR (MGL-PAX:CLHS NIL)"><code>cl:error</code></a>
@@ -1936,7 +1936,7 @@ form &amp;key msg ctx (capture t) (print-captures t) (retry t)</span></span></p>
 <li><p>the <a href="#TRY:RECORD-EVENT%20FUNCTION" title="TRY:RECORD-EVENT FUNCTION"><code>record-event</code></a> restart is invoked (available when in a trial), or</p></li>
 <li><p>the <a href="https://metaspec.dev/r_continue.html" title="CONTINUE (MGL-PAX:CLHS RESTART)"><code>continue</code></a> restart is invoked (available when not in a trial), or</p></li>
 <li><p>the condition signalled last (after <a href="#TRY:@OUTCOME-RESTARTS%20MGL-PAX:SECTION" title="Outcome Restarts">Outcome Restarts</a>) is a <a href="#TRY:PASS%20TYPE" title="TRY:PASS TYPE"><code>pass</code></a>,
-  and it is not <a href="https://metaspec.dev/chap-26.html#gl_h.htm#handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">handle</a>d.</p></li>
+  and it is not <a href="https://metaspec.dev/chap-26.html#gl_handle" title="&quot;handle&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">handle</a>d.</p></li>
 </ul>
 
 <p>If <code>is</code> returns normally after signalling an <a href="#TRY:OUTCOME%20CONDITION" title="TRY:OUTCOME CONDITION"><code>outcome</code></a>, it returns <code>t</code> if
@@ -2306,7 +2306,7 @@ Many of them share a number of arguments, which are described here.</p>
 <li><p><code>on-return</code> is a boolean that determines whether the check in a
   macro that wraps <code>body</code> is made when <code>body</code> returns normally.</p></li>
 <li><p><code>on-nlx</code> is a boolean that determines whether the check in a macro
-  that wraps <code>body</code> is made when <code>body</code> performs a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>.</p></li>
+  that wraps <code>body</code> is made when <code>body</code> performs a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>.</p></li>
 <li><p><code>msg</code> and <code>ctx</code> are <a href="#TRY:@FORMAT-SPECIFIER-FORM%20MGL-PAX:SECTION" title="Format Specifier Form">Format Specifier Form</a>s as in <code>is</code>.</p></li>
 <li><p><code>name</code> may be provided so that it is printed (with <a href="https://metaspec.dev/f_write.html" title="PRIN1 (MGL-PAX:CLHS FUNCTION)"><code>prin1</code></a>) instead of
   <code>body</code> in <code>msg</code>.</p></li>
@@ -2342,7 +2342,7 @@ around <code>body</code>. If the <a href="#TRY:CURRENT-TRIAL%20FUNCTION" title="
 function, <code>t</code>, or <code>nil</code>. When it is a function, it is called from the
 condition handler (<code>signals</code> and <code>signals-not</code>) or the debugger
 hook (<code>invokes-debugger</code> and <code>invokes-debugger-not</code>) with the matching
-condition. <code>handler</code> may perform a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>. When
+condition. <code>handler</code> may perform a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>. When
 <code>handler</code> is <code>t</code>, the matching condition is handled by performing a
 non-local exit to just outside <code>body</code>. If the exit completes, <code>body</code> is
 treated as if it had returned normally, and <code>on-return</code> is consulted.
@@ -2466,7 +2466,7 @@ The arguments are described in <a href="#TRY:@CHECKING-CONDITIONS%20MGL-PAX:SECT
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/checks.lisp#L331" title="View definition">[macro]</a></span> <span class="dref-name"> <a href="#TRY:FAILS%20MGL-PAX:MACRO" >fails</a></span></span> <span class="arglist">
 (&amp;key name msg ctx) &amp;body body</span></span></p>
 
-<p>Check that <code>body</code> performs a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> but do not
+<p>Check that <code>body</code> performs a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> but do not
 cancel it (see <a href="#TRY:@CANCELLED-NLX%20MGL-PAX:GLOSSARY-TERM" title="cancelled non-local exit">cancelled non-local exit</a>). See <a href="#TRY:@CHECK-LIBRARY%20MGL-PAX:SECTION" title="Check Library">Check Library</a> for the
 descriptions of the other arguments.</p>
 
@@ -2805,7 +2805,7 @@ functions. In more detail, tests</p>
 <li><p>create a <code>trial</code> object and signal a <a href="#TRY:TRIAL-START%20CONDITION" title="TRY:TRIAL-START CONDITION"><code>trial-start</code></a> event upon entry
   to the function,</p></li>
 <li><p>signal a <a href="#TRY:VERDICT%20CONDITION" title="TRY:VERDICT CONDITION"><code>verdict</code></a> condition before returning normally or via a
-  <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>,</p></li>
+  <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>,</p></li>
 <li><p>return the <code>trial</code> object as the first value,</p></li>
 <li><p>return explicitly returned values as the second, third, and so on
   values.</p></li>
@@ -3310,7 +3310,7 @@ Equivalent to <code>(recent-trial 2)</code>.</li>
 <h5><a href="#TRY:@TESTABLES%20MGL-PAX:SECTION">Testables</a></h5>
 
 <p>Valid first arguments to <a href="#TRY:TRY%20FUNCTION" title="TRY:TRY FUNCTION"><code>try</code></a> are called testables. A basic testable
-is a <a href="https://metaspec.dev/chap-26.html#gl_f.htm#function_designator" title="&quot;function designator&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function designator</a>, which can be</p>
+is a <a href="https://metaspec.dev/chap-26.html#gl_function_designator" title="&quot;function designator&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function designator</a>, which can be</p>
 
 <ul>
 <li><p>the name of a global function (as in <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a> or <a href="#TRY:DEFTEST%20MGL-PAX:MACRO" title="TRY:DEFTEST MGL-PAX:MACRO"><code>deftest</code></a>), or</p></li>
@@ -4059,7 +4059,7 @@ is like a normal instance, but it can also be <a href="https://metaspec.dev/f_fu
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/try/blob/91bd78de512c2f29d5f5d905f435432a3463ba6a/src/manual.lisp#L530" title="View definition">[glossary-term]</a></span> <span class="dref-name"> <a href="#TRY:@CANCELLED-NLX%20MGL-PAX:GLOSSARY-TERM" >cancelled non-local exit</a></span></span></span></p>
 
 <p>This is a term from the Common Lisp ANSI standard. If during the
-unwinding of the stack initiated by a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> another
+unwinding of the stack initiated by a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> another
 nlx is initiated in, and exits from an <a href="https://metaspec.dev/s_unwind-protect.html" title="UNWIND-PROTECT (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>unwind-protect</code></a> cleanup form,
 then this second nlx is said to have cancelled the first, and the
 first nlx will not continue.</p>
@@ -4729,7 +4729,7 @@ first nlx will not continue.</p>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-10T03:52:51Z]</h6>
+<h6>[Generated 2026-12-10T05:53:49Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

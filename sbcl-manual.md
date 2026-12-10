@@ -697,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.210-1317983`, generated *2026-12-10 03:51:52*. See
+The output is for SBCL version `2.6.11.210-1317983`, generated *2026-12-10 05:52:33*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -21905,7 +21905,7 @@ learn about Common Lisp, some books stand out:
 
 [c892]: #SB-EXT:SYMBOL-PACKAGE-LOCKED-ERROR%20CONDITION "SB-EXT:SYMBOL-PACKAGE-LOCKED-ERROR CONDITION"
 
-[c8c1]: https://metaspec.dev/chap-26.html#gl_n.htm#namespace "\"namespace\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[c8c1]: https://metaspec.dev/chap-26.html#gl_namespace "\"namespace\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [c93f]: https://metaspec.dev/s_unwind-protect.html "UNWIND-PROTECT (MGL-PAX:CLHS MGL-PAX:MACRO)"
 

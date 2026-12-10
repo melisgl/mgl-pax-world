@@ -287,9 +287,9 @@ dependencies (which may be declared in <a href="#AUTOLOAD:SYSTEM-AUTO-DEPENDS-ON
 to be circular. The rules for loading are as follows.</p>
 
 <ol>
-<li><p>It is an <a href="#AUTOLOAD:AUTOLOAD-ERROR%20CONDITION" title="AUTOLOAD:AUTOLOAD-ERROR CONDITION"><code>autoload-error</code></a> if loading is triggered during <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile
-   time</a> or during a <a href="https://metaspec.dev/f_load.html" title="LOAD (MGL-PAX:CLHS FUNCTION)"><code>load</code></a> of either a <a href="https://metaspec.dev/chap-26.html#gl_s.htm#source_file" title="&quot;source file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">source file</a> or a
-   <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compiled_file" title="&quot;compiled file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compiled file</a>. This is to prevent infinite autoload
+<li><p>It is an <a href="#AUTOLOAD:AUTOLOAD-ERROR%20CONDITION" title="AUTOLOAD:AUTOLOAD-ERROR CONDITION"><code>autoload-error</code></a> if loading is triggered during <a href="https://metaspec.dev/chap-26.html#gl_compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile
+   time</a> or during a <a href="https://metaspec.dev/f_load.html" title="LOAD (MGL-PAX:CLHS FUNCTION)"><code>load</code></a> of either a <a href="https://metaspec.dev/chap-26.html#gl_source_file" title="&quot;source file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">source file</a> or a
+   <a href="https://metaspec.dev/chap-26.html#gl_compiled_file" title="&quot;compiled file&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compiled file</a>. This is to prevent infinite autoload
    recursion.</p></li>
 <li><p>It is an <code>autoload-error</code> if the system does not exist.</p></li>
 <li><p>The system is loaded under <a href="sbcl-manual.html#WITH-COMPILATION-UNIT%20MGL-PAX:MACRO" title="WITH-COMPILATION-UNIT MGL-PAX:MACRO"><code>with-compilation-unit</code></a> <code>:override</code> <code>t</code> and
@@ -351,7 +351,7 @@ not evaluated. If <code>name</code> has an <a href="https://metaspec.dev/f_fdefi
 <p>The stub first <a href="#AUTOLOAD:@LOADING-SYSTEMS%20MGL-PAX:SECTION" title="Loading Systems">loads</a> <code>system-name</code>, then it <a href="https://metaspec.dev/f_apply.html" title="APPLY (MGL-PAX:CLHS FUNCTION)"><code>apply</code></a>s
 the function <code>name</code> to the arguments originally provided to the stub.</p>
 
-<p>The stub is not defined at <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a>, which matches the
+<p>The stub is not defined at <a href="https://metaspec.dev/chap-26.html#gl_compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a>, which matches the
 required semantics of <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>. <code>name</code> is <a href="https://metaspec.dev/m_declaim.html" title="DECLAIM (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>declaim</code></a>ed with <a href="https://metaspec.dev/d_ftype.html" title="FTYPE (MGL-PAX:CLHS DECLARATION)"><code>ftype</code></a>
 <a href="https://metaspec.dev/t_function.html" title="FUNCTION (MGL-PAX:CLHS CLASS)"><code>function</code></a> and <a href="https://metaspec.dev/d_inline.html" title="NOTINLINE (MGL-PAX:CLHS DECLARATION)"><code>notinline</code></a>.</p>
 
@@ -454,7 +454,7 @@ from standard classes. In MOP terms,
 an instance of <code>metaclass</code> and an instance of <code>standard-class</code>.</p></li>
 </ul>
 
-<p>The dummy class is also defined at <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a> to
+<p>The dummy class is also defined at <a href="https://metaspec.dev/chap-26.html#gl_compile_time" title="&quot;compile time&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compile time</a> to
 approximate the semantics of <a href="https://metaspec.dev/m_defclass.html" title="DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defclass</code></a>. It has <code>metaclass</code> with a
 single superclass and no slots. These are visible through
 introspection (e.g. via <code>closer-mop:class-direct-superclasses</code>), which
@@ -830,7 +830,7 @@ occur that go away once the generated loaddefs are in place. The
 easiest way to trigger this is to call <code>record-loaddefs</code> before these
 dependencies have been loaded. In this case, temporarily emptying
 the loaddefs file and fixing these warnings is recommended.</p>
-<code>record-loaddefs</code> may also be used as a <a href="https://metaspec.dev/chap-26.html#gl_c.htm#condition_handler" title="&quot;condition handler&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">condition handler</a>, in
+<code>record-loaddefs</code> may also be used as a <a href="https://metaspec.dev/chap-26.html#gl_condition_handler" title="&quot;condition handler&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">condition handler</a>, in
 which case it invokes the <a href="#AUTOLOAD:RECORD-LOADDEFS%20RESTART" title="AUTOLOAD:RECORD-LOADDEFS RESTART"><code>record-loaddefs</code></a> restart.</li>
 </ul>
 
@@ -1070,7 +1070,7 @@ restart.</li>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-10T03:52:52Z]</h6>
+<h6>[Generated 2026-12-10T05:53:49Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

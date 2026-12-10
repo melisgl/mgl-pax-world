@@ -4005,7 +4005,7 @@ SBCL.
 
 [5786]: #TRY:VERDICT-SKIP%20CONDITION "TRY:VERDICT-SKIP CONDITION"
 
-[59c3]: https://metaspec.dev/chap-26.html#gl_h.htm#handle "\"handle\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[59c3]: https://metaspec.dev/chap-26.html#gl_handle "\"handle\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [5a82]: https://metaspec.dev/f_eq.html "EQ (MGL-PAX:CLHS FUNCTION)"
 
@@ -4083,7 +4083,7 @@ SBCL.
 
 [886e]: #TRY:@COUNT%20MGL-PAX:SECTION "Counting Events"
 
-[8aea]: https://metaspec.dev/chap-26.html#gl_f.htm#function_designator "\"function designator\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[8aea]: https://metaspec.dev/chap-26.html#gl_function_designator "\"function designator\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [8b69]: #TRY:REPLAY-EVENTS%20FUNCTION "TRY:REPLAY-EVENTS FUNCTION"
 
@@ -4153,7 +4153,7 @@ SBCL.
 
 [b72c]: #TRY:UNEXPECTED-RESULT-SUCCESS%20CONDITION "TRY:UNEXPECTED-RESULT-SUCCESS CONDITION"
 
-[b815]: https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b815]: https://metaspec.dev/chap-26.html#gl_non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [b949]: #TRY:@TUTORIAL%20MGL-PAX:SECTION "Tutorial"
 

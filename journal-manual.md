@@ -4087,7 +4087,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [2765]: #JOURNAL:*TRACE-TIME*%20VARIABLE "JOURNAL:*TRACE-TIME* VARIABLE"
 
-[278a]: https://metaspec.dev/chap-26.html#gl_r.htm#readably "\"readably\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[278a]: https://metaspec.dev/chap-26.html#gl_readably "\"readably\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [2933]: #JOURNAL:@REPLAY-FAILURES%20MGL-PAX:SECTION "Replay failures"
 
@@ -4353,7 +4353,7 @@ normal operation, [`streamlet`][7a2f]s are not worked with directly.
 
 [b7d2]: #JOURNAL:@COMPARING-JOURNALS%20MGL-PAX:SECTION "Comparing journals"
 
-[b815]: https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b815]: https://metaspec.dev/chap-26.html#gl_non-local_exit "\"non-local exit\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [ba32]: #JOURNAL:@JOURNAL-UTILITIES%20MGL-PAX:SECTION "Utilities"
 

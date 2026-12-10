@@ -811,7 +811,7 @@ to be circular. The rules for loading are as follows.
 
 [2415]: pax-manual.md "PAX Manual"
 
-[27c6]: https://metaspec.dev/chap-26.html#gl_c.htm#compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[27c6]: https://metaspec.dev/chap-26.html#gl_compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [38fe]: #AUTOLOAD:@CLASSES%20MGL-PAX:SECTION "Classes"
 
@@ -835,7 +835,7 @@ to be circular. The rules for loading are as follows.
 
 [51fe]: https://metaspec.dev/f_find-class.html "FIND-CLASS (MGL-PAX:CLHS FUNCTION)"
 
-[53ee]: https://metaspec.dev/chap-26.html#gl_c.htm#compiled_file "\"compiled file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[53ee]: https://metaspec.dev/chap-26.html#gl_compiled_file "\"compiled file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [5968]: #%22autoload%22%20ASDF%2FSYSTEM:SYSTEM "\"autoload\" ASDF/SYSTEM:SYSTEM"
 
@@ -917,11 +917,11 @@ to be circular. The rules for loading are as follows.
 
 [e7bf]: sbcl-manual.md#WITH-COMPILATION-UNIT%20MGL-PAX:MACRO "WITH-COMPILATION-UNIT MGL-PAX:MACRO"
 
-[e8f2]: https://metaspec.dev/chap-26.html#gl_s.htm#source_file "\"source file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[e8f2]: https://metaspec.dev/chap-26.html#gl_source_file "\"source file\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [e90c]: #AUTOLOAD:RECORD-LOADDEFS%20FUNCTION "AUTOLOAD:RECORD-LOADDEFS FUNCTION"
 
-[ea6a]: https://metaspec.dev/chap-26.html#gl_c.htm#condition_handler "\"condition handler\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[ea6a]: https://metaspec.dev/chap-26.html#gl_condition_handler "\"condition handler\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [ead6]: https://metaspec.dev/m_defclass.html "DEFCLASS (MGL-PAX:CLHS MGL-PAX:MACRO)"
 

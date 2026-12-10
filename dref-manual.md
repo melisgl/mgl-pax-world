@@ -3169,7 +3169,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [0376]: https://metaspec.dev/x_member.html "MEMBER (MGL-PAX:CLHS NIL)"
 
-[059c]: https://metaspec.dev/chap-26.html#gl_o.htm#ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[059c]: https://metaspec.dev/chap-26.html#gl_ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [0617]: #DREF:XREF%3D%20FUNCTION "DREF:XREF= FUNCTION"
 
@@ -3243,7 +3243,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [2143]: #DREF:@DEFINITION%20MGL-PAX:GLOSSARY-TERM "definition"
 
-[23a8]: https://metaspec.dev/chap-26.html#gl_d.htm#defining_form "\"defining form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[23a8]: https://metaspec.dev/chap-26.html#gl_defining_form "\"defining form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [23d5]: https://metaspec.dev/m_define-compiler-macro.html "DEFINE-COMPILER-MACRO (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
@@ -3275,9 +3275,9 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [34b9]: #DREF-EXT:SYMBOL-LOCATIVE-DREF%20CLASS "DREF-EXT:SYMBOL-LOCATIVE-DREF CLASS"
 
-[35a2]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[35a2]: https://metaspec.dev/chap-26.html#gl_setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[36e9]: https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[36e9]: https://metaspec.dev/chap-26.html#gl_dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [3824]: sbcl-manual.md#FUNCTION%20DREF:FOREIGN-TYPE "FUNCTION DREF:FOREIGN-TYPE"
 
@@ -3291,7 +3291,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [3bdc]: #DREF-EXT:MAKE-SOURCE-LOCATION%20FUNCTION "DREF-EXT:MAKE-SOURCE-LOCATION FUNCTION"
 
-[3c8a]: https://metaspec.dev/chap-26.html#gl_o.htm#object "\"object\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[3c8a]: https://metaspec.dev/chap-26.html#gl_object "\"object\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [3fb5]: https://metaspec.dev/f_equal.html "EQUAL (MGL-PAX:CLHS FUNCTION)"
 
@@ -3325,9 +3325,9 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [5119]: pax-manual.md#MGL-PAX:GLOSSARY-TERM%20MGL-PAX:LOCATIVE "MGL-PAX:GLOSSARY-TERM MGL-PAX:LOCATIVE"
 
-[515e]: https://metaspec.dev/chap-26.html#gl_c.htm#compound_type_specifier "\"compound type specifier\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[515e]: https://metaspec.dev/chap-26.html#gl_compound_type_specifier "\"compound type specifier\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[5191]: https://metaspec.dev/chap-26.html#gl_f.htm#function_name "\"function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[5191]: https://metaspec.dev/chap-26.html#gl_function_name "\"function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [51c3]: https://metaspec.dev/t_method.html "METHOD (MGL-PAX:CLHS CLASS)"
 
@@ -3365,11 +3365,11 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [5fc4]: #DREF:@NAME%20MGL-PAX:GLOSSARY-TERM "name"
 
-[6067]: https://metaspec.dev/chap-26.html#gl_d.htm#destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[6067]: https://metaspec.dev/chap-26.html#gl_destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [609c]: https://metaspec.dev/f_fmakunbound.html "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
 
-[62e7]: https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_environment "\"dynamic environment\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[62e7]: https://metaspec.dev/chap-26.html#gl_dynamic_environment "\"dynamic environment\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [6334]: #DREF-EXT:LOCATE-ERROR%20CONDITION "DREF-EXT:LOCATE-ERROR CONDITION"
 
@@ -3443,7 +3443,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [80a8]: #DREF-EXT:LOCATIVE-TYPE-DIRECT-SUPERS%20FUNCTION "DREF-EXT:LOCATIVE-TYPE-DIRECT-SUPERS FUNCTION"
 
-[817d]: https://metaspec.dev/chap-26.html#gl_d.htm#deftype_lambda_list "\"deftype lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[817d]: https://metaspec.dev/chap-26.html#gl_deftype_lambda_list "\"deftype lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [8269]: pax-manual.md#MGL-PAX:DOCUMENT-OBJECT*%20GENERIC-FUNCTION "MGL-PAX:DOCUMENT-OBJECT* GENERIC-FUNCTION"
 
@@ -3461,7 +3461,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [85ba]: #DREF:DTYPE%20MGL-PAX:LOCATIVE "DREF:DTYPE MGL-PAX:LOCATIVE"
 
-[867c]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_function_name "\"setf function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[867c]: https://metaspec.dev/chap-26.html#gl_setf_function_name "\"setf function name\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [86cc]: https://metaspec.dev/x_use-value.html "USE-VALUE (MGL-PAX:CLHS NIL)"
 
@@ -3493,7 +3493,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [99b0]: #DREF:LOCATIVE-TYPES%20FUNCTION "DREF:LOCATIVE-TYPES FUNCTION"
 
-[99b05]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[99b05]: https://metaspec.dev/chap-26.html#gl_setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [9a71]: https://metaspec.dev/f_special-operator-p.html "SPECIAL-OPERATOR-P (MGL-PAX:CLHS FUNCTION)"
 
@@ -3563,7 +3563,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [b7fc]: pax-manual.md#MGL-PAX:@APROPOS%20MGL-PAX:SECTION "Apropos"
 
-[b8d5]: https://metaspec.dev/chap-26.html#gl_f.htm#format_control "\"format control\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b8d5]: https://metaspec.dev/chap-26.html#gl_format_control "\"format control\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [b93c]: https://metaspec.dev/t_string.html "STRING (MGL-PAX:CLHS CLASS)"
 
@@ -3607,7 +3607,7 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [cc04f]: #MGL-PAX:READER%20MGL-PAX:LOCATIVE "MGL-PAX:READER MGL-PAX:LOCATIVE"
 
-[cc32]: https://metaspec.dev/chap-26.html#gl_m.htm#macro_lambda_list "\"macro lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[cc32]: https://metaspec.dev/chap-26.html#gl_macro_lambda_list "\"macro lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [cda7]: #DREF:XREF%20FUNCTION "DREF:XREF FUNCTION"
 
@@ -3709,4 +3709,4 @@ the details, see the Elisp function `slime-goto-source-location`.
 
 [fe9f]: https://metaspec.dev/f_rest.html "REST (MGL-PAX:CLHS FUNCTION)"
 
-[ffd0]: https://metaspec.dev/chap-26.html#gl_s.htm#system_class "\"system class\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[ffd0]: https://metaspec.dev/chap-26.html#gl_system_class "\"system class\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"

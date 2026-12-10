@@ -242,7 +242,7 @@ Journal library is this idea taken to its logical conclusion.</p>
 <h5>Compared to <a href="sbcl-manual.html#TRACE%20MGL-PAX:MACRO" title="TRACE MGL-PAX:MACRO"><code>cl:trace</code></a></h5>
 
 <ul>
-<li><p>Ability to handle <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s</p></li>
+<li><p>Ability to handle <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s</p></li>
 <li><p>Customizable content and format</p></li>
 <li><p>Optional timestamps, internal real- and run-time</p></li>
 </ul>
@@ -483,7 +483,7 @@ journaled <a href="#JOURNAL:@BLOCK%20MGL-PAX:GLOSSARY-TERM" title="block">block<
 <li><p>returned normally (<code>:values</code>, see <a href="#JOURNAL:@VALUES-OUTCOME%20MGL-PAX:GLOSSARY-TERM" title="values outcome">values outcome</a>),</p></li>
 <li><p>unwound on an expected condition (<code>:condition</code>, see <a href="#JOURNAL:@CONDITION-OUTCOME%20MGL-PAX:GLOSSARY-TERM" title="condition outcome">condition outcome</a>),</p></li>
 <li><p>unwound on an unexpected condition (<code>:error</code>, see <a href="#JOURNAL:@ERROR-OUTCOME%20MGL-PAX:GLOSSARY-TERM" title="error outcome">error outcome</a>),</p></li>
-<li><p>unwound by performing a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> of some other kind
+<li><p>unwound by performing a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> of some other kind
   such as a throw (<code>:nlx</code>, see <a href="#JOURNAL:@NLX-OUTCOME%20MGL-PAX:GLOSSARY-TERM" title="nlx outcome">nlx outcome</a>).</p></li>
 </ul>
 The first two are <a href="#JOURNAL:@EXPECTED-OUTCOME%20MGL-PAX:GLOSSARY-TERM" title="expected outcome">expected outcome</a>s, while the latter two are
@@ -560,7 +560,7 @@ code is not prepared to handle or replay in a meaningful way.</li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L1391" title="View definition">[glossary-term]</a></span> <span class="dref-name"> <a href="#JOURNAL:@NLX-OUTCOME%20MGL-PAX:GLOSSARY-TERM" >nlx outcome</a></span></span></span></p>
 
-<p>If the <a href="#JOURNAL:JOURNALED%20MGL-PAX:MACRO" title="JOURNAL:JOURNALED MGL-PAX:MACRO"><code>journaled</code></a> <a href="#JOURNAL:@BLOCK%20MGL-PAX:GLOSSARY-TERM" title="block">block</a> performed a <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> that
+<p>If the <a href="#JOURNAL:JOURNALED%20MGL-PAX:MACRO" title="JOURNAL:JOURNALED MGL-PAX:MACRO"><code>journaled</code></a> <a href="#JOURNAL:@BLOCK%20MGL-PAX:GLOSSARY-TERM" title="block">block</a> performed a <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> that
 was not due to a condition, then <a href="#JOURNAL:EVENT-EXIT%20TYPE" title="JOURNAL:EVENT-EXIT TYPE"><code>event-exit</code></a> is <code>:nlx</code> and the
 outcome is <code>nil</code>.</p>
 
@@ -571,7 +571,7 @@ outcome is <code>nil</code>.</p>
 </span><span class="paren1">(<span class="code"><span class="keyword">:out</span> foo <span class="keyword">:nlx</span> nil</span>)</span></span></code></pre>
 
 <p>Note that <a href="#JOURNAL:@CONDITION-OUTCOME%20MGL-PAX:GLOSSARY-TERM" title="condition outcome">condition outcome</a>s and <a href="#JOURNAL:@ERROR-OUTCOME%20MGL-PAX:GLOSSARY-TERM" title="error outcome">error outcome</a>s are also due to
-<a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s but are distinct from nlx outcomes.</p>
+<a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s but are distinct from nlx outcomes.</p>
 Currently, nlx outcomes are detected rather heuristically as there
 is no portable way to detect what really caused the unwinding of the
 stack.</li>
@@ -915,15 +915,15 @@ encountered reading or writing journals by <code>with-journaling</code>,
 <a href="#JOURNAL:JOURNALED%20MGL-PAX:MACRO" title="JOURNAL:JOURNALED MGL-PAX:MACRO"><code>journaled</code></a>, <a href="#JOURNAL:LOGGED%20MGL-PAX:MACRO" title="JOURNAL:LOGGED MGL-PAX:MACRO"><code>logged</code></a>, <a href="#JOURNAL:WITH-REPLAY-FILTER%20MGL-PAX:MACRO" title="JOURNAL:WITH-REPLAY-FILTER MGL-PAX:MACRO"><code>with-replay-filter</code></a>, <a href="#JOURNAL:SYNC-JOURNAL%20FUNCTION" title="JOURNAL:SYNC-JOURNAL FUNCTION"><code>sync-journal</code></a>, and also
 <a href="https://metaspec.dev/t_storage-condition.html" title="STORAGE-CONDITION (MGL-PAX:CLHS CONDITION)"><code>storage-condition</code></a>s, assertion failures, errors calling <code>journaled</code>'s
 <code>values</code> and <code>condition</code> function arguments.
-Crucially, this does not apply to <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s from other
+Crucially, this does not apply to <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s from other
 code, such as <code>journaled</code> <a href="#JOURNAL:@BLOCK%20MGL-PAX:GLOSSARY-TERM" title="block">block</a>s, whose error handling is largely
 unaltered (see <a href="#JOURNAL:@OUT-EVENTS%20MGL-PAX:SECTION" title="Out-events">Out-events</a> and <a href="#JOURNAL:@REPLAY-FAILURES%20MGL-PAX:SECTION" title="Replay failures">Replay failures</a>).</p>
 
-<p>In general, any <a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> from critical parts of the
+<p>In general, any <a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> from critical parts of the
 code is turned into a <code>journaling-failure</code> to protect the integrity of
 the <a href="#JOURNAL:RECORD-JOURNAL%20FUNCTION" title="JOURNAL:RECORD-JOURNAL FUNCTION"><code>record-journal</code></a>. The condition that caused the unwinding is in
 <a href="#JOURNAL:JOURNALING-FAILURE-EMBEDDED-CONDITION%20%28MGL-PAX:READER%20JOURNAL:JOURNALING-FAILURE%29" title="JOURNAL:JOURNALING-FAILURE-EMBEDDED-CONDITION (MGL-PAX:READER JOURNAL:JOURNALING-FAILURE)"><code>journaling-failure-embedded-condition</code></a>, or <code>nil</code> if it was a pure
-<a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> like <a href="https://metaspec.dev/s_throw.html" title="THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>throw</code></a>. This is a <a href="https://metaspec.dev/t_serious-condition.html" title="SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"><code>serious-condition</code></a>, not
+<a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a> like <a href="https://metaspec.dev/s_throw.html" title="THROW (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>throw</code></a>. This is a <a href="https://metaspec.dev/t_serious-condition.html" title="SERIOUS-CONDITION (MGL-PAX:CLHS CONDITION)"><code>serious-condition</code></a>, not
 to be handled within <code>with-journaling</code>.</p>
 
 <p>After a <code>journaling-failure</code>, the journaling mechanism cannot be
@@ -1351,7 +1351,7 @@ Also, see <a href="#JOURNAL:@LOG-RECORD%20MGL-PAX:SECTION" title="`:log-record`"
 <h2><a href="#JOURNAL:@TRACING%20MGL-PAX:SECTION">7 Tracing</a></h2>
 
 <p><a href="#JOURNAL:JTRACE%20MGL-PAX:MACRO" title="JOURNAL:JTRACE MGL-PAX:MACRO"><code>jtrace</code></a> behaves similarly to <a href="sbcl-manual.html#TRACE%20MGL-PAX:MACRO" title="TRACE MGL-PAX:MACRO"><code>cl:trace</code></a> but deals with
-<a href="https://metaspec.dev/chap-26.html#gl_n.htm#non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s gracefully.</p>
+<a href="https://metaspec.dev/chap-26.html#gl_non-local_exit" title="&quot;non-local exit&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">non-local exit</a>s gracefully.</p>
 
 <h5>Basic tracing</h5>
 
@@ -4269,7 +4269,7 @@ boolean-valued symbols on <code>cl:stream</code>s. In Journal, they are used by
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/journal/blob/c69267ea4165b0ccc5c1e2c5eb9482d3f9f97321/src/journal.lisp#L6002" title="View definition">[glossary-term]</a></span> <span class="dref-name"> <a href="#JOURNAL:@READABLE%20MGL-PAX:GLOSSARY-TERM" >readable</a></span></span></span></p>
 In Common Lisp, readable objects are those that can be printed
-<a href="https://metaspec.dev/chap-26.html#gl_r.htm#readably" title="&quot;readably&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">readably</a>. Anything written to stream-based journals needs to
+<a href="https://metaspec.dev/chap-26.html#gl_readably" title="&quot;readably&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">readably</a>. Anything written to stream-based journals needs to
 be readable.</li>
 </ul>
 
@@ -4953,7 +4953,7 @@ be readable.</li>
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-10T03:52:52Z]</h6>
+<h6>[Generated 2026-12-10T05:53:49Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

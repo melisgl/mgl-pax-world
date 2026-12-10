@@ -159,8 +159,8 @@ autoloaded as necessary by all publicly accessible functionality in
 
 <p><em>What if definitions were first-class objects?</em></p>
 
-<p>Some <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining forms</a> do not create first-class
-<a href="https://metaspec.dev/chap-26.html#gl_o.htm#object" title="&quot;object&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">objects</a>. For example, <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a> creates
+<p>Some <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining forms</a> do not create first-class
+<a href="https://metaspec.dev/chap-26.html#gl_object" title="&quot;object&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">objects</a>. For example, <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a> creates
 <a href="https://metaspec.dev/t_function.html" title="FUNCTION (MGL-PAX:CLHS CLASS)"><code>function</code></a> objects, but <a href="https://metaspec.dev/m_defparameter.html" title="DEFVAR (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defvar</code></a> does not create variable
 objects, as no such thing exists in Common Lisp. The main purpose of
 this library is to fill this gap with the introduction of
@@ -296,7 +296,7 @@ actually exist, although changes in the system can invalidate
 them (for example, a <a href="#DREF:DREF%20CLASS" title="DREF:DREF CLASS"><code>dref</code></a> to a function definition can be
 invalidated by <a href="https://metaspec.dev/f_fmakunbound.html" title="FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"><code>fmakunbound</code></a>). <code>dref</code>s must be created with <a href="#DREF:LOCATE%20FUNCTION" title="DREF:LOCATE FUNCTION"><code>locate</code></a> or
 the <a href="#DREF:DREF%20FUNCTION" title="DREF:DREF FUNCTION"><code>dref</code></a> function.</p>
-Two <code>dref</code>s created in the same <a href="https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_environment" title="&quot;dynamic environment&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic environment</a> denote the
+Two <code>dref</code>s created in the same <a href="https://metaspec.dev/chap-26.html#gl_dynamic_environment" title="&quot;dynamic environment&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic environment</a> denote the
 same thing if and only if they are <a href="#DREF:XREF%3D%20FUNCTION" title="DREF:XREF= FUNCTION"><code>xref=</code></a>.</li>
 </ul>
 
@@ -928,7 +928,7 @@ Can be extended via <a href="#DREF-EXT:MAP-DEFINITIONS-OF-TYPE%20GENERIC-FUNCTIO
 This can provide a speedup when multiple calls are made to
 <a href="#DREF:DEFINITIONS%20FUNCTION" title="DREF:DEFINITIONS FUNCTION"><code>definitions</code></a> or <a href="#DREF:DREF-APROPOS%20FUNCTION" title="DREF:DREF-APROPOS FUNCTION"><code>dref-apropos</code></a> within <code>body</code>.</p>
 
-<p>The correctness of the caching requires that, during the <a href="https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_extent" title="&quot;dynamic extent&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic
+<p>The correctness of the caching requires that, during the <a href="https://metaspec.dev/chap-26.html#gl_dynamic_extent" title="&quot;dynamic extent&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic
 extent</a> of <code>body</code>, the following are unchanged:</p>
 
 <ul>
@@ -1056,10 +1056,10 @@ arglist cannot be determined.</p>
 and its kind:</p>
 
 <ul>
-<li><p><code>:ordinary</code> indicates an <a href="https://metaspec.dev/chap-26.html#gl_o.htm#ordinary_lambda_list" title="&quot;ordinary lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">ordinary lambda list</a>,</p></li>
-<li><p><code>:macro</code> a <a href="https://metaspec.dev/chap-26.html#gl_m.htm#macro_lambda_list" title="&quot;macro lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">macro lambda list</a>,</p></li>
-<li><p><code>:deftype</code> a <a href="https://metaspec.dev/chap-26.html#gl_d.htm#deftype_lambda_list" title="&quot;deftype lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">deftype lambda list</a>, and</p></li>
-<li><p><code>:destructuring</code> a <a href="https://metaspec.dev/chap-26.html#gl_d.htm#destructuring_lambda_list" title="&quot;destructuring lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">destructuring lambda list</a>.</p></li>
+<li><p><code>:ordinary</code> indicates an <a href="https://metaspec.dev/chap-26.html#gl_ordinary_lambda_list" title="&quot;ordinary lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">ordinary lambda list</a>,</p></li>
+<li><p><code>:macro</code> a <a href="https://metaspec.dev/chap-26.html#gl_macro_lambda_list" title="&quot;macro lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">macro lambda list</a>,</p></li>
+<li><p><code>:deftype</code> a <a href="https://metaspec.dev/chap-26.html#gl_deftype_lambda_list" title="&quot;deftype lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">deftype lambda list</a>, and</p></li>
+<li><p><code>:destructuring</code> a <a href="https://metaspec.dev/chap-26.html#gl_destructuring_lambda_list" title="&quot;destructuring lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">destructuring lambda list</a>.</p></li>
 </ul>
 
 <p>Extensions via <a href="#DREF-EXT:ARGLIST*%20GENERIC-FUNCTION" title="DREF-EXT:ARGLIST* GENERIC-FUNCTION"><code>arglist*</code></a> are allowed to use other non-<code>nil</code> values for
@@ -1154,7 +1154,7 @@ Can be extended via <a href="#DREF-EXT:DOCSTRING*%20GENERIC-FUNCTION" title="DRE
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/dref/blob/ddf0ffb99b56248ab136281c761671e5dbdcaaae/src/base/dref.lisp#L948" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#DREF:SOURCE-LOCATION%20FUNCTION" >source-location</a></span></span> <span class="arglist">
 object &amp;key error</span></span></p>
 
-<p>Return the Swank source location for the <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a>
+<p>Return the Swank source location for the <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a>
 of <code>object</code>.</p>
 
 <p>The returned Swank location object is to be accessed only through
@@ -1264,9 +1264,9 @@ but it also checks that its object is <a href="https://metaspec.dev/f_constantp.
 <li>Direct locative subtypes: <a href="#DREF:SETF-METHOD%20MGL-PAX:LOCATIVE" title="DREF:SETF-METHOD MGL-PAX:LOCATIVE">setf-method</a>, <a href="#DREF:SETF-FUNCTION%20MGL-PAX:LOCATIVE" title="DREF:SETF-FUNCTION MGL-PAX:LOCATIVE">setf-function</a></li>
 </ul>
 
-<p>Refers to a <a href="https://metaspec.dev/chap-26.html#gl_s.htm#setf_expander" title="&quot;setf expander&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf expander</a> (see <a href="https://metaspec.dev/m_defsetf.html" title="DEFSETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defsetf</code></a> and <a href="https://metaspec.dev/m_define-setf-expander.html" title="DEFINE-SETF-EXPANDER (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>define-setf-expander</code></a>).</p>
+<p>Refers to a <a href="https://metaspec.dev/chap-26.html#gl_setf_expander" title="&quot;setf expander&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf expander</a> (see <a href="https://metaspec.dev/m_defsetf.html" title="DEFSETF (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defsetf</code></a> and <a href="https://metaspec.dev/m_define-setf-expander.html" title="DEFINE-SETF-EXPANDER (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>define-setf-expander</code></a>).</p>
 
-<p><a href="https://metaspec.dev/chap-26.html#gl_s.htm#setf_function" title="&quot;setf function&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Setf functions</a> (e.g. <code>(defun (setf name) ...)</code> or the same
+<p><a href="https://metaspec.dev/chap-26.html#gl_setf_function" title="&quot;setf function&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">Setf functions</a> (e.g. <code>(defun (setf name) ...)</code> or the same
 with <a href="https://metaspec.dev/m_defgeneric.html" title="DEFGENERIC (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defgeneric</code></a>) are handled by the <a href="#DREF:SETF-FUNCTION%20MGL-PAX:LOCATIVE" title="DREF:SETF-FUNCTION MGL-PAX:LOCATIVE"><code>setf-function</code></a>,
 <a href="#DREF:SETF-GENERIC-FUNCTION%20MGL-PAX:LOCATIVE" title="DREF:SETF-GENERIC-FUNCTION MGL-PAX:LOCATIVE"><code>setf-generic-function</code></a>, and <code>setf-method</code> locatives.</p>
 <code>setf</code> expander references do not <a href="#DREF:RESOLVE%20FUNCTION" title="DREF:RESOLVE FUNCTION"><code>resolve</code></a>.</li>
@@ -1327,7 +1327,7 @@ Refers to a <a href="https://metaspec.dev/f_compiler-macro-function.html" title=
 <li>Direct locative supertypes: <a href="#COMPILER-MACRO%20MGL-PAX:LOCATIVE" title="COMPILER-MACRO MGL-PAX:LOCATIVE">compiler-macro</a></li>
 </ul>
 
-<p>Refers to a compiler macro with a <a href="https://metaspec.dev/chap-26.html#gl_s.htm#setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
+<p>Refers to a compiler macro with a <a href="https://metaspec.dev/chap-26.html#gl_setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
 <code>setf-compiler-macro</code> references do not <a href="#DREF:RESOLVE%20FUNCTION" title="DREF:RESOLVE FUNCTION"><code>resolve</code></a>.</li>
 </ul>
 
@@ -1349,7 +1349,7 @@ Refers to a <a href="https://metaspec.dev/f_compiler-macro-function.html" title=
 </ul>
 
 <p>Refers to a global function, typically defined with <a href="https://metaspec.dev/m_defun.html" title="DEFUN (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defun</code></a>. The
-<a href="#DREF:@NAME%20MGL-PAX:GLOSSARY-TERM" title="name">name</a> must be a <a href="https://metaspec.dev/chap-26.html#gl_f.htm#function_name" title="&quot;function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function name</a>.</p>
+<a href="#DREF:@NAME%20MGL-PAX:GLOSSARY-TERM" title="name">name</a> must be a <a href="https://metaspec.dev/chap-26.html#gl_function_name" title="&quot;function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function name</a>.</p>
 
 <pre><code><span class="code"><span class="paren1">(<span class="code">dref 'print '<i><span class="symbol">function</span></i></span>)</span>
 ==&gt; #&lt;DREF PRINT FUNCTION&gt;</span></code></pre>
@@ -1369,7 +1369,7 @@ Refers to a <a href="https://metaspec.dev/f_compiler-macro-function.html" title=
 <li>Direct locative subtypes: <a href="#MGL-PAX:STRUCTURE-ACCESSOR%20MGL-PAX:LOCATIVE" title="MGL-PAX:STRUCTURE-ACCESSOR MGL-PAX:LOCATIVE">structure-accessor</a>, <a href="#DREF:SETF-GENERIC-FUNCTION%20MGL-PAX:LOCATIVE" title="DREF:SETF-GENERIC-FUNCTION MGL-PAX:LOCATIVE">setf-generic-function</a></li>
 </ul>
 
-<p>Refers to a global <code>function</code>(<a href="https://metaspec.dev/x_function.html" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FUNCTION%20DREF:FOREIGN-TYPE" title="FUNCTION DREF:FOREIGN-TYPE"><code>1</code></a>) with a <a href="https://metaspec.dev/chap-26.html#gl_s.htm#setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
+<p>Refers to a global <code>function</code>(<a href="https://metaspec.dev/x_function.html" title="FUNCTION (MGL-PAX:CLHS NIL)"><code>0</code></a> <a href="sbcl-manual.html#FUNCTION%20DREF:FOREIGN-TYPE" title="FUNCTION DREF:FOREIGN-TYPE"><code>1</code></a>) with a <a href="https://metaspec.dev/chap-26.html#gl_setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
 
 <pre><code><span class="code"><span class="paren1">(<span class="code"><i><span class="symbol">defun</span></i> <span class="paren2">(<span class="code">setf ooh</span>)</span> <span class="paren2">(<span class="code"></span>)</span></span>)</span>
 <span class="paren1">(<span class="code">locate #'<span class="paren2">(<span class="code">setf ooh</span>)</span></span>)</span>
@@ -1391,7 +1391,7 @@ Refers to a <a href="https://metaspec.dev/f_compiler-macro-function.html" title=
 <li>Direct locative subtypes: <a href="#DREF:SETF-GENERIC-FUNCTION%20MGL-PAX:LOCATIVE" title="DREF:SETF-GENERIC-FUNCTION MGL-PAX:LOCATIVE">setf-generic-function</a></li>
 </ul>
 Refers to a <a href="https://metaspec.dev/t_generic-function.html" title="GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"><code>generic-function</code></a>, typically defined with
-<a href="https://metaspec.dev/m_defgeneric.html" title="DEFGENERIC (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defgeneric</code></a>. The <a href="#DREF:@NAME%20MGL-PAX:GLOSSARY-TERM" title="name">name</a> must be a <a href="https://metaspec.dev/chap-26.html#gl_f.htm#function_name" title="&quot;function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function name</a>.</li>
+<a href="https://metaspec.dev/m_defgeneric.html" title="DEFGENERIC (MGL-PAX:CLHS MGL-PAX:MACRO)"><code>defgeneric</code></a>. The <a href="#DREF:@NAME%20MGL-PAX:GLOSSARY-TERM" title="name">name</a> must be a <a href="https://metaspec.dev/chap-26.html#gl_function_name" title="&quot;function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function name</a>.</li>
 </ul>
 
 <p><a id="x-28DREF-3ASETF-GENERIC-FUNCTION-20MGL-PAX-3ALOCATIVE-29"></a>
@@ -1404,7 +1404,7 @@ Refers to a <a href="https://metaspec.dev/t_generic-function.html" title="GENERI
 <li>Direct locative supertypes: <a href="#GENERIC-FUNCTION%20MGL-PAX:LOCATIVE" title="GENERIC-FUNCTION MGL-PAX:LOCATIVE">generic-function</a>, <a href="#DREF:SETF-FUNCTION%20MGL-PAX:LOCATIVE" title="DREF:SETF-FUNCTION MGL-PAX:LOCATIVE">setf-function</a></li>
 </ul>
 
-<p>Refers to a global <a href="https://metaspec.dev/t_generic-function.html" title="GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"><code>generic-function</code></a> with a <a href="https://metaspec.dev/chap-26.html#gl_s.htm#setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
+<p>Refers to a global <a href="https://metaspec.dev/t_generic-function.html" title="GENERIC-FUNCTION (MGL-PAX:CLHS CLASS)"><code>generic-function</code></a> with a <a href="https://metaspec.dev/chap-26.html#gl_setf_function_name" title="&quot;setf function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">setf function name</a>.</p>
 
 <pre><code><span class="code"><span class="paren1">(<span class="code"><i><span class="symbol">defgeneric</span></i> <span class="paren2">(<span class="code">setf oog</span>)</span> <span class="paren2">(<span class="code"></span>)</span></span>)</span>
 <span class="paren1">(<span class="code">locate #'<span class="paren2">(<span class="code">setf oog</span>)</span></span>)</span>
@@ -1426,7 +1426,7 @@ Refers to a <a href="https://metaspec.dev/t_generic-function.html" title="GENERI
 <li>Direct locative subtypes: <a href="#MGL-PAX:WRITER%20MGL-PAX:LOCATIVE" title="MGL-PAX:WRITER MGL-PAX:LOCATIVE">writer</a>, <a href="#MGL-PAX:READER%20MGL-PAX:LOCATIVE" title="MGL-PAX:READER MGL-PAX:LOCATIVE">reader</a>, <a href="#DREF:SETF-METHOD%20MGL-PAX:LOCATIVE" title="DREF:SETF-METHOD MGL-PAX:LOCATIVE">setf-method</a></li>
 </ul>
 
-<p>Refers to a <a href="https://metaspec.dev/t_method.html" title="METHOD (MGL-PAX:CLHS CLASS)"><code>method</code></a>. <a href="#DREF:@NAME%20MGL-PAX:GLOSSARY-TERM" title="name">name</a> must be a <a href="https://metaspec.dev/chap-26.html#gl_f.htm#function_name" title="&quot;function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function name</a>.
+<p>Refers to a <a href="https://metaspec.dev/t_method.html" title="METHOD (MGL-PAX:CLHS CLASS)"><code>method</code></a>. <a href="#DREF:@NAME%20MGL-PAX:GLOSSARY-TERM" title="name">name</a> must be a <a href="https://metaspec.dev/chap-26.html#gl_function_name" title="&quot;function name&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">function name</a>.
 <code>method-qualifiers-and-specializers</code> has the form</p>
 
 <pre><code>(&lt;QUALIFIER&gt;* &lt;SPECIALIZERS&gt;)
@@ -1629,8 +1629,8 @@ the moral equivalent of</p>
 
 <p>Naturally, <code>class</code> is the locative type for <a href="https://metaspec.dev/t_class.html" title="CLASS (MGL-PAX:CLHS CLASS)"><code>class</code></a>es.</p>
 
-<p><a href="#DREF:ARGLIST%20FUNCTION" title="DREF:ARGLIST FUNCTION"><code>arglist</code></a> returns the <a href="https://metaspec.dev/chap-26.html#gl_c.htm#compound_type_specifier" title="&quot;compound type specifier&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compound type specifier</a> syntax
-associated with <a href="https://metaspec.dev/chap-26.html#gl_s.htm#system_class" title="&quot;system class&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">system class</a>es. E.g. for the <a href="https://metaspec.dev/t_integer.html" title="INTEGER (MGL-PAX:CLHS CLASS)"><code>integer</code></a>
+<p><a href="#DREF:ARGLIST%20FUNCTION" title="DREF:ARGLIST FUNCTION"><code>arglist</code></a> returns the <a href="https://metaspec.dev/chap-26.html#gl_compound_type_specifier" title="&quot;compound type specifier&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">compound type specifier</a> syntax
+associated with <a href="https://metaspec.dev/chap-26.html#gl_system_class" title="&quot;system class&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">system class</a>es. E.g. for the <a href="https://metaspec.dev/t_integer.html" title="INTEGER (MGL-PAX:CLHS CLASS)"><code>integer</code></a>
 class:</p>
 
 <pre><code><span class="code"><span class="paren1">(<span class="code">arglist <span class="paren2">(<span class="code">find-class 'integer</span>)</span></span>)</span>
@@ -2193,7 +2193,7 @@ automatically to the list of superclasses.</p></li>
 <ul>
 <li><p>The general form of <code>locative-type-and-lambda-list</code>
   is (<code>locative-type</code> <a href="https://metaspec.dev/chap-3.html#sec_3_4_1" title="&quot;3.4.1&quot; (MGL-PAX:CLHS MGL-PAX:SECTION)"><code>&amp;rest</code></a> <code>lambda-list</code>), where <code>locative-type</code> is a
-  <a href="https://metaspec.dev/t_symbol.html" title="SYMBOL (MGL-PAX:CLHS CLASS)"><code>symbol</code></a>, and <code>lambda-list</code> is a <a href="https://metaspec.dev/chap-26.html#gl_d.htm#destructuring_lambda_list" title="&quot;destructuring lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">destructuring lambda list</a>.
+  <a href="https://metaspec.dev/t_symbol.html" title="SYMBOL (MGL-PAX:CLHS CLASS)"><code>symbol</code></a>, and <code>lambda-list</code> is a <a href="https://metaspec.dev/chap-26.html#gl_destructuring_lambda_list" title="&quot;destructuring lambda list&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">destructuring lambda list</a>.
   The <a href="#DREF-EXT:LOCATIVE-ARGS%20FUNCTION" title="DREF-EXT:LOCATIVE-ARGS FUNCTION"><code>locative-args</code></a> of <a href="#DREF:DREF%20CLASS" title="DREF:DREF CLASS"><code>dref</code></a>s with <a href="#DREF:@LOCATIVE-TYPE%20MGL-PAX:GLOSSARY-TERM" title="locative type">locative type</a>
   <code>locative-type</code> (the argument given to this macro) always conform to
   this lambda list. See <a href="#DREF-EXT:CHECK-LOCATIVE-ARGS%20MGL-PAX:MACRO" title="DREF-EXT:CHECK-LOCATIVE-ARGS MGL-PAX:MACRO"><code>check-locative-args</code></a>.</p>
@@ -2643,10 +2643,10 @@ Call the <a href="#DREF-EXT:DEFINE-CAST%20MGL-PAX:MACRO" title="DREF-EXT:DEFINE-
 &amp;optional format-control &amp;rest format-args</span></span></p>
 
 <p>Call this function to signal a <a href="#DREF-EXT:LOCATE-ERROR%20CONDITION" title="DREF-EXT:LOCATE-ERROR CONDITION"><code>locate-error</code></a> condition from the
-<a href="https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_extent" title="&quot;dynamic extent&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic extent</a> of a <a href="#DREF:LOCATE%20FUNCTION" title="DREF:LOCATE FUNCTION"><code>locate</code></a> call, that is, from the <code>body</code>s
+<a href="https://metaspec.dev/chap-26.html#gl_dynamic_extent" title="&quot;dynamic extent&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic extent</a> of a <a href="#DREF:LOCATE%20FUNCTION" title="DREF:LOCATE FUNCTION"><code>locate</code></a> call, that is, from the <code>body</code>s
 of <a href="#DREF-EXT:DEFINE-LOOKUP%20MGL-PAX:MACRO" title="DREF-EXT:DEFINE-LOOKUP MGL-PAX:MACRO"><code>define-lookup</code></a>, <a href="#DREF-EXT:DEFINE-LOCATOR%20MGL-PAX:MACRO" title="DREF-EXT:DEFINE-LOCATOR MGL-PAX:MACRO"><code>define-locator</code></a> and <a href="#DREF-EXT:DEFINE-CAST%20MGL-PAX:MACRO" title="DREF-EXT:DEFINE-CAST MGL-PAX:MACRO"><code>define-cast</code></a>. It is an error to
 call <code>locate-error</code> elsewhere.</p>
-<code>format-control</code>, if non-<code>nil</code>, is a <a href="https://metaspec.dev/chap-26.html#gl_f.htm#format_control" title="&quot;format control&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">format control</a> for which
+<code>format-control</code>, if non-<code>nil</code>, is a <a href="https://metaspec.dev/chap-26.html#gl_format_control" title="&quot;format control&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">format control</a> for which
 <code>format-args</code> are suitable.</li>
 </ul>
 
@@ -2693,7 +2693,7 @@ It is an error for methods of this generic function to return an
 &amp;rest format-and-args</span></span></p>
 
 <p>Call this function to signal a <a href="#DREF-EXT:RESOLVE-ERROR%20CONDITION" title="DREF-EXT:RESOLVE-ERROR CONDITION"><code>resolve-error</code></a> condition from the
-<a href="https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_extent" title="&quot;dynamic extent&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic extent</a> of a <a href="#DREF-EXT:RESOLVE*%20GENERIC-FUNCTION" title="DREF-EXT:RESOLVE* GENERIC-FUNCTION"><code>resolve*</code></a> method. It is an error to call
+<a href="https://metaspec.dev/chap-26.html#gl_dynamic_extent" title="&quot;dynamic extent&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">dynamic extent</a> of a <a href="#DREF-EXT:RESOLVE*%20GENERIC-FUNCTION" title="DREF-EXT:RESOLVE* GENERIC-FUNCTION"><code>resolve*</code></a> method. It is an error to call
 <code>resolve-error</code> elsewhere.</p>
 <code>format-and-args</code>, if non-<code>nil</code>, is a format string and arguments
 suitable for <a href="https://metaspec.dev/f_format.html" title="FORMAT (MGL-PAX:CLHS FUNCTION)"><code>format</code></a>.</li>
@@ -3291,7 +3291,7 @@ All <a href="#DREF:@LOCATIVE-TYPE%20MGL-PAX:GLOSSARY-TERM" title="locative type"
 
 <h3><a href="#DREF-EXT:@SOURCE-LOCATIONS%20MGL-PAX:SECTION">9.7 Source Locations</a></h3>
 
-<p>These represent the file or buffer position of a <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining
+<p>These represent the file or buffer position of a <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining
 form</a> and are returned by the <a href="#DREF:SOURCE-LOCATION%20FUNCTION" title="DREF:SOURCE-LOCATION FUNCTION"><code>source-location</code></a> function. For
 the details, see the Elisp function <code>slime-goto-source-location</code>.</p>
 
@@ -3322,8 +3322,8 @@ See if <code>object</code> is a source location object.</li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/dref/blob/ddf0ffb99b56248ab136281c761671e5dbdcaaae/src/full/source-location.lisp#L41" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#DREF-EXT:SOURCE-LOCATION-FILE%20FUNCTION" >source-location-file</a></span></span> <span class="arglist">
 location</span></span></p>
-Return the name of the file of the <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a>.
-This may be <code>nil</code>, for example, if <code>location</code> is of a <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining
+Return the name of the file of the <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a>.
+This may be <code>nil</code>, for example, if <code>location</code> is of a <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining
 form</a> that was entered at the REPL, or compiled in the
 <code>*slime-scratch*</code> buffer.</li>
 </ul>
@@ -3334,7 +3334,7 @@ form</a> that was entered at the REPL, or compiled in the
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/dref/blob/ddf0ffb99b56248ab136281c761671e5dbdcaaae/src/full/source-location.lisp#L52" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#DREF-EXT:SOURCE-LOCATION-FILE-POSITION%20FUNCTION" >source-location-file-position</a></span></span> <span class="arglist">
 location</span></span></p>
-Return the file position of the <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> or <code>nil</code>
+Return the file position of the <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> or <code>nil</code>
 if it's not available. The first position is 0.</li>
 </ul>
 
@@ -3344,7 +3344,7 @@ if it's not available. The first position is 0.</li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/dref/blob/ddf0ffb99b56248ab136281c761671e5dbdcaaae/src/full/source-location.lisp#L60" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#DREF-EXT:SOURCE-LOCATION-BUFFER%20FUNCTION" >source-location-buffer</a></span></span> <span class="arglist">
 location</span></span></p>
-Return the name of the Emacs buffer of the <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> or
+Return the name of the Emacs buffer of the <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> or
 <code>nil</code> if there is no such Emacs buffer.</li>
 </ul>
 
@@ -3354,7 +3354,7 @@ Return the name of the Emacs buffer of the <a href="https://metaspec.dev/chap-26
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/dref/blob/ddf0ffb99b56248ab136281c761671e5dbdcaaae/src/full/source-location.lisp#L69" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#DREF-EXT:SOURCE-LOCATION-BUFFER-POSITION%20FUNCTION" >source-location-buffer-position</a></span></span> <span class="arglist">
 location</span></span></p>
-Return the position of the <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> in
+Return the position of the <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> in
 <a href="#DREF-EXT:SOURCE-LOCATION-BUFFER%20FUNCTION" title="DREF-EXT:SOURCE-LOCATION-BUFFER FUNCTION"><code>source-location-buffer</code></a> or <code>nil</code> if it's not available. The first
 position is 1.</li>
 </ul>
@@ -3365,7 +3365,7 @@ position is 1.</li>
 <ul>
 <li><p><span class=dref-bullet><span class=dref><span class="locative-type"><a href="https://github.com/melisgl/dref/blob/ddf0ffb99b56248ab136281c761671e5dbdcaaae/src/full/source-location.lisp#L80" title="View definition">[function]</a></span> <span class="dref-name"> <a href="#DREF-EXT:SOURCE-LOCATION-SNIPPET%20FUNCTION" >source-location-snippet</a></span></span> <span class="arglist">
 location</span></span></p>
-Return the <a href="https://metaspec.dev/chap-26.html#gl_d.htm#defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> or a prefix of it as a string or <code>nil</code>
+Return the <a href="https://metaspec.dev/chap-26.html#gl_defining_form" title="&quot;defining form&quot; (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)">defining form</a> or a prefix of it as a string or <code>nil</code>
 if it's not available.</li>
 </ul>
 
@@ -4056,7 +4056,7 @@ returns its own <a href="#DREF:SOURCE-LOCATION%20FUNCTION" title="DREF:SOURCE-LO
 </ul>
 
 <p> </div></p>
-<h6>[Generated 2026-12-10T03:52:52Z]</h6>
+<h6>[Generated 2026-12-10T05:53:49Z]</h6>
   </div>
 </div>
 <script>$('#page-toc').toc({'selectors': 'h1,h2,h3,h4'});</script>

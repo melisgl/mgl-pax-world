@@ -897,10 +897,12 @@ Now let's examine the most important pieces.
     run-time behaviour or introducing any run-time overhead. [Top level
     forms][0f52] remain top level when wrapped in `note`. The names of
     notes live in the same global namespace regardless of nesting or
-    whether they are [top level form][0f52]s. *These properties come at
-    the price of `note` being weird: it defines named notes at
-    macro-expansion time (or load time). But the definitions are
-    idempotent, so it's fine to macroexpand `note` any number of times.*
+    whether they are [top level form][0f52]s.
+
+    > *Note*: These properties come at the price of `note` being weird: it
+    > defines named notes at macro-expansion time (or load time). But
+    > the definitions are idempotent, so it's fine to macroexpand `note`
+    > any number of times.
 
     Notes are similar to Lisp comments, but they can be included in the
     documentation. In fact, notes are auto-included: a [Specific Link][0361] to
@@ -5603,7 +5605,7 @@ they are presented.
 
 [051b]: https://metaspec.dev/chap-22.html#sec_22_3_8_2 "\"22.3.8.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[059c]: https://metaspec.dev/chap-26.html#gl_o.htm#ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[059c]: https://metaspec.dev/chap-26.html#gl_ordinary_lambda_list "\"ordinary lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [0617]: dref-manual.md#DREF:XREF%3D%20FUNCTION "DREF:XREF= FUNCTION"
 
@@ -5637,7 +5639,7 @@ they are presented.
 
 [0f42]: https://metaspec.dev/chap-2.html#sec_2_4_8_20 "\"2.4.8.20\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
-[0f52]: https://metaspec.dev/chap-26.html#gl_t.htm#top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[0f52]: https://metaspec.dev/chap-26.html#gl_top_level_form "\"top level form\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [0fa3]: #MGL-PAX:@LOCATIVE-ALIASES%20MGL-PAX:SECTION "Locative Aliases"
 
@@ -5655,7 +5657,7 @@ they are presented.
 
 [13a9]: #MGL-PAX:UPDATE-ASDF-SYSTEM-READMES%20FUNCTION "MGL-PAX:UPDATE-ASDF-SYSTEM-READMES FUNCTION"
 
-[13c7]: https://metaspec.dev/chap-26.html#gl_a.htm#atomic "\"atomic\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[13c7]: https://metaspec.dev/chap-26.html#gl_atomic "\"atomic\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [142c]: https://metaspec.dev/chap-6.html#sec_6_1_2_1 "\"6.1.2.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
@@ -5709,7 +5711,7 @@ they are presented.
 
 [2143]: dref-manual.md#DREF:@DEFINITION%20MGL-PAX:GLOSSARY-TERM "definition"
 
-[21f4]: https://metaspec.dev/chap-26.html#gl_l.htm#loop_keyword "\"loop keyword\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[21f4]: https://metaspec.dev/chap-26.html#gl_loop_keyword "\"loop keyword\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [2243]: https://metaspec.dev/v_stdebug-iost.html "*TRACE-OUTPUT* (MGL-PAX:CLHS VARIABLE)"
 
@@ -5763,11 +5765,11 @@ they are presented.
 
 [34d3]: #MGL-PAX:@INDEXING-DEFINITIONS%20MGL-PAX:SECTION "Indexing Definitions"
 
-[35a2]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[35a2]: https://metaspec.dev/chap-26.html#gl_setf_expander "\"setf expander\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [36e1]: #MGL-PAX:@HTML-OUTPUT%20MGL-PAX:SECTION "HTML Output"
 
-[36e9]: https://metaspec.dev/chap-26.html#gl_d.htm#dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[36e9]: https://metaspec.dev/chap-26.html#gl_dynamic_extent "\"dynamic extent\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [378f]: #MGL-PAX:@PARSING%20MGL-PAX:SECTION "Parsing"
 
@@ -5783,7 +5785,7 @@ they are presented.
 
 [3942]: #MGL-PAX:@STABLE-PRINTED-LOCATIVE%20MGL-PAX:GLOSSARY-TERM "stable printed locative"
 
-[3972]: https://metaspec.dev/chap-26.html#gl_r.htm#reader_macro "\"reader macro\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[3972]: https://metaspec.dev/chap-26.html#gl_reader_macro "\"reader macro\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [39df]: https://metaspec.dev/m_with-standard-io-syntax.html "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
@@ -5801,7 +5803,7 @@ they are presented.
 
 [3fb5]: https://metaspec.dev/f_equal.html "EQUAL (MGL-PAX:CLHS FUNCTION)"
 
-[407c]: https://metaspec.dev/chap-26.html#gl_h.htm#home_package "\"home package\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[407c]: https://metaspec.dev/chap-26.html#gl_home_package "\"home package\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [4143]: https://metaspec.dev/f_stringeq.html "STRING= (MGL-PAX:CLHS FUNCTION)"
 
@@ -5893,7 +5895,7 @@ they are presented.
 
 [5fd4]: https://metaspec.dev/t_eql.html "EQL (MGL-PAX:CLHS TYPE)"
 
-[6067]: https://metaspec.dev/chap-26.html#gl_d.htm#destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[6067]: https://metaspec.dev/chap-26.html#gl_destructuring_lambda_list "\"destructuring lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [60e4]: https://metaspec.dev/chap-22.html#sec_22_3_8_3 "\"22.3.8.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
@@ -5987,7 +5989,7 @@ they are presented.
 
 [78d1]: https://metaspec.dev/v_st.html "** (MGL-PAX:CLHS VARIABLE)"
 
-[7a4e]: https://metaspec.dev/chap-26.html#gl_s.htm#section "\"section\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[7a4e]: https://metaspec.dev/chap-26.html#gl_section "\"section\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [7a7f]: https://metaspec.dev/chap-2.html#sec_2_4_8_3 "\"2.4.8.3\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
@@ -6105,15 +6107,15 @@ they are presented.
 
 [97ba]: dref-manual.md#DREF-EXT:LOCATIVE-TYPE%20FUNCTION "DREF-EXT:LOCATIVE-TYPE FUNCTION"
 
-[98ff]: https://metaspec.dev/chap-26.html#gl_l.htm#lambda_list "\"lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[98ff]: https://metaspec.dev/chap-26.html#gl_lambda_list "\"lambda list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [9927]: https://metaspec.dev/chap-22.html#sec_22_3_2_1 "\"22.3.2.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [99b0]: dref-manual.md#DREF:LOCATIVE-TYPES%20FUNCTION "DREF:LOCATIVE-TYPES FUNCTION"
 
-[99b05]: https://metaspec.dev/chap-26.html#gl_s.htm#setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[99b05]: https://metaspec.dev/chap-26.html#gl_setf_function "\"setf function\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
-[9b15]: https://metaspec.dev/chap-26.html#gl_a.htm#accessible "\"accessible\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[9b15]: https://metaspec.dev/chap-26.html#gl_accessible "\"accessible\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [9b43]: https://metaspec.dev/m_defpackage.html "DEFPACKAGE (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
@@ -6195,7 +6197,7 @@ they are presented.
 
 [b0b0]: #MGL-PAX:@CONFIGURING-INDICES%20MGL-PAX:SECTION "Configuring Indices"
 
-[b18e]: https://metaspec.dev/chap-26.html#gl_p.htm#property_list "\"property list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[b18e]: https://metaspec.dev/chap-26.html#gl_property_list "\"property list\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [b19d]: #MGL-PAX:@CONCEPT-KEY%20MGL-PAX:GLOSSARY-TERM "concept key"
 
@@ -6249,7 +6251,7 @@ they are presented.
 
 [c2d3]: #MGL-PAX:@MARKDOWN-SUPPORT%20MGL-PAX:SECTION "Markdown Support"
 
-[c2fd]: https://metaspec.dev/chap-26.html#gl_i.htm#implicit_progn "\"implicit progn\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[c2fd]: https://metaspec.dev/chap-26.html#gl_implicit_progn "\"implicit progn\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [c340]: dref-manual.md#DREF:PSEUDO-LOCATIVE-TYPES%20FUNCTION "DREF:PSEUDO-LOCATIVE-TYPES FUNCTION"
 
@@ -6301,7 +6303,7 @@ they are presented.
 
 [d1dc]: #MGL-PAX:@GLOSSARY-TERMS%20MGL-PAX:SECTION "Glossary Terms"
 
-[d273]: https://metaspec.dev/chap-26.html#gl_f.htm#format_directive "\"format directive\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[d273]: https://metaspec.dev/chap-26.html#gl_format_directive "\"format directive\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [d296]: https://metaspec.dev/chap-22.html#sec_22_3_9_1 "\"22.3.9.1\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
@@ -6459,7 +6461,7 @@ they are presented.
 
 [f7e6]: #MGL-PAX:@DUMMY-OUTPUT%20MGL-PAX:SECTION "Dummy Output"
 
-[f83b]: https://metaspec.dev/chap-26.html#gl_l.htm#lisp_read-eval-print_loop "\"Lisp read-eval-print loop\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+[f83b]: https://metaspec.dev/chap-26.html#gl_lisp_read-eval-print_loop "\"Lisp read-eval-print loop\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
 
 [f9fa]: https://metaspec.dev/chap-22.html#sec_22_3_2_5 "\"22.3.2.5\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
