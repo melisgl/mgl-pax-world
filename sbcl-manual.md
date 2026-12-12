@@ -697,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.254-2c9df52`, generated *2026-12-12 15:53:10*. See
+The output is for SBCL version `2.6.11.255-c746228`, generated *2026-12-12 17:52:29*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -1062,7 +1062,7 @@ returns its argument after performing the same check that
 
 #### 2.3.2 Build Options
 
-The following is a list is build option with the default value and
+The following is a list of build option with the default value and
 whether they are retained in [`cl:*features*`][6234] in the built SBCL in
 parentheses.
 
