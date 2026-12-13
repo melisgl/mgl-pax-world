@@ -823,8 +823,8 @@ Now let's examine the most important pieces.
 
 - \[macro\] **define-package** *package-name \&body options*
 
-    This is like [`cl:defpackage`][9b43] but portably additive. Use this if you use
-    [`defsection`][72b4] to export stuff.
+    This is like [`cl:defpackage`][9b43] but portably additive.
+    Use this if you use [`defsection`][72b4] to export stuff.
 
     Additive means that `options` (e.g. `(:use "MYPKG")`) are translated
     to `(use-package "MYPKG")` and executed in the order given by
@@ -838,8 +838,8 @@ Now let's examine the most important pieces.
 
     4. `:export`
 
-    The non-standard options `:local-nicknames`, SBCL's `:implement` and
-    `:lock` are also supported.
+    The non-standard option `:local-nicknames` is handled after these.
+    Then come SBCL's `:implement` and `:lock` options.
 
     Notable consequences of the above:
 
@@ -854,6 +854,11 @@ Now let's examine the most important pieces.
 
     - `defpackage` has an implementation-defined default for `:use`.
       `define-package` defaults to an empty `:use`.
+
+    - `:nicknames` and `:local-nicknames` are also additive.
+
+    - If `:documentation` is not specified, it is not changed. To remove
+      the documentation, use `(:documentation nil)`.
 
     See `uiop:define-package` for an alternative that's not additive, but
     establishes the given definition removing e.g. nicknames, uses, and

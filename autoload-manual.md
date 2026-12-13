@@ -522,33 +522,23 @@ to be circular. The rules for loading are as follows.
     *This is an [autodef][af1d] with no public [loaddef][e4a5]. See below.*
 
     Unlike [`defpackage`][9b43], if the package is already defined,
-    `defpackage/auto` extends it additively. The additivity means that
-    instead of replacing the package definition or signalling errors on
-    redefinition, it expands into individual package-altering operations
-    such as [`shadow`][d0c4], [`use-package`][2264] and [`export`][0c4f]. This allows the package
-    state to be built incrementally, but it also means that
-    the `(definer name)` syntax cannot be supported. `defpackage/auto` is
-    idempotent.
-
-    In addition, `defpackage/auto` deviates from `defpackage` in the
-    following ways.
-
-    - The default `:use` list is empty.
-
-    - `:size` is not supported.
-
-    - Implementation-specific extensions such as `:local-nicknames` are
-      not supported. Use `add-package-local-nickname` after the
-      `defpackage/auto`.
+    `defpackage/auto` extends it additively with [`pax:define-package`][63f3]. The
+    additivity means that instead of replacing the package definition or
+    signalling errors on redefinition, it expands into individual
+    package-altering operations such as [`shadow`][d0c4], [`use-package`][2264] and [`export`][0c4f].
+    This allows the package state to be built incrementally, but it also
+    means that the `(definer name)` syntax cannot be supported.
+    `defpackage/auto` is idempotent.
 
     **Loaddef:** The corresponding [loaddef][e4a5] is not public and must be
     [generated][c1d4]. As in the expansion of
     `defpackage/auto` itself, the generated operations are additive.
 
-    - The generated loaddef reconstructs the package states as they
-      exist after all [`:auto-depends-on`][9b08] systems are loaded. Thus, manual
-      modifications after the `defpackage/auto` definition (e.g. by
-      additional `export`s) are reflected in the loaddef.
+    - The generated loaddef reconstructs the package states not from the
+      `defpackage/auto` form, but from their state after all
+      [`:auto-depends-on`][9b08] systems are loaded. Thus, manual modifications
+      after the `defpackage/auto` definition (e.g. by additional `export`s)
+      are reflected in the loaddef.
 
     - To handle circular dependencies, the loaddefs of all [autodef][af1d]
       packages and those passed in the [`packages`][1d5a] argument to
@@ -559,6 +549,9 @@ to be circular. The rules for loading are as follows.
     - Any reference to non-existent packages (e.g. in `:use`) or symbols
       in non-existent packages (e.g. `:import-from`) is silently skipped
       when the loaddef is evaluated.
+
+    - The loaddef is not affected by `:size` or SBCL's `:implement` and
+      `:lock` options.
 
     Instead of `defpackage/auto`, one may use, for example, `defpackage` or
     `uiop:define-package` and arrange for [Automatically Generating Loaddefs][c1d4] for the
@@ -634,9 +627,8 @@ to be circular. The rules for loading are as follows.
     This is the list of the names of systems that this
     system may autoload. The names are canonicalized with
     `asdf:coerce-name`. It is an [`autoload-warning`][da95] if a [loaddef][e4a5] refers
-    to a system not listed here. This is also used by
-    [`extract-loaddefs`][dd7e] and affects the checks performed by
-    [Loading Systems][ddfa].
+    to a system not listed here. This is also used by [`extract-loaddefs`][dd7e]
+    and affects the checks performed by [Loading Systems][ddfa].
 
 <a id="x-28AUTOLOAD-3ASYSTEM-AUTO-LOADDEFS-20-28MGL-PAX-3AREADER-20AUTOLOAD-3AAUTOLOAD-SYSTEM-29-29"></a>
 <a id="AUTOLOAD:SYSTEM-AUTO-LOADDEFS%20%28MGL-PAX:READER%20AUTOLOAD:AUTOLOAD-SYSTEM%29"></a>
@@ -840,6 +832,8 @@ to be circular. The rules for loading are as follows.
 [5968]: #%22autoload%22%20ASDF%2FSYSTEM:SYSTEM "\"autoload\" ASDF/SYSTEM:SYSTEM"
 
 [609c]: https://metaspec.dev/f_fmakunbound.html "FMAKUNBOUND (MGL-PAX:CLHS FUNCTION)"
+
+[63f3]: pax-manual.md#MGL-PAX:DEFINE-PACKAGE%20MGL-PAX:MACRO "MGL-PAX:DEFINE-PACKAGE MGL-PAX:MACRO"
 
 [643f]: #AUTOLOAD:@PACKAGES%20MGL-PAX:SECTION "Packages"
 
