@@ -1814,6 +1814,8 @@ based on the `doc-type` argument of [`cl:documentation`][c5ae].
 
 - \[locative\] **lambda** *\&key arglist arglist-type docstring docstring-package file file-position snippet \&allow-other-keys*
 
+    - This is a [`pseudo`][943a] locative type.
+
     A [pseudo locative type][c340] that carries its
     [`arglist`][e6bd], [`docstring`][affc] and [`source-location`][32da] in the locative itself. See
     [`make-source-location`][3bdc] for the description of `file`, [`file-position`][6f95], and

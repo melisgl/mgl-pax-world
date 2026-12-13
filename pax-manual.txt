@@ -820,6 +820,8 @@ in the context of Generating Documentation).
 
 - [locative] dislocated
 
+    - This is a pseudo locative type.
+
     Refers to a symbol in a non-specific context. Useful for
     suppressing Unspecific Autolinking. For example, if there is a
     function called foo then
@@ -837,6 +839,8 @@ in the context of Generating Documentation).
 
 - [locative] argument
 
+    - This is a pseudo locative type.
+
     An alias for dislocated, allowing one to refer to an
     argument of a macro without accidentally linking to a class that has
     the same name as that argument. In the following example,
@@ -852,6 +856,8 @@ in the context of Generating Documentation).
     argument references do not resolve.
 
 - [locative] include source &key line-prefix header footer header-nl footer-nl
+
+    - This is a pseudo locative type.
 
     This pseudo locative refers to a region of a file. source can be a
     string or a pathname, in which case the whole file
@@ -896,27 +902,29 @@ in the context of Generating Documentation).
       and end must be the same. If source is a pathname designator, then
       it must be absolute so that the locative is context independent.
 
-    - If specified, line-prefix is a string that's prepended to each
-      line included in the documentation. For example, a string of four
-      spaces makes Markdown think it's a code block.
+    - line-prefix, if specified, is a string that's prepended to
+      each line included in the documentation. For example, a string of
+      four spaces makes Markdown think it's a code block.
 
-    - header and footer, if non-nil, are printed before the included
-      string.
+    - header and footer, if non-nil, are printed before and
+      after the included string.
 
-    - header-nl and footer-nl, if non-nil, are printed between two
-      fresh-line calls.
+    - header-nl and footer-nl are like the previous but are
+      printed between two fresh-line calls.
 
     include is not exportable-locative-type-p, and include references do
     not resolve.
 
 - [locative] docstring
 
-    docstring is a pseudo locative for including the parse tree of
-    the Markdown docstring of a definition in the parse tree
-    of a docstring when generating documentation. It has no source
-    location information and only works as an explicit link. This
-    construct is intended to allow docstrings to live closer to their
-    implementation, which typically involves a non-exported definition.
+    - This is a pseudo locative type.
+
+    Includes the parse tree of the Markdown docstring of a
+    definition in the parse tree of a docstring when generating
+    documentation. It has no source location information and only works
+    as an explicit link. This construct is intended to allow docstrings
+    to live closer to their implementation, which typically involves a
+    non-exported definition.
 
         (defun div2 (x)
           "X must be [even* type][docstring]."
@@ -936,7 +944,9 @@ in the context of Generating Documentation).
 
 - [locative] go (name locative)
 
-    Redirect to a definition in the context of the reference
+    - This is a pseudo locative type.
+
+    Redirects to a definition in the context of the reference
     designated by name and locative. This pseudo locative is intended for
     things that have no explicit global definition.
 
@@ -969,6 +979,8 @@ in the context of Generating Documentation).
 
 - [locative] clhs &optional nested-locative
 
+    - This is a pseudo locative type.
+
     Refers to definitions, glossary entries, sections, issues and
     issue summaries in the Common Lisp HyperSpec. These have no source
     location so M-. will not work. What works is linking in
@@ -977,78 +989,86 @@ in the context of Generating Documentation).
     are not subject to *document-link-to-hyperspec*. All matching is
     case-insensitive.
 
-    - definitions: These are typically unnecessary as document will
-      produce the same link for e.g. PPRINT, [PPRINT][function],
-      or [pprint][] if *document-link-to-hyperspec* is non-nil and the
-      pprint function in the running Lisp is not linkable. When
-      Browsing Live Documentation, a slight difference is that
-      everything is linkable, so using the clhs link bypasses the page
-      with the definition in the running Lisp.
+    - definitions:
 
-        - fully specified locative links to the only definition in the
-           HyperSpec if any:
+        - [FUNCTION][(clhs class)] ⟶ function
 
-            [FUNCTION][(clhs class)] renders as function
+            (clhs class) is a fully specified locative. These link
+            to the only definition in the HyperSpec if any.
 
-        - plain clhs locatives with exactly one matching definition in
-           the HyperSpec link to that definition:
+        - [PPRINT][clhs] ⟶ pprint
 
-            [PPRINT][clhs] renders as pprint
+            clhs is an underspecified clhs locative. In the above
+            example, PPRINT has only one definition in the spec, so
+            we get a link to that.
 
-        - plain clhs locatives with 0 or more than 1 definition in the
-           HyperSpec do not link:
+        - [FUNCTION][clhs] ⟶ function
 
-            [FUNCTION][clhs] renders as function
+            On the other hand, FUNCTION names a special
+            operator and a system class among other things, so the link goes
+            to the disambiguation page.
 
-            This link is ambiguous because function names a special
-            operator and a system
-            class among other things.
+        > Note: The above explicit links are typically unnecessary as
+        > document will produce the same link for e.g. PPRINT,
+        > [PPRINT][function], or [pprint][] if
+        > *document-link-to-hyperspec* is non-nil and the pprint
+        > function in the running Lisp is not linkable. When
+        > Browsing Live Documentation, a slight difference is that
+        > everything is linkable, so using the clhs link bypasses the
+        > page with the definition in the running Lisp.
 
     - glossary terms:
 
-        - [lambda list][(clhs glossary-term)] renders as
+        - [lambda list][(clhs glossary-term)] ⟶
           lambda list
 
     - issues:
 
-        - [ISSUE:AREF-1D][clhs] renders as ISSUE:AREF-1D
+        - [ISSUE:AREF-1D][clhs] ⟶ ISSUE:AREF-1D
 
-        - [ISSUE:AREF-1D][(clhs section)] renders as
+        - [ISSUE:AREF-1D][(clhs section)] ⟶
           ISSUE:AREF-1D
 
-    - issue summaries: These render
-       as (SUMMARY:CHARACTER-PROPOSAL:2-6-5):
+    - issue summaries:
 
-        - [SUMMARY:CHARACTER-PROPOSAL:2-6-5][clhs]
+        - [SUMMARY:AREF-1D][clhs] ⟶ SUMMARY:AREF-1D
 
-        - [SUMMARY:CHARACTER-PROPOSAL:2-6-5][(clhs section)]
+        - [SUMMARY:AREF-1D][(clhs section)] ⟶
+          SUMMARY:AREF-1D
 
         Since these summary ids are not particularly reader friendly,
-        the anchor text a Specific Reflink with Text may be used:
+        the anchor text of a Specific Reflink with Text may be used:
 
-        - [see this][SUMMARY:CHARACTER-PROPOSAL:2-6-5 (clhs section)]
-          (see this).
+        [see this][SUMMARY:CHARACTER-PROPOSAL:2-6-5 (clhs section)]
+        ⟶ see this.
+
+        > Note: When *document-hyperspec-root* is a :metaspec, which
+        > lacks summary pages, issue summaries link to the issue page.
 
     - sections:
 
-        - by section number: [3.4][clhs] or [3.4][(clhs
-          section)] (3.4)
+        - [3.4][clhs] or [3.4][(clhs section)] ⟶ 3.4
 
-        - by section title: With the locative (clhs section),
-          substring matching against the title starting at word
-          boundaries is performed. With the locative clhs (where
-          SECTION is not specified explicitly), the name must match
-          the title exactly. For example, [lambda list][(clhs
-          section)] refers to the same definition as [lambda
-          lists][clhs] (Lambda Lists).
+            These are string matches against the section number as a
+            string.
 
-        - by alias
+        - [lambda lists][clhs] ⟶ Lambda Lists
 
-            - Format directives are aliases of
-              the sections describing them. Thus, [~c][clhs] is
-              equivalent to [22.3.1.1][clhs] and [Tilde C:
-              Character][clhs]. The full list is
-              ~C ~% ~& ~|
+            With the locative clhs (where SECTION is not specified
+            explicitly), the name must match the section title.
+
+        - [lambda li][(clhs section)] ⟶ lambda li
+
+            With the locative (clhs section), the first section in the
+            spec whose title has the given name as a substring starting
+            at a word boundary is linked to.
+
+        - [~c][clhs] ⟶ ~c
+
+            Format directives are aliases of the
+            sections describing them. Thus, [~c][clhs] is equivalent
+            to [22.3.1.1][clhs] and [Tilde C: Character][clhs]. The
+            full list is ~C ~% ~& ~|
             ~~ ~R ~D ~B
             ~O ~X ~F ~E
             ~G ~$ ~A ~S
@@ -1059,9 +1079,11 @@ in the context of Generating Documentation).
             ~) ~P ~; ~^
             ~Newline.
 
-            - Similarly, reader macro characters are aliases of
-              the sections describing them. The full list is
-              ( ) ' ;
+        - [#.][clhs] ⟶ #.
+
+            Similarly, reader macro characters are aliases of
+            the sections describing them. The full list is
+            ( ) ' ;
             " ` , #
             #\\ #' #( #*
             #: #. #B #O
@@ -1070,28 +1092,27 @@ in the context of Generating Documentation).
             #+ #- #| #<
             #).
 
-            - Finally, loop keywords have
-              aliases to the sections describing them. For example, the
-              strings loop:for, for and :for are aliases of clhs
-              6.1.2.1. The loop:* aliases are convenient for
-              completion at the prompt when
-              Browsing Live Documentation, while the other aliases are
-              for defaulting to buffer contents.
+        - [loop:for][clhs] ⟶ loop:for
+
+            Loop keywords have aliases to the
+            sections describing them. For example, the strings
+            loop:for, for and :for are aliases of clhs 6.1.2.1.
+            The loop:* aliases are convenient for completion at the
+            prompt when Browsing Live Documentation, while the other
+            aliases are for defaulting to buffer contents.
 
     As the above examples show, the nested-locative argument of the clhs
     locative may be omitted. In that case, definitions, glossary terms,
     issues, issue summaries, and sections are considered in that order.
-    Sections are considered last because a substring of a section title
-    can be matched by chance easily.
 
     All examples so far used Reflinks. Autolinking also works if the
     name is marked up as code or is codified (e.g. in
-    COS clhs (cos clhs).
+    COS clhs ⟶ cos clhs).
 
     As mentioned above, M-. does not do anything over clhs
     references. Slightly more usefully, the live documentation
-    browser understands clhs links so one
-    can enter inputs like 3.4 clhs, "lambda list" clhs or
+    browser understands clhs links, so
+    one can enter inputs like 3.4 clhs, "lambda list" clhs or
     error (clhs function).
 
     clhs references do not resolve.
@@ -1219,29 +1240,29 @@ client repl buffer.
 
 #### M-. Completion
 
-When M-. prompts for the definition to edit, TAB-completion is
-available in the minibuffer for both names and locatives. To reduce
-clutter, string names are completed only if they are typed
+When \\M-. prompts for the definition to edit, TAB-completion
+is available in the minibuffer for both names and locatives. To
+reduce clutter, string names are completed only if they are typed
 explicitly with an opening quotation mark, and they are
 case-sensitive. Examples:
 
-- pri<TAB> invokes the usual client completion.
+- pri<TAB> ⟶ whatever the usual client completion lists.
 
-- print <TAB> (note the space) lists function and (pax:clhs
+- print <TAB> (note the space) ⟶ function and (pax:clhs
   function) as locatives.
 
-- class dref:<TAB> lists dref:xref and dref:dref (all the classes
-  in the package dref).
+- class dref:<TAB> ⟶ dref:xref and dref:dref (plus some
+  internal classes in the package dref).
 
-- pax:locative <TAB> lists all locative types (see the CL
+- pax:locative <TAB> ⟶ all locative types (see the CL
   function dref:locative-types).
 
-- package "MGL<TAB> lists the names of packages that start with
+- package MGL<TAB> ⟶ the names of packages that start with
   "MGL".
 
-- package <TAB> lists the names of all packages as strings and
-   also class, mgl-pax:locative because package denotes a class and
-   also a locative.
+- package <TAB> ⟶ the names of all packages as strings and
+  also class, mgl-pax:locative because package denotes a
+  class and also a locative.
 
 For more powerful search, see Apropos.
 
@@ -1317,7 +1338,7 @@ one of the following:
 
 #### Return Values
 
-If pages are nil, then document - like cl:format - returns a
+If pages are nil, then document – like cl:format – returns a
 string (when stream is nil) else nil.
 
 If pages, then a list of output designators are returned, one for
@@ -1385,58 +1406,57 @@ redirection if any. This nesting typically happens when a section
 references another definition and they both have their own page
 specs.
 
-:objects is a list of objects whose definitions are locateable. In
-addition, docstrings can be included. The latter can be useful if
+- :objects is a list of objects whose definitions are locateable.
+In addition, docstrings can be included. The latter can be useful if
 documentable includes a docstring.
 
-- A docstring matches :objects if it is eq to one of its elements.
+    - A docstring matches :objects if it is eq to one of its elements.
 
-- A definition matches :objects if it is xref= to one of its
-  dref elements.
+    - A definition matches :objects if it is xref= to one of its
+      dref elements.
 
-If multiple page specs match, then the first one has precedence.
+    If multiple page specs match, then the first one has precedence.
 
 - :output can be a number of things:
 
-    - If it's nil, then output will be collected in a string.
+    - nil: collect output into a string.
 
-    - If it's t, then output will be sent to *standard-output*.
+    - t: send output to *standard-output*.
 
-    - If it's a stream, then output will be sent to that stream.
+    - a stream: send output to that stream.
 
-    - If it's a list whose first element is a string or a pathname,
-      then output will be sent to the file denoted by that and the
-      rest of the elements of the list are passed on to cl:open. One
-      extra keyword argument is :ensure-directories-exist. If it's
-      true, ensure-directories-exist will be called on the pathname
-      before it's opened.
+    - a list: send output to a file. The file is opened by applying
+      cl:open to the list. One extra keyword argument is
+      :ensure-directories-exist. If it's true,
+      ensure-directories-exist will be called on the pathname (the
+      first element) before it's opened.
 
     Note that even if pages is specified, stream acts as a catch
     all, absorbing the generated documentation for references not
     claimed by any pages.
 
-- :header-fn, if not nil, is a function of a single stream argument,
-  which is called just before the first write to the page. Since
-  :format :html only generates HTML fragments, this makes it
+- :header-fn, if not nil, is a function of a single stream
+  argument, which is called just before the first write to the page.
+  Since :format :html only generates HTML fragments, this makes it
   possible to print arbitrary headers, typically setting the title,
   CSS stylesheet, or charset.
 
 - :footer-fn is similar to :header-fn, but it's called after the
-   last write to the page. For HTML, it typically just closes the
-   body.
+  last write to the page. For HTML, it typically just closes the
+  body.
 
-- :uri-fragment is a string such as "doc/manual.html" that specifies
-  where the page will be deployed on a webserver. It defines how
-  links between pages will look. If it's not specified and :output
-  refers to a file, then it defaults to the name of the file. If
-  :uri-fragment is nil, then no links will be made to or from that
-  page.
+- :uri-fragment is a string such as "doc/manual.html" that
+  specifies where the page will be deployed on a webserver. It
+  defines how links between pages will look. If it's not specified
+  and :output refers to a file, then it defaults to the name of the
+  file. If :uri-fragment is nil, then no links will be made to or
+  from that page.
 
-- :source-uri-fn is a function of a single, dref argument.
-  If it returns a value other than nil, then it must be a string
-  representing an URI. This affects *document-mark-up-signatures*
-  and *document-fancy-html-navigation*. Also see
-  make-git-source-uri-fn.
+- :source-uri-fn is a function of a single, dref
+  argument. If it returns a value other than nil, then it must be a
+  string representing an URI. This affects
+  *document-mark-up-signatures* and
+  *document-fancy-html-navigation*. Also see make-git-source-uri-fn.
 
 #### Package and Readtable
 
@@ -1574,20 +1594,21 @@ M-. except:
   lisp-locative-types because it doesn't need source-location.
 
     This also means that completion works for clhs
-    definitions:
+    definitions. The following examples show completion prefixes and
+    the matches found:
 
-    - "lambda list<TAB> lists "lambda list" and "lambda list
-      keywords", both HyperSpec glossary entries. This is similar
-      to common-lisp-hyperspec-glossary-term in Elisp but also
-      works for HyperSpec section titles.
+    - "lambda list<TAB> ⟶ "lambda list" and "lambda
+      list keywords", both HyperSpec glossary entries. This is
+       similar to common-lisp-hyperspec-glossary-term in Elisp but
+      also works for HyperSpec section titles.
 
-    - "#<tab> lists all sharpsign reader macros (similar to
+    - "#<TAB> ⟶ all sharpsign reader macros (similar to
       common-lisp-hyperspec-lookup-reader-macro in Elisp).
 
-    - "~<tab> lists all cl:format directives (similar to
+    - "~<TAB> ⟶ all cl:format directives (similar to
       common-lisp-hyperspec-format in Elisp).
 
-    - "loop:~<TAB> lists all loop keywords.
+    - "loop:~<TAB> ⟶ all loop keywords.
 
 - It works in non-lisp-mode buffers by reinterpreting a few lines
   of text surrounding point as lisp code (hence the suggested
@@ -2181,9 +2202,9 @@ warning is signalled.
 
 Examples:
 
-- [`EQL`][type] renders as eql.
+- [`EQL`][type] ⟶ eql
 
-- [EQL][type] renders as eql.
+- [EQL][type] ⟶ eql
 
 The Markdown link definition (i.e. type above) needs no backticks
 to mark it as code, but here and below, the second example relies on
@@ -2202,10 +2223,10 @@ else as a symbol.
 
 Examples:
 
-- [see this][output-label restart] renders as see
-  this.
+- [see this][output-label restart] ⟶ see
+  this
 
-- [see this]["MGL-PAX" package] renders as see this.
+- [see this]["MGL-PAX" package] ⟶ see this
 
 ##### Unspecific Reflink
 
@@ -2218,11 +2239,11 @@ unresolvable-reflink warning is signalled.
 
 Examples:
 
-- single link: [print][] renders as print.
+- single link: [print][] ⟶ print
 
-- multiple links: [output-label][] renders as output-label.
+- multiple links: [output-label][] ⟶ output-label
 
-- no definitions: [bad-name][] renders as BAD-NAME.
+- no definitions: [bad-name][] ⟶ BAD-NAME
 
 ##### Unspecific Reflink with Text
 
@@ -2234,9 +2255,9 @@ warning is signalled.
 
 Examples:
 
-- [see this][print] renders as see this.
+- [see this][print] ⟶ see this
 
-- [see this][output-label] renders as see this.
+- [see this][output-label] ⟶ see this
 
 ##### Markdown Reflink
 
@@ -2244,15 +2265,24 @@ Format: [label][id]
 
 This is a normal Markdown reference link if id is not a valid locative.
 
-- [see this][user-defined] renders unchanged.
+    (dref:dref 'user-defined 'locative)
+    .. debugger invoked on LOCATE-ERROR:
+    ..   Could not locate USER-DEFINED LOCATIVE.
+    ..   USER-DEFINED is not a valid locative type or locative alias.
 
-        (dref:dref 'user-defined 'locative)
-        .. debugger invoked on LOCATE-ERROR:
-        ..   Could not locate USER-DEFINED LOCATIVE.
-        ..   USER-DEFINED is not a valid locative type or locative alias.
+    (document "[see this][user-defined]
+    
+    [user-defined]: http://x.y" :format :html)
+    .. <p><a href="http://x.y" >see this</a></p>
+    ..
 
-        (document "[see this][user-defined]" :format :markdown)
-        .. [see this][user-defined]
+    (document "[see this][user-defined]" :format :html)
+    .. WARNING:
+    ..    Unresolvable reference link (:LABEL ("see" " " "this") :DEFINITION
+    ..                                 ("user-defined"))
+    ..
+    .. [see this][user-defined]
+    ..
 
 Use urls with define-glossary-term as a better alternative to
 Markdown reference links (see Markdown in Docstrings).
@@ -2310,18 +2340,16 @@ attempted.
 
 Examples:
 
-- PRINT function renders as print function.
+- PRINT function ⟶ print function
 
-- type EQL renders as type eql.
+- type EQL ⟶ type eql
 
-- type EQL function renders as type eql function.
+- type EQL function ⟶ type eql function
 
-If locative has spaces, then it needs to be marked up as code, too.
-For example,
+- DREF-NAME `(reader dref)` ⟶ dref-name (reader dref)
 
-    DREF-NAME `(reader dref)`
-
-renders as dref-name (reader dref).
+    In this example locative has spaces, so it needs to be marked up
+    as code, too.
 
 ##### Unspecific Autolink
 
@@ -2336,33 +2364,33 @@ first.
 
 Examples:
 
-- print renders as print.
+- print ⟶ print
 
-- eql renders as eql.
+- eql ⟶ eql
 
 Unspecific Autolinking is suppressed if the name found has a
 Local Definition or was linked to before in the same docstring:
 
-- "My other CAR is also a CAR" renders as "My other car is also a
-car".
+- My other CAR is also a CAR ⟶ My other car is also a
+  car
 
-- "[COS][] and COS" renders as "cos and cos".
+- [COS][] and COS ⟶ cos and cos
 
-- "[EQL][type] and EQL" renders as "eql and eql".
+- [EQL][type] and EQL ⟶ eql and eql
 
-- "EQ and the EQ function" renders as "eq and the eq function".
+- EQ and the EQ function ⟶ eq and the eq function
 
 Unspecific Autolinking to t and nil is also suppressed (see
 *document-link-to-hyperspec*):
 
-- "T and NIL" renders as "t and nil".
+- T and NIL ⟶ t and nil
 
 As an exception, a single link (be it either a Specific Link or an
 unambiguous Unspecific Link) to a section, glossary-term or note is
 not suppressed to allow their titles to be displayed or their
 docstring to be included properly:
 
-- "@NAME and @NAME" renders as "name and name".
+- @NAME and @NAME ⟶ name and name
 
 ##### Escaping Autolinking
 
@@ -2387,38 +2415,43 @@ dislocated or the argument locative may be used as in
 - [variable] *document-link-to-hyperspec* t
 
     If true, consider definitions found in the Common Lisp HyperSpec
-    for linking. For example,
+    for linking. Consider the following rendering example:
 
-    - print renders as print.
+    - PRINT ⟶ print
 
-    In offline documentation, this would be a link to the hyperspec
-    unless #'print in the running Lisp is documentable.
+    In offline documentation, this is a link to the HyperSpec unless
+    #'print in the running Lisp is documentable, in which case a link
+    is made to that definition (according to Unspecific Link
+    filtering).
 
-    When Browsing Live Documentation, everything is linkable, so the
-    generated link will go to a disambiguation page that lists the
-    definition in the Lisp and in the HyperSpec.
+    When Browsing Live Documentation, everything is linkable (unless
+    restricted by *browse-context*), so the generated link will go to a
+    disambiguation page that lists the definition in the Lisp and in the
+    HyperSpec.
 
     Locatives work as expected (see *document-link-code*): find-if
     links to find-if, function links to function, and
     [FUNCTION][type] links to function.
 
     Unspecific Autolinking to t and nil is suppressed. If desired, use
-    Reflinks such as [t][] (that links to t) or
-    [T][constant] (that links to t).
+    Reflinks such as [t][] (⟶ t) or
+    [T][constant] (⟶ t).
 
     Note that linking explicitly with the clhs locative is not subject
-    to the value of this variable, so
+    to the value of this variable, so the following renderings are
+    unchanged even if *document-link-to-hyperspec* is nil:
 
-    - [PRINT][clhs] always renders as print, and
+    - [PRINT][clhs] ⟶ print
 
-    - PRINT clhs always renders as  print clhs.
+    - PRINT clhs ⟶  print clhs
 
     See also the filtering of Unspecific Links.
 
 - [variable] *document-hyperspec-root* "http://www.lispworks.com/documentation/HyperSpec/"
 
-    The URL to the Common Lisp HyperSpec or the Metaspec. The URL may
-    not have a scheme, in which case file is assumed.
+    The URL to the Common Lisp HyperSpec or the Metaspec where
+    *document-link-to-hyperspec* and explicit clhs links go.
+    The URL may not have a scheme, in which case file is assumed.
 
     In its full form, this is either (:hyperspec <url>) or (:metaspec
     <url>). If a string, then :hyperspec is assumed.
@@ -2454,7 +2487,7 @@ table of contents and navigation links.
 
     - If negative, then no table of contents is generated.
 
-    - If non-negative, and there are multiple top-level sections on a
+    - If non-negative and there are multiple top-level sections on a
       page, then they are listed at the top of the page.
 
     - If positive, then for each top-level section a table of contents
@@ -2916,8 +2949,8 @@ Also, see concept subkey on how to order concepts in the output.
     - :documentable: Sections that appear in documentable (at any
       level) can get indices. Their subsections cannot.
 
-    - :homeless-documentable: Sections that appear in documentable and
-      have no home-section can get indices.
+    - :homeless-documentable: Sections that appear in documentable
+      and have no home-section can get indices.
 
 - [variable] *document-index-formats* (:html :pdf)
 
@@ -3204,10 +3237,12 @@ can be customized with the following variables.
     *document-pandoc-pdf-header-includes* and
     *document-pandoc-pdf-metadata-block*.
 
-- [variable] *document-pandoc-pdf-header-includes* "<too messy to include>"
+- [variable] *document-pandoc-pdf-header-includes* default-pandoc-pdf-header-includes
 
-    LaTeX code (a string) to include in the preamble via
-    [header-includes](https://pandoc.org/MANUAL.html#layout).
+    LaTeX code to include in the preamble via
+    [header-includes](https://pandoc.org/MANUAL.html#layout). This may
+    be a string or a function designator of no arguments that returns a
+    string.
 
     The default includes have no configuration knobs. Look at the value
     to see how to customize it.
@@ -3295,7 +3330,7 @@ HTML documentation and the default CSS stylesheet.
                               :mgl-pax
                               "https://github.com/melisgl/mgl-pax"))))
 
-See the following variables, which control HTML generation.
+The following variables control HTML generation.
 
 - [variable] *document-html-default-style* :default
 

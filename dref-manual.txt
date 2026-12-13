@@ -1315,6 +1315,8 @@ based on the doc-type argument of cl:documentation.
 
 - [locative] lambda &key arglist arglist-type docstring docstring-package file file-position snippet &allow-other-keys
 
+    - This is a pseudo locative type.
+
     A pseudo locative type that carries its
     arglist, docstring and source-location in the locative itself. See
     make-source-location for the description of file, file-position, and
