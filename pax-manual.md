@@ -738,76 +738,69 @@ Now let's examine the most important pieces.
 <a id="x-28MGL-PAX-3ADEFSECTION-20MGL-PAX-3AMACRO-29"></a>
 <a id="MGL-PAX:DEFSECTION%20MGL-PAX:MACRO"></a>
 
-- \[macro\] **defsection** *name (\&key (package '\*package\*) (readtable '\*readtable\*) (export t) title link-title-to (discard-documentation-p \*discard-documentation-p\*) concepts) \&body entries*
+- \[macro\] **defsection** *name (\&key (package '\*package\*) (readtable '\*readtable\*) (export t) title (discard-documentation-p \*discard-documentation-p\*) concepts) \&body entries*
 
     Define a documentation section and maybe export referenced symbols.
     A bit behind the scenes, a global variable with `name` is defined and
     is bound to a [`section`][5fac] object. By convention, section names
-    start with the character `@`. See [Introduction][685e] for an example.
+    start with the character `@`. See also the [`section`][672f] locative and the
+    [Introduction][685e] for an example.
 
-    **Entries**
+    - **`entries`** consists of docstrings, references and dynamically
+    generated "splices" thereof in any order.
 
-    `entries` consists of docstrings, references and dynamically generated
-    "splices" thereof in any order.
+        - Docstrings are arbitrary strings in Markdown format.
 
-    - Docstrings are arbitrary strings in Markdown format.
+        - References are [`xref`][1538]s given in the form `(name locative)`.
+          For example, `(foo function)` refers to the function `foo`, `(@bar
+          section)` says that `@bar` is a subsection of this
+          one. `(baz (method (t t t)))` refers to the default method of the
+          three argument generic function `baz`. `(foo function)` is
+          equivalent to `(foo (function))`. See the DRef [Introduction][ad80]
+          for more.
 
-    - References are [`xref`][1538]s given in the form `(name locative)`.
-      For example, `(foo function)` refers to the function `foo`, `(@bar
-      section)` says that `@bar` is a subsection of this
-      one. `(baz (method (t t t)))` refers to the default method of the
-      three argument generic function `baz`. `(foo function)` is
-      equivalent to `(foo (function))`. See the DRef [Introduction][ad80]
-      for more.
+            The same name may occur in multiple references, typically with
+            different [locative][7ac8]s, but this is not required.
 
-        The same name may occur in multiple references, typically with
-        different [locative][7ac8]s, but this is not required.
+            The references are not [`locate`][8f19]d until documentation is generated,
+            so they may refer to things yet to be defined.
 
-        The references are not [`locate`][8f19]d until documentation is generated,
-        so they may refer to things yet to be defined.
+        - Splices consist of two elements: the `:splice` keyword followed by a
+          form that evaluates to a list of docstrings and references as
+          described above. The returned list is spliced in the spirit of
+          `,@` into the `entries` list. The spliced form is evaluated every
+          time [`section-entries`][d850] is accessed (e.g. when
+          [Generating Documentation][2c93]) Example:
 
-    - Splices consist of two elements: the `:splice` keyword followed by a
-      form that evaluates to a list of docstrings and references as
-      described above. The returned list is spliced in the spirit of
-      `,@` into the `entries` list. The spliced form is evaluated every
-      time [`section-entries`][d850] is accessed (e.g. when
-      [Generating Documentation][2c93]) Example:
+                :splice (list (if (find-package "ABC")
+                                  (read-from-string "(abc:foo function)")
+                                  "ABC is not loaded."))
 
-            :splice (list (if (find-package "ABC")
-                              (read-from-string "(abc:foo function)")
-                              "ABC is not loaded."))
+    - If **`export`**, `name` and the [name][88cf]s of references
+    among `entries` which are [`symbol`][e5af]s are candidates for exporting.
 
-    **Exporting**
+        A candidate symbol is exported if
 
-    If `export` is true (the default), `name` and the [name][88cf]s of references
-    among `entries` which are [`symbol`][e5af]s are candidates for exporting. A
-    candidate symbol is exported if
+        - it is [accessible][3473] in `package`, and
 
-    - it is [accessible][3473] in `package`, and
+        - there is a reference to it in the section being defined which is
+          approved by [`exportable-reference-p`][e51f].
 
-    - there is a reference to it in the section being defined which is
-      approved by [`exportable-reference-p`][e51f].
+        See [`define-package`][63f3] if you use the export feature. The idea with
+        conflating documentation and exporting is to force documentation of
+        all exported symbols and to reduce duplication.
 
-    See [`define-package`][63f3] if you use the export feature. The idea with
-    conflating documentation and exporting is to force documentation of
-    all exported symbols and to reduce duplication.
+        > *Note*: Names in references from splices are not exported, as
+        > they may change.
 
-    > *Note*: Names in references from splices are not exported.
-
-    **Misc**
-
-    - `title` is a string containing Markdown or `nil`. If non-`nil`, it
+    - **`title`** is a string containing Markdown or `nil`. If non-`nil`, it
       determines the text of the heading in the generated output.
-      `link-title-to` is a reference given as an `(name locative)` pair or
-      `nil`, to which the heading will link when generating HTML. If not
-      specified, the heading will link to its own anchor.
 
-    - When `discard-documentation-p` (defaults to
-      [`*discard-documentation-p*`][730f]) is true, `entries` will not be recorded
-      to save memory.
+    - If **`discard-documentation-p`**, `entries` will not be recorded to
+      save memory.
 
-    - `concepts` is a list of concept names and [concept key][b19d]s, for which
-      this section is a *primary source*. See [Indexing Concepts][c001].
+    - **`concepts`** is a list of concept names and [concept key][b19d]s, for
+      which this section is a *primary source*. See [Indexing Concepts][c001].
 
 <a id="x-28MGL-PAX-3A-2ADISCARD-DOCUMENTATION-P-2A-20VARIABLE-29"></a>
 <a id="MGL-PAX:*DISCARD-DOCUMENTATION-P*%20VARIABLE"></a>
@@ -869,10 +862,11 @@ Now let's examine the most important pieces.
 
 - \[macro\] **define-glossary-term** *name (\&key title url (discard-documentation-p \*discard-documentation-p\*) concepts) \&body docstring*
 
-    Define a global variable with `name`, and set it to a [`glossary-term`][8251] object. `title`, `url` and `docstring` are Markdown strings or
-    `nil`. Glossary terms are [`document`][432c]ed in the lightweight bullet +
-    locative + name/title style. See the glossary entry [name][88cf] for an
-    example.
+    Define a global variable with `name`, and set it to a [`glossary-term`][8251]
+    object. `title`, `url` and `docstring` are Markdown strings or `nil`.
+    Glossary terms can be referred to with the [`glossary-term`][5119] locative
+    and are [`document`][432c]ed in the lightweight bullet + locative + name/title
+    style. See the glossary entry [name][88cf] for an example.
 
     - When a glossary term is linked to in documentation, its `title` will
       be the link text instead of the name of the symbol (as with
@@ -883,8 +877,8 @@ Now let's examine the most important pieces.
       more reliable alternative to using Markdown reference links and
       are usually not included in `section`s.
 
-    - When `discard-documentation-p` (defaults to [`*discard-documentation-p*`][730f])
-      is true, `docstring` will not be recorded to save memory.
+    - If `discard-documentation-p`, `docstring` will not be recorded to save
+      memory.
 
     - `concepts` is a list of concept names and [concept key][b19d]s, for which
       this term is a *primary source*. See [Indexing Concepts][c001].
@@ -898,7 +892,8 @@ Now let's examine the most important pieces.
 - \[macro\] **note** *\&body args*
 
     Define a note, which is like a Lisp comment, but which may have a
-    global name and docstring and it may wrap arbitrary code.
+    global name and docstring and it may wrap arbitrary code. Named
+    notes can be referred with the [`note`][50a5] locative.
 
     > *Note*: `note` is experimental and, as such, subject to change.
 
@@ -907,10 +902,10 @@ Now let's examine the most important pieces.
     use nearby.
 
     ```common-lisp
-    (note @@xxx "We change the package."
+    (note /xxx "We change the package."
       (in-package :mgl-pax))
     ==> #<PACKAGE "MGL-PAX">
-    (values (docstring (dref '@@xxx 'note)))
+    (values (docstring (dref '/xxx 'note)))
     => "We change the package."
     ```
 
@@ -927,7 +922,7 @@ Now let's examine the most important pieces.
 
     - If the first element of `args` is not a string, then it is a `name` (a
       non-`nil` [`symbol`][e5af]) or a name with options, currently destructured
-      as `(name &key join)`. By convention, `name` starts with `@@` to
+      as `(name &key join)`. By convention, `name` starts with `/` to
       distinguish them from e.g. [`section-name`][60d0]s.
 
         `join` is [`princ`][676d]ed before the docstring of a child note is output.
@@ -970,15 +965,15 @@ Now let's examine the most important pieces.
     **Overdone example**
 
     ```common-lisp
-    (note @@how-to-add-1
+    (note /how-to-add-1
       "This is a seriously overdone example."
       (defun 1+* (x)
-        ;; This is a specific link to the @@HOW-TO-ADD-1 NOTE (the naming
+        ;; This is a specific link to the /HOW-TO-ADD-1 NOTE (the naming
         ;; convention should prevent multiple definition). Thus, its
         ;; docstring gets auto-included by DOCUMENT.
-        "Adds 1 to X. @@HOW-TO-ADD-1"
+        "Adds 1 to X. /HOW-TO-ADD-1"
         (if (stringp x)
-            (note (@@subnote :join #\Newline)
+            (note (/subnote :join #\Newline)
               "- If X is a STRING, then it is parsed as a REAL number."
               (let ((obj (read-from-string x)))
                 (note "It is an error if X does not contain a REAL."
@@ -996,7 +991,7 @@ Now let's examine the most important pieces.
     The docstring is joined with the lexically contained notes:
 
     ```common-lisp
-    (values (docstring (dref '@@how-to-add-1 'note)))
+    (values (docstring (dref '/how-to-add-1 'note)))
     => "This is a seriously overdone example.
     
     - If X is a STRING, then it is parsed as a REAL number.
@@ -1005,7 +1000,7 @@ Now let's examine the most important pieces.
     - Else, X is assumed to be a REAL number, and we simply
     add 1 to it."
     
-    (values (docstring (dref '@@subnote 'note)))
+    (values (docstring (dref '/subnote 'note)))
     => "- If X is a STRING, then it is parsed as a REAL number.
     It is an error if X does not contain a REAL."
     ```
@@ -3475,7 +3470,7 @@ Also, see [concept subkey][5920] on how to order concepts in the output.
 
     Define a `concept` for [Indexing Concepts][c001]. `title` is a [`string`][68cc] or `nil`,
     while `keys` is a list of [concept key][b19d]s and [`symbol`][e5af]s (naming other
-    concepts, see below).
+    concepts, see below). See also the [`concept`][56b9] locative.
 
     When [Generating Documentation][2c93], if a [link][19e3] would be made
     to a `concept`, then:
@@ -5435,8 +5430,11 @@ encoded in an unspecified format internal to `document`.
 
     - If [`*document-link-sections*`][1b28], generate anchors based on `dref`.
 
-    - `link-title-to` behaves like the `link-title-to` argument of
-      [`defsection`][72b4].
+    - `link-title-to` designates a definition (via [`dref:locate`][8f19]).
+      When [Generating Documentation][2c93] in [HTML][36e1], `with-heading`
+    will link the title to `link-title-to` (a `dref`) or – if that's `nil`
+    – to its own anchor. If `link-title-to` is not a definition
+    currently documented, the resulting link will be broken. *(EXPERIMENTAL)*
 
     - `numbered` controls whether a heading number is assigned to the
       heading. The heading number reflects the nesting structure of
@@ -5611,11 +5609,6 @@ presented.
     A [title][090e] or `nil`. Used in generated
     documentation (see [Markdown Output][dd29]) and is returned by [`doctitle`][e619]
     for [`section`][5fac] objects and `section` [definition][2143]s.
-
-<a id="x-28MGL-PAX-3ASECTION-LINK-TITLE-TO-20FUNCTION-29"></a>
-<a id="MGL-PAX:SECTION-LINK-TITLE-TO%20FUNCTION"></a>
-
-- \[function\] **section-link-title-to** *section*
 
 <a id="x-28MGL-PAX-3ASECTION-ENTRIES-20FUNCTION-29"></a>
 <a id="MGL-PAX:SECTION-ENTRIES%20FUNCTION"></a>
@@ -5920,6 +5913,8 @@ they are presented.
 
 [4e05]: #MGL-PAX:@UNSPECIFIC-REFLINK%20MGL-PAX:SECTION "Unspecific Reflink"
 
+[50a5]: #MGL-PAX:NOTE%20MGL-PAX:LOCATIVE "MGL-PAX:NOTE MGL-PAX:LOCATIVE"
+
 [5119]: #MGL-PAX:GLOSSARY-TERM%20MGL-PAX:LOCATIVE "MGL-PAX:GLOSSARY-TERM MGL-PAX:LOCATIVE"
 
 [519c]: https://metaspec.dev/f_stringeq.html "STRING< (MGL-PAX:CLHS FUNCTION)"
@@ -6053,8 +6048,6 @@ they are presented.
 [72b4]: #MGL-PAX:DEFSECTION%20MGL-PAX:MACRO "MGL-PAX:DEFSECTION MGL-PAX:MACRO"
 
 [72cc]: #MGL-PAX:ENSURE-WEB-SERVER%20FUNCTION "MGL-PAX:ENSURE-WEB-SERVER FUNCTION"
-
-[730f]: #MGL-PAX:*DISCARD-DOCUMENTATION-P*%20VARIABLE "MGL-PAX:*DISCARD-DOCUMENTATION-P* VARIABLE"
 
 [7439]: https://emacs-w3m.github.io/info/emacs-w3m.html "w3m"
 

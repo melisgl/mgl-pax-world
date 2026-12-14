@@ -495,76 +495,69 @@ documentation.
 
 Now let's examine the most important pieces.
 
-- [macro] defsection name (&key (package '*package*) (readtable '*readtable*) (export t) title link-title-to (discard-documentation-p *discard-documentation-p*) concepts) &body entries
+- [macro] defsection name (&key (package '*package*) (readtable '*readtable*) (export t) title (discard-documentation-p *discard-documentation-p*) concepts) &body entries
 
     Define a documentation section and maybe export referenced symbols.
     A bit behind the scenes, a global variable with name is defined and
     is bound to a section object. By convention, section names
-    start with the character @. See Introduction for an example.
+    start with the character @. See also the section locative and the
+    Introduction for an example.
 
-    Entries
+    - entries consists of docstrings, references and dynamically
+    generated "splices" thereof in any order.
 
-    entries consists of docstrings, references and dynamically generated
-    "splices" thereof in any order.
+        - Docstrings are arbitrary strings in Markdown format.
 
-    - Docstrings are arbitrary strings in Markdown format.
+        - References are xrefs given in the form (name locative).
+          For example, (foo function) refers to the function foo, (@bar
+          section) says that @bar is a subsection of this
+          one. (baz (method (t t t))) refers to the default method of the
+          three argument generic function baz. (foo function) is
+          equivalent to (foo (function)). See the DRef Introduction
+          for more.
 
-    - References are xrefs given in the form (name locative).
-      For example, (foo function) refers to the function foo, (@bar
-      section) says that @bar is a subsection of this
-      one. (baz (method (t t t))) refers to the default method of the
-      three argument generic function baz. (foo function) is
-      equivalent to (foo (function)). See the DRef Introduction
-      for more.
+            The same name may occur in multiple references, typically with
+            different locatives, but this is not required.
 
-        The same name may occur in multiple references, typically with
-        different locatives, but this is not required.
+            The references are not located until documentation is generated,
+            so they may refer to things yet to be defined.
 
-        The references are not located until documentation is generated,
-        so they may refer to things yet to be defined.
+        - Splices consist of two elements: the :splice keyword followed by a
+          form that evaluates to a list of docstrings and references as
+          described above. The returned list is spliced in the spirit of
+          ,@ into the entries list. The spliced form is evaluated every
+          time section-entries is accessed (e.g. when
+          Generating Documentation) Example:
 
-    - Splices consist of two elements: the :splice keyword followed by a
-      form that evaluates to a list of docstrings and references as
-      described above. The returned list is spliced in the spirit of
-      ,@ into the entries list. The spliced form is evaluated every
-      time section-entries is accessed (e.g. when
-      Generating Documentation) Example:
+                :splice (list (if (find-package "ABC")
+                                  (read-from-string "(abc:foo function)")
+                                  "ABC is not loaded."))
 
-            :splice (list (if (find-package "ABC")
-                              (read-from-string "(abc:foo function)")
-                              "ABC is not loaded."))
+    - If export, name and the names of references
+    among entries which are symbols are candidates for exporting.
 
-    Exporting
+        A candidate symbol is exported if
 
-    If export is true (the default), name and the names of references
-    among entries which are symbols are candidates for exporting. A
-    candidate symbol is exported if
+        - it is accessible in package, and
 
-    - it is accessible in package, and
+        - there is a reference to it in the section being defined which is
+          approved by exportable-reference-p.
 
-    - there is a reference to it in the section being defined which is
-      approved by exportable-reference-p.
+        See define-package if you use the export feature. The idea with
+        conflating documentation and exporting is to force documentation of
+        all exported symbols and to reduce duplication.
 
-    See define-package if you use the export feature. The idea with
-    conflating documentation and exporting is to force documentation of
-    all exported symbols and to reduce duplication.
-
-    > Note: Names in references from splices are not exported.
-
-    Misc
+        > Note: Names in references from splices are not exported, as
+        > they may change.
 
     - title is a string containing Markdown or nil. If non-nil, it
       determines the text of the heading in the generated output.
-      link-title-to is a reference given as an (name locative) pair or
-      nil, to which the heading will link when generating HTML. If not
-      specified, the heading will link to its own anchor.
 
-    - When discard-documentation-p (defaults to
-      *discard-documentation-p*) is true, entries will not be recorded
-      to save memory.
+    - If discard-documentation-p, entries will not be recorded to
+      save memory.
 
-    - concepts is a list of concept names and concept keys, for which
-      this section is a primary source. See Indexing Concepts.
+    - concepts is a list of concept names and concept keys, for
+      which this section is a primary source. See Indexing Concepts.
 
 - [variable] *discard-documentation-p* nil
 
@@ -617,10 +610,11 @@ Now let's examine the most important pieces.
 
 - [macro] define-glossary-term name (&key title url (discard-documentation-p *discard-documentation-p*) concepts) &body docstring
 
-    Define a global variable with name, and set it to a glossary-term object. title, url and docstring are Markdown strings or
-    nil. Glossary terms are documented in the lightweight bullet +
-    locative + name/title style. See the glossary entry name for an
-    example.
+    Define a global variable with name, and set it to a glossary-term
+    object. title, url and docstring are Markdown strings or nil.
+    Glossary terms can be referred to with the glossary-term locative
+    and are documented in the lightweight bullet + locative + name/title
+    style. See the glossary entry name for an example.
 
     - When a glossary term is linked to in documentation, its title will
       be the link text instead of the name of the symbol (as with
@@ -631,8 +625,8 @@ Now let's examine the most important pieces.
       more reliable alternative to using Markdown reference links and
       are usually not included in sections.
 
-    - When discard-documentation-p (defaults to *discard-documentation-p*)
-      is true, docstring will not be recorded to save memory.
+    - If discard-documentation-p, docstring will not be recorded to save
+      memory.
 
     - concepts is a list of concept names and concept keys, for which
       this term is a primary source. See Indexing Concepts.
@@ -643,7 +637,8 @@ Now let's examine the most important pieces.
 - [macro] note &body args
 
     Define a note, which is like a Lisp comment, but which may have a
-    global name and docstring and it may wrap arbitrary code.
+    global name and docstring and it may wrap arbitrary code. Named
+    notes can be referred with the note locative.
 
     > Note: note is experimental and, as such, subject to change.
 
@@ -651,10 +646,10 @@ Now let's examine the most important pieces.
     documentation when there is no convenient definition docstring to
     use nearby.
 
-        (note @@xxx "We change the package."
+        (note /xxx "We change the package."
           (in-package :mgl-pax))
         ==> #<PACKAGE "MGL-PAX">
-        (values (docstring (dref '@@xxx 'note)))
+        (values (docstring (dref '/xxx 'note)))
         => "We change the package."
 
     The docstring of a note is its own docstring
@@ -670,7 +665,7 @@ Now let's examine the most important pieces.
 
     - If the first element of args is not a string, then it is a name (a
       non-nil symbol) or a name with options, currently destructured
-      as (name &key join). By convention, name starts with @@ to
+      as (name &key join). By convention, name starts with / to
       distinguish them from e.g. section-names.
 
         join is princed before the docstring of a child note is output.
@@ -712,15 +707,15 @@ Now let's examine the most important pieces.
 
     Overdone example
 
-        (note @@how-to-add-1
+        (note /how-to-add-1
           "This is a seriously overdone example."
           (defun 1+* (x)
-            ;; This is a specific link to the @@HOW-TO-ADD-1 NOTE (the naming
+            ;; This is a specific link to the /HOW-TO-ADD-1 NOTE (the naming
             ;; convention should prevent multiple definition). Thus, its
             ;; docstring gets auto-included by DOCUMENT.
-            "Adds 1 to X. @@HOW-TO-ADD-1"
+            "Adds 1 to X. /HOW-TO-ADD-1"
             (if (stringp x)
-                (note (@@subnote :join #\Newline)
+                (note (/subnote :join #\Newline)
                   "- If X is a STRING, then it is parsed as a REAL number."
                   (let ((obj (read-from-string x)))
                     (note "It is an error if X does not contain a REAL."
@@ -736,7 +731,7 @@ Now let's examine the most important pieces.
 
     The docstring is joined with the lexically contained notes:
 
-        (values (docstring (dref '@@how-to-add-1 'note)))
+        (values (docstring (dref '/how-to-add-1 'note)))
         => "This is a seriously overdone example.
         
         - If X is a STRING, then it is parsed as a REAL number.
@@ -745,7 +740,7 @@ Now let's examine the most important pieces.
         - Else, X is assumed to be a REAL number, and we simply
         add 1 to it."
         
-        (values (docstring (dref '@@subnote 'note)))
+        (values (docstring (dref '/subnote 'note)))
         => "- If X is a STRING, then it is parsed as a REAL number.
         It is an error if X does not contain a REAL."
 
@@ -2883,7 +2878,7 @@ Also, see concept subkey on how to order concepts in the output.
 
     Define a concept for Indexing Concepts. title is a string or nil,
     while keys is a list of concept keys and symbols (naming other
-    concepts, see below).
+    concepts, see below). See also the concept locative.
 
     When Generating Documentation, if a link would be made
     to a concept, then:
@@ -4528,8 +4523,11 @@ encoded in an unspecified format internal to document.
 
     - If *document-link-sections*, generate anchors based on dref.
 
-    - link-title-to behaves like the link-title-to argument of
-      defsection.
+    - link-title-to designates a definition (via dref:locate).
+      When Generating Documentation in HTML, with-heading
+    will link the title to link-title-to (a dref) or – if that's nil
+    – to its own anchor. If link-title-to is not a definition
+    currently documented, the resulting link will be broken. (EXPERIMENTAL)
 
     - numbered controls whether a heading number is assigned to the
       heading. The heading number reflects the nesting structure of
@@ -4665,8 +4663,6 @@ presented.
     A title or nil. Used in generated
     documentation (see Markdown Output) and is returned by doctitle
     for section objects and section definitions.
-
-- [function] section-link-title-to section
 
 - [function] section-entries section
 
