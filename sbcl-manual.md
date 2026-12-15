@@ -697,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.299-a8a4598`, generated *2026-12-15 21:55:06*. See
+The output is for SBCL version `2.6.11.300-767f605`, generated *2026-12-15 23:53:23*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -1068,12 +1068,12 @@ parentheses.
 
 - `:ansi-compliant-load-truename` (on)
 
-    `clhs` says that [`*load-truename*`][d234] has to be bound whenever
-    [`*load-pathname*`][a11d] is because obviously the spec wanted to mandate that
-     one system call turn into an unlimited number. At least you're
-     correct in saying "it's not my code, it's the OS that's slow".
-     Remove this feature if you want to ignore the technical requirement
-     that `*load-truename*` be a variable (as opposed to a symbol-macro).
+    [`*load-truename*`][d234] is specified to be bound whenever [`*load-pathname*`][a11d] is
+    because obviously the spec wanted to mandate that one system call
+    turn into an unlimited number. At least you're correct in saying
+    "it's not my code, it's the OS that's slow". Remove this feature
+    if you want to ignore the technical requirement that `*load-truename*`
+    be a variable (as opposed to a symbol-macro).
 
 - `:aslr` (off)
 
@@ -1113,7 +1113,7 @@ parentheses.
     the main dynamic heap in two ways:
 
     1. It is guaranteed to reside below 4GB so that all pointers into it
-       fit in 32 bits. (Only an issue for >32 bit address space)
+       fit in 32 bits (only an issue for >32 bit address space).
 
     2. All objects therein are immovable, and space is reclaimed by a
        mark-and-sweep collector.
@@ -1135,8 +1135,8 @@ parentheses.
     we'll try to use platform-specific compilation options to enable a
     64-bit `off_t`. The intent is for this feature to be automatically
     enabled by `make-config.sh` on platforms where it's needed and known
-    to work, you shouldn't be enabling it manually. You might however
-    want to disable it, if you need to pass file descriptors to foreign
+    to work; you shouldn't be enabling it manually. You might however
+    want to disable it if you need to pass file descriptors to foreign
     code that uses a 32-bit `off_t`.
 
 - `:relocatable-static-space` (off)
@@ -1148,7 +1148,7 @@ parentheses.
     This isn't really a target Lisp feature at all but controls
     whether the build process produces an `after-xc.core` file. This can
     be useful for shortening the edit/compile/debug cycle when you
-    modify SBCL's own source code, as in `slam.sh`. Otherwise you don't
+    modify SBCL's own source code, as in `slam.sh`. Otherwise, you don't
     need it.
 
 - `:sb-core-compression` (off, in [`*features*`][6234])
@@ -1159,9 +1159,9 @@ parentheses.
 - `:sb-cover-for-internals` (off)
 
     Build the SBCL system itself with code coverage data marks (and
-    sequences in the compiled code to set those marks). Inevitably,
-    this makes the system as a whole slower, but allows coverage of
-    tests to be measured.
+    sequences in the compiled code to set those marks). Inevitably, this
+    makes the system as a whole slower, but allows coverage of tests to
+    be measured.
 
 - `:sb-doc` (on)
 
@@ -1186,7 +1186,7 @@ parentheses.
 - `:sb-fasteval` (off)
 
     Support for a different evaluator (interpreter) with improved
-    performance. You can have only one of `:sb-eval` [`and`][94b8] `:sb-fasteval`. See
+    performance. You can have only one of `:sb-eval` and `:sb-fasteval`. See
     [Interpreter][2e79].
 
 - `:sb-futex` (dynamic)
@@ -1207,8 +1207,8 @@ parentheses.
 - `:sb-linkable-runtime` (off)
 
     In addition to the runtime executable (see [Parts of SBCL][6fc8]),
-    compile the runtime to an object file, static archive or shared
-    library depending on the platform. The possible output files are
+    compile the runtime to an object file, static archive, or shared
+    library, depending on the platform. The possible output files are
     `lib/sbcl/sbcl.o`, `lib/sbcl/libsbcl.a`, `lib/libsbcl.so` under
     `INSTALL_ROOT` (see [Installing SBCL][36f6]). The
     `lib/sbcl/sbcl.mk` file contains the linker settings.
@@ -1241,7 +1241,7 @@ parentheses.
     At least two varieties of debugging information are enabled by this
      option:
 
-    - SBCL is compiled with a higher level of [`optimize`][4d51] [`debug`][5df9], so that
+    - SBCL is compiled with a higher level of [`optimize`][4d51] `debug`, so that
        the debugger can tell more about the state of the system.
 
     - Various code to print debugging messages, and similar debugging
@@ -1303,7 +1303,7 @@ parentheses.
     Record xref data for SBCL internals. This can be rather useful for
     people who want to develop on SBCL itself because it will make
     `M-?` (`slime-edit-uses`) work, which lists call/expansion/etc.
-    sites. It will increase the core size by major 5-6MB, though.
+    sites. It will increase the core size by around 5-6MB, though.
 
 <a id="x-28SB-MANUAL-3A-40TROUBLESHOOTING-THE-BUILD-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@TROUBLESHOOTING-THE-BUILD%20MGL-PAX:SECTION"></a>
@@ -1627,7 +1627,7 @@ individual threads.
 
 By default, SBCL also exits upon reaching the end of input. This can
 be caused either by the user pressing `Control-D` on an attached
-terminal, or by the input stream ending when SBCL is used as part of
+terminal or by the input stream ending when SBCL is used as part of
 a shell pipeline.
 
 <a id="x-28SB-MANUAL-3A-40EXIT-ON-ERRORS-20MGL-PAX-3ASECTION-29"></a>
@@ -8490,9 +8490,9 @@ able to refer to the thus hidden `"BAR"` package:
     also affects all implied calls to `find-package`, including those performed by
     the reader.
 
-    When printing a package prefix for a symbol with a package local nickname, the
-    local nickname is used instead of the real name in order to preserve
-    print-read consistency.
+    When printing a package prefix for a symbol with a package-local
+    nickname, the local nickname is used instead of the real name in order
+    to preserve print-read consistency.
 
     Experimental: interface subject to change.
 
@@ -8517,20 +8517,20 @@ able to refer to the thus hidden `"BAR"` package:
 
     Returns the designated package.
 
-    Signals a continuable error if `local-nickname` is already a package
-    local nickname for a different package, or if `local-nickname` is one of
-    `"CL"`, `"COMMON-LISP"`, `"KEYWORD"`, or if `local-nickname` is a
-    global name or nickname for the package to which the nickname would be
-    added.
+    Signals a continuable error if `local-nickname` is already a
+    package-local nickname for a different package, or if `local-nickname`
+    is one of `"CL"`, `"COMMON-LISP"`, `"KEYWORD"`, or if
+    `local-nickname` is a global name or nickname for the package to which
+    the nickname would be added.
 
     When in the designated package, calls to [`find-package`][4dc9] with the `local-nickname`
     will return the package the designated `actual-package` instead. This also
     affects all implied calls to `find-package`, including those performed by the
     reader.
 
-    When printing a package prefix for a symbol with a package local nickname,
-    local nickname is used instead of the real name in order to preserve
-    print-read consistency.
+    When printing a package prefix for a symbol with a package-local
+    nickname, local nickname is used instead of the real name in order to
+    preserve print-read consistency.
 
     Experimental: interface subject to change.
 
@@ -14555,9 +14555,9 @@ operations signal errors of type [`sb-ext:package-locked-error`][16f8].
 
 - Deleting a package.
 
-- Adding a new package local nickname to a package.
+- Adding a new package-local nickname to a package.
 
-- Removing an existing package local nickname from a package.
+- Removing an existing package-local nickname from a package.
 
 <a id="x-28SB-MANUAL-3A-40OPERATIONS-ON-SYMBOLS-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@OPERATIONS-ON-SYMBOLS%20MGL-PAX:SECTION"></a>
