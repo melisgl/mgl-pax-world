@@ -1633,16 +1633,30 @@ The convenience function
 mgl-pax-current-definition-toggle-view (C-c C-d c) documents the
 definition with point in it.
 
-- [variable] *browse-context*
+- [function] browsingp
 
-    When set to a documentable, live browsing will link only to
-    definitions reachable from it as opposed to linking to all
-    definitions in the running Lisp when it is unbound. This makes
-    it easier to see how offline generated documentation will turn
-    out.
+    Whether we are Browsing Live Documentation.
+    Useful when Extending document or dynamically generating
+    documentation with defsection's :splice.
 
-    For convenience, setting *browse-context* to :pax-world is
-    equivalent to listing all registered sections.
+    When this is true and *browse-context* is nil, all definitions
+    present in the running Lisp are linkable, and they are linked to
+    with magic pax: urls.
+
+- [variable] *browse-context* nil
+
+    Controls the linking behaviour when browsingp and affects livep.
+    Its purpose is to make it easier to see live how offline, generated
+    documentation would turn out.
+
+    When nil, live browsing will allow linking to all definitions in the
+    running Lisp.
+
+    When non-nil, it is interpreted as a documentable, and live
+    browsing will link only to definitions reachable from it.
+
+    For convenience, the value :pax-world is equivalent to listing all
+    registered sections.
 
 #### Browsing with w3m
 
@@ -1700,7 +1714,7 @@ manager focus stealing settings), then go to the corresponding
 source location. For sections, clicking on the lambda link will do
 the same (see *document-fancy-html-navigation*).
 
-Finally, note that the urls exposed by the web server are subject to
+Finally, note that the URLs exposed by the web server are subject to
 change, and even the port used may vary by session if the Elisp
 variable mgl-pax-web-server-port is nil.
 
@@ -1911,6 +1925,62 @@ definitions.
 
     Two definitions are related if the directory of one's
     source-locations contains the directory of the other's.
+
+#### Browsing Dynamic Content
+
+Both Apropos and PAX Live Home Page generate dynamic content via
+the pax-eval: mechanism, which allows certain functions to be
+evaluated with literal arguments.
+
+The following example demonstrates the basic mechanics. We define
+generate-random, which returns a documentable (a single string
+here). Next, we tell the web server that this function is safe to
+call when processing a pax-eval: URL. Finally, we define a
+section that dynamically generates content with defsection's :splice
+feature. This content includes a pax-eval: link to
+generate-random.
+
+    (defun generate-random (limit)
+      (format nil "Your random number is ~S.~%" (random limit)))
+    
+    (pushnew 'generate-random *browse-safe-functions*)
+    
+    (defsection @random (:export nil)
+      :splice (list (if (livep)
+                        (format nil "[Get a random number](~A)"
+                                (make-pax-eval-url `(generate-random 10)))
+                        "Cannot generate dynamic offline documentation")))
+
+> Note: In live documentation, you could play with the above
+> example right here.
+
+- [function] make-pax-eval-url form
+
+    Return a pax-eval: URL that, when visited, calls (apply (first
+    form) (rest form)) and documents the returned documentable.
+
+    Using apply this way is like eval, but it does not evaluate the
+    arguments. To tighten security further, an error is signalled
+    if (first form) is not among *browse-safe-functions*.
+
+    > Note: The returned value depends on whether one is
+    > Browsing with w3m.
+
+- [variable] *browse-safe-functions* (pax-live-home-page pax-apropos* generate-random)
+
+    A list of symbols naming functions which are allowed to be
+    evaluated through pax-eval: URLs.
+
+    The default lists functions necessary for the dynamically generated
+    PAX Live Home Page and the Apropos result pages.
+
+- [function] livep
+
+    User-defined dynamically generated content is advised to
+    be guarded by livep. This way, setting *browse-context* can serve
+    its purpose.
+
+    This is (and (browsingp) (null *browse-context*)).
 
 ### Markdown Support
 
