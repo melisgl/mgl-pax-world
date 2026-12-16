@@ -2209,7 +2209,7 @@ process failed hard without unwinding properly, or when an
 <a id="x-28JOURNAL-3AREPLAY-FAILURE-REPLAY-JOURNAL-20-28MGL-PAX-3AREADER-20JOURNAL-3AREPLAY-FAILURE-29-29"></a>
 <a id="JOURNAL:REPLAY-FAILURE-REPLAY-JOURNAL%20%28MGL-PAX:READER%20JOURNAL:REPLAY-FAILURE%29"></a>
 
-- \[reader\] **replay-failure-replay-journal** *[replay-failure][2e9b] (= '(replay-journal))*
+- \[reader\] **replay-failure-replay-journal** *[replay-failure][2e9b] (= (replay-journal))*
 
     The [`replay-journal`][838b] in effect at the time of
     signalling the error.

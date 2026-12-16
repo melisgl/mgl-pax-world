@@ -697,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.313-efb1d02`, generated *2026-12-16 13:52:53*. See
+The output is for SBCL version `2.6.11.326-777bc43`, generated *2026-12-16 15:51:46*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -1961,6 +1961,24 @@ SBCL provides hooks into the system initialization and exit.
 
     Using ([`sb-ext:exit`][7f27] `:abort` `t`), or calling `exit(3)` directly circumvents
     these hooks.
+
+When SBCL starts, the attempt to initialize [`*default-pathname-defaults*`][752f],
+[`sb-ext:*posix-argv*`][a5cc], `sb-ext:*runtime-pathname*`, [`sb-ext:*core-pathname*`][2b0f]
+can fail when the current working directory is inaccessble, or when
+any of these values is not decodable as a Lisp string. The default
+SBCL toplevel automatically reports these problems as warnings, but
+when SBCL runs a `--script` file or a core that uses a custom toplevel
+function, these warnings are not automatically issued. If you want
+your script or toplevel to signal and report those warnings as the
+default toplevel does, use this function.
+
+<a id="x-28SB-SYS-3AFINISH-INITIALIZATION-WARNINGS-20FUNCTION-29"></a>
+<a id="SB-SYS:FINISH-INITIALIZATION-WARNINGS%20FUNCTION"></a>
+
+- \[function\] **sb-sys:finish-initialization-warnings**
+
+    Call [`warn`][df10] on any deferred warnings encountered during Lisp initialization,
+    then clear those warnings. Returns true if any warnings are reported.
 
 <a id="x-28SB-MANUAL-3A-40CORE-IMAGES-20MGL-PAX-3ASECTION-29"></a>
 <a id="SB-MANUAL:@CORE-IMAGES%20MGL-PAX:SECTION"></a>
@@ -18961,7 +18979,7 @@ error cases.
 <a id="x-28SB-POSIX-3ASYSCALL-NAME-20-28MGL-PAX-3AREADER-20SB-POSIX-3ASYSCALL-ERROR-29-29"></a>
 <a id="SB-POSIX:SYSCALL-NAME%20%28MGL-PAX:READER%20SB-POSIX:SYSCALL-ERROR%29"></a>
 
-- \[reader\] **sb-posix:syscall-name** *[sb-posix:syscall-error][86be] (:name = 'nil)*
+- \[reader\] **sb-posix:syscall-name** *[sb-posix:syscall-error][86be] (:name = nil)*
 
     The name of the failing operation (a [`symbol`][e5af],
     e.g. [`sb-posix:stat`][2a47]).
@@ -20675,6 +20693,8 @@ learn about Common Lisp, some books stand out:
 
 [2a47]: #SB-POSIX:STAT%20CLASS "SB-POSIX:STAT CLASS"
 
+[2b0f]: #SB-EXT:*CORE-PATHNAME*%20VARIABLE "SB-EXT:*CORE-PATHNAME* VARIABLE"
+
 [2b10]: #SB-MANUAL:@SPECIAL-VARIABLES-IN-THREADS%20MGL-PAX:SECTION "Special Variables in Threads"
 
 [2b4d]: https://metaspec.dev/t_random-state.html "RANDOM-STATE (MGL-PAX:CLHS CLASS)"
@@ -22064,6 +22084,8 @@ learn about Common Lisp, some books stand out:
 [deca]: #SB-EXT:ATOMIC-INCF%20MGL-PAX:MACRO "SB-EXT:ATOMIC-INCF MGL-PAX:MACRO"
 
 [deed]: #SB-MANUAL:@CUSTOMIZING-THE-BUILD%20MGL-PAX:SECTION "Customizing the Build"
+
+[df10]: https://metaspec.dev/f_warn.html "WARN (MGL-PAX:CLHS FUNCTION)"
 
 [df8b]: #SB-MANUAL:@THE-VALUES-DECLARATION%20MGL-PAX:SECTION "The `values` declaration"
 

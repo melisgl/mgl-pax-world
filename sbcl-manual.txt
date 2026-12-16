@@ -8,7 +8,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version 2.6.11.313-efb1d02, generated 2026-12-16 13:52:53. See
+The output is for SBCL version 2.6.11.326-777bc43, generated 2026-12-16 15:51:46. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -1167,6 +1167,21 @@ SBCL provides hooks into the system initialization and exit.
 
     Using (sb-ext:exit :abort t), or calling exit(3) directly circumvents
     these hooks.
+
+When SBCL starts, the attempt to initialize *default-pathname-defaults*,
+sb-ext:*posix-argv*, sb-ext:*runtime-pathname*, sb-ext:*core-pathname*
+can fail when the current working directory is inaccessble, or when
+any of these values is not decodable as a Lisp string. The default
+SBCL toplevel automatically reports these problems as warnings, but
+when SBCL runs a --script file or a core that uses a custom toplevel
+function, these warnings are not automatically issued. If you want
+your script or toplevel to signal and report those warnings as the
+default toplevel does, use this function.
+
+- [function] sb-sys:finish-initialization-warnings
+
+    Call warn on any deferred warnings encountered during Lisp initialization,
+    then clear those warnings. Returns true if any warnings are reported.
 
 ### Core Images
 
@@ -15308,7 +15323,7 @@ error cases.
     The value of the C errno variable at the time of
     signalling syscall-error.
 
-- [reader] sb-posix:syscall-name sb-posix:syscall-error (:name = 'nil)
+- [reader] sb-posix:syscall-name sb-posix:syscall-error (:name = nil)
 
     The name of the failing operation (a symbol,
     e.g. sb-posix:stat).

@@ -1244,16 +1244,16 @@ dropped.
     associated with its unhandled-error condition, which may restrict
     debugger the list of available restarts in the debugger.
 
-- [reader] nested-condition unhandled-error (:condition = 'nil)
+- [reader] nested-condition unhandled-error (:condition = nil)
 
     The unhandled condition.
 
-- [reader] backtrace-of unhandled-error (:backtrace = 'nil)
+- [reader] backtrace-of unhandled-error (:backtrace = nil)
 
     A string if *gather-backtrace* was true when this
     event was signalled, nil otherwise.
 
-- [reader] debugger-invoked-p unhandled-error (:debugger-invoked-p = 'nil)
+- [reader] debugger-invoked-p unhandled-error (:debugger-invoked-p = nil)
 
     True if nested-condition was caught by a trial's
     *debugger-hook*, nil if it was caught by its error handler.

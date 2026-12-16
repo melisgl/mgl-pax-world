@@ -1663,14 +1663,14 @@ dropped.
 <a id="x-28TRY-3ANESTED-CONDITION-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 <a id="TRY:NESTED-CONDITION%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a>
 
-- \[reader\] **nested-condition** *[unhandled-error][8f78] (:condition = 'nil)*
+- \[reader\] **nested-condition** *[unhandled-error][8f78] (:condition = nil)*
 
     The unhandled condition.
 
 <a id="x-28TRY-3ABACKTRACE-OF-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 <a id="TRY:BACKTRACE-OF%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a>
 
-- \[reader\] **backtrace-of** *[unhandled-error][8f78] (:backtrace = 'nil)*
+- \[reader\] **backtrace-of** *[unhandled-error][8f78] (:backtrace = nil)*
 
     A string if [`*gather-backtrace*`][a41d] was true when this
     event was signalled, `nil` otherwise.
@@ -1678,7 +1678,7 @@ dropped.
 <a id="x-28TRY-3ADEBUGGER-INVOKED-P-20-28MGL-PAX-3AREADER-20TRY-3AUNHANDLED-ERROR-29-29"></a>
 <a id="TRY:DEBUGGER-INVOKED-P%20%28MGL-PAX:READER%20TRY:UNHANDLED-ERROR%29"></a>
 
-- \[reader\] **debugger-invoked-p** *[unhandled-error][8f78] (:debugger-invoked-p = 'nil)*
+- \[reader\] **debugger-invoked-p** *[unhandled-error][8f78] (:debugger-invoked-p = nil)*
 
     True if [`nested-condition`][0aad] was caught by a trial's
     [`*debugger-hook*`][1cdc], `nil` if it was caught by its [`error`][669b] handler.

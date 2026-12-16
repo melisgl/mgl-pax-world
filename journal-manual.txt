@@ -1747,7 +1747,7 @@ unexpected outcome triggered the transition to journal-state
 
     The event read from the replay journal.
 
-- [reader] replay-failure-replay-journal replay-failure (= '(replay-journal))
+- [reader] replay-failure-replay-journal replay-failure (= (replay-journal))
 
     The replay-journal in effect at the time of
     signalling the error.
