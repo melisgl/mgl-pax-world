@@ -697,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.344-2fe1f48`, generated *2026-12-17 09:53:53*. See
+The output is for SBCL version `2.6.11.346-26b78d4`, generated *2026-12-17 11:53:14*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -8485,15 +8485,34 @@ In the following example, the local nickname `"BAR"` refers to the
 package `"FOO"`, and the local nickname `"B"` is added to be
 able to refer to the thus hidden `"BAR"` package:
 
-    (defpackage :bar (:intern "X"))
-    (defpackage :foo (:intern "X"))
-    (defpackage :quux (:use :cl) (:local-nicknames (:bar :foo) (:b :bar)))
-    (find-symbol "X" :foo) ; => FOO::X
-    (find-symbol "X" :bar) ; => BAR::X
+    (defpackage "BAR" (:intern "X"))
+    (defpackage "FOO" (:intern "X"))
+    (defpackage "QUUX"
+      (:use "CL")
+      (:local-nicknames ("BAR" "FOO") ("B" "BAR")))
+    (find-symbol "X" "FOO")                 ; => FOO::X
+    (find-symbol "X" "FOO")                 ; => BAR::X
     (let ((*package* (find-package :quux)))
-      (find-symbol "X" :bar))               ; => FOO::X
+      (find-symbol "X" "BAR"))              ; => FOO::X
     (let ((*package* (find-package :quux)))
-      (find-symbol "X" :b))                 ; => BAR::X
+      (find-symbol "X" "B"))                ; => BAR::X
+
+> **Warning:** When a package is hidden behind a local nickname, its
+> symbols print the same as symbols of the nicknamed package:
+
+>     (defpackage "A")
+>     (defpackage "B")
+>     (defvar b::*bar* 'a::foo)
+>     (defpackage "C")
+>     (defpackage "D" (:use "CL") (:local-nicknames ("A" "C")))
+>     (in-package "D")
+>     (eq b::*bar* 'a::foo)      ; => NIL
+>     (write-to-string b::*bar*) ; => "A::FOO"
+>     (write-to-string 'a::foo)  ; => "A::FOO"
+
+> Thus, for I/O, you may want to bind [`*package*`][5ed1] to a package with no
+> package-local nicknames; [`with-standard-io-syntax`][39df] is not enough, as
+> it binds `*package*` to `cl-user`.
 
 <a id="x-28SB-EXT-3APACKAGE-LOCAL-NICKNAMES-20FUNCTION-29"></a>
 <a id="SB-EXT:PACKAGE-LOCAL-NICKNAMES%20FUNCTION"></a>
@@ -20818,6 +20837,8 @@ learn about Common Lisp, some books stand out:
 [392d]: https://metaspec.dev/s_catch.html "CATCH (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3986]: #SB-ALIEN:EXTERN-ALIEN%20MGL-PAX:MACRO "SB-ALIEN:EXTERN-ALIEN MGL-PAX:MACRO"
+
+[39df]: https://metaspec.dev/m_with-standard-io-syntax.html "WITH-STANDARD-IO-SYNTAX (MGL-PAX:CLHS MGL-PAX:MACRO)"
 
 [3a4f]: #SB-MANUAL:@EXITING-THE-DEBUGGER%20MGL-PAX:SECTION "Exiting the Debugger"
 
