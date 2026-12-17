@@ -188,7 +188,7 @@ new operations. For example, [PAX][2415] makes
 Finally, existing definitions can be queried with [`definitions`][e196] and
 [`dref-apropos`][65b4]:
 
-```common-lisp
+```
 (definitions 'dref-ext:arglist*)
 ==> (#<DREF ARGLIST* GENERIC-FUNCTION>
 -->  #<DREF ARGLIST* (METHOD (CLASS-DREF))>

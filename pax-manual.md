@@ -1100,8 +1100,9 @@ in the context of [Generating Documentation][2c93]).
 
     - This is a [`pseudo`][943a] locative type.
 
-    Refers to a symbol in a non-specific context. Useful for
-    suppressing [Unspecific Autolink][e2a4]ing. For example, if there is a
+    Refers to a name in a non-specific context. Useful for
+    suppressing [Unspecific Autolink][e2a4]ing and warnings when
+    [Specific Link][0361]ing with the [`or`][c4ae] locative. For example, if there is a
     function called `foo` then
 
         `FOO`
@@ -1110,8 +1111,8 @@ in the context of [Generating Documentation][2c93]).
 
         [`FOO`][dislocated]
 
-    will not be. With a dislocated locative, [`locate`][8f19] always fails with a
-    [`locate-error`][6334] condition. Also see [Escaping Autolinking][a270].
+    will not be. With a [`dislocated`][e391] locative, [`locate`][8f19] always succeeds.
+    Also see [Escaping Autolinking][a270].
 
     `dislocated` references do not [`resolve`][63b4].
 
@@ -1255,29 +1256,72 @@ in the context of [Generating Documentation][2c93]).
           (defmethod macro)
           (call-next-method (go (defmethod macro))))
 
-    The `go` reference exports the symbol [`call-next-method`][6832] and also
+    The `go` reference above exports the symbol [`call-next-method`][6832] and also
     produces a terse redirection message in the documentation.
 
-    `go` behaves as described below.
+    [`resolve`][63b4], [`arglist`][e6bd], [`docstring`][affc], [`doctitle`][e619], and [`source-location`][32da] return
+    the corresponding value(s) for the embedded reference.
 
-    - A `go` reference [`resolve`][63b4]s to what `name` with `locative` resolves to:
+<a id="x-28MGL-PAX-3AURL-20MGL-PAX-3ALOCATIVE-29"></a>
+<a id="MGL-PAX:URL%20MGL-PAX:LOCATIVE"></a>
 
-        ```common-lisp
-        (resolve (dref 'xxx '(go (print function))))
-        ==> #<FUNCTION PRINT>
-        => T
-        ```
+- \[locative\] **url** *url-string \&key title*
 
-    - The [`docstring`][affc] of a `go` reference is `nil`.
+    - This is a [`pseudo`][943a] locative type.
 
-    - [`source-location`][32da] (thus `M-.`) returns the source location of the
-      embedded reference:
+    This pseudo locative is intended for use in docstrings, in which
+    case it simply links to `url-string`.
 
-        ```common-lisp
-        (equal (source-location (dref 'xxx '(go (print function))))
-               (source-location (dref 'print 'function)))
-        => T
-        ```
+        "[CAR](https://metaspec.dev/f_car.html)"
+
+    is equivalent to
+
+        "[CAR][clhs]"
+
+    if [`*document-hyperspec-root*`][f585] is `"https://metaspec.dev"`.
+
+    `title` is the title (or label) of the link (the stuff that goes
+    between `<a>` and `</a>` in HTML). This is returned by [`doctitle`][e619] on a
+    `url` `dref`([`0`][d930] [`1`][7e92]).
+
+    `url` is most often used within an [`or`][c4ae] locative to provide a fallback
+    and it has no [`arglist`][e6bd], [`docstring`][affc], or [`source-location`][32da].
+
+<a id="x-28OR-20MGL-PAX-3ALOCATIVE-29"></a>
+<a id="OR%20MGL-PAX:LOCATIVE"></a>
+
+- \[locative\] **or** *\&rest locatives*
+
+    - This is a [`pseudo`][943a] locative type.
+
+    This is a fallback mechanism for linking in docstrings.
+    Attempts to look up a definition outside [`document`][432c] calls signal a
+    `locate-error`([`0`][6334] [`1`][6932]).
+
+    `locatives` is a list of locative forms and strings. If a string is
+    encountered, the locative is read from it in the `:keyword`
+    package (with errors ignored).
+
+    The following links to the `foo` function, or if that's not
+    possible, it links to `lisp.org`:
+
+        [foo][(or function (url "http://lisp.org"))]
+
+    `or` pairs the name (e.g. `foo` above) with each of `locatives` until it
+    finds a name / locative pair that refers to a [possibly linkable][b8d3]
+    definition.
+
+    Tips:
+
+    - Use the [`go`][58f6] locative to override the name.
+
+    - If a long, unwieldy `or` link repeats, factor it out with [`note`][e2ae].
+
+    - Put a [`dislocated`][e391] locative at the end of an `or` to suppress
+      [`unresolvable-reflink`][64be] warnings.
+
+    [`resolve`][63b4], [`arglist`][e6bd], [`docstring`][affc], [`doctitle`][e619], and [`source-location`][32da] return
+    the corresponding value(s) for the first match.
 
 <a id="x-28MGL-PAX-3ACLHS-20MGL-PAX-3ALOCATIVE-29"></a>
 <a id="MGL-PAX:CLHS%20MGL-PAX:LOCATIVE"></a>
@@ -3137,6 +3181,22 @@ table of contents and navigation links.
     Whether definitions of things other than [`section`][5fac]s
     are allowed to be [linkable][7eb5].
 
+<a id="x-28MGL-PAX-3A-40POSSIBLY-LINKABLE-20MGL-PAX-3AGLOSSARY-TERM-29"></a>
+<a id="MGL-PAX:@POSSIBLY-LINKABLE%20MGL-PAX:GLOSSARY-TERM"></a>
+
+- \[glossary-term\] **possibly linkable**
+
+    A definition is said to be possibly linkable in the context of a
+    currently executing call to [`document`][432c] if
+
+    - we are [`livep`][6093], or
+
+    - the definition identifies an external resource (e.g. it has a
+      [`clhs`][ed5f]), or
+
+    - the definition is reachable from the `@documentable` argument of
+      `document` (see also [`*browse-context*`][805d]).
+
 <a id="x-28MGL-PAX-3A-40LINKABLE-20MGL-PAX-3AGLOSSARY-TERM-29"></a>
 <a id="MGL-PAX:@LINKABLE%20MGL-PAX:GLOSSARY-TERM"></a>
 
@@ -3157,9 +3217,9 @@ table of contents and navigation links.
     - D is an external definition ([`clhs`][ed5f] or denotes a
       [`glossary-term`][8251] with a [`url`][8ece]), or
 
-    - D's page is C, or
+    - D has a page and it's C, or
 
-    - D's page is relativizable to C.
+    - D has a page that's relativizable to C.
 
     In the above, *D's page* is the last of the pages in the
     [`documentable`][0702] to which D's documentation is written (see `:objects` in
@@ -6120,6 +6180,8 @@ they are presented.
 
 [68fb]: dref-manual.md#DREF-EXT:@EXTENDING-DREF%20MGL-PAX:SECTION "Extending DRef"
 
+[6932]: dref-manual.md#DREF-EXT:LOCATE-ERROR%20FUNCTION "DREF-EXT:LOCATE-ERROR FUNCTION"
+
 [698d]: https://metaspec.dev/chap-2.html#sec_2_4_8 "\"2.4.8\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
 
 [6ab0]: #MGL-PAX:*DOCUMENT-FANCY-HTML-NAVIGATION*%20VARIABLE "MGL-PAX:*DOCUMENT-FANCY-HTML-NAVIGATION* VARIABLE"
@@ -6179,6 +6241,8 @@ they are presented.
 [7d18]: http://c2.com/cgi/wiki?OnceAndOnlyOnce "OAOO"
 
 [7dc7]: #MGL-PAX:@DOCUMENT-RETURN%20MGL-PAX:SECTION "Return Values"
+
+[7e92]: dref-manual.md#DREF:DREF%20FUNCTION "DREF:DREF FUNCTION"
 
 [7eb5]: #MGL-PAX:@LINKABLE%20MGL-PAX:GLOSSARY-TERM "linkable"
 
@@ -6396,6 +6460,8 @@ they are presented.
 
 [b89a]: #MGL-PAX:@CODIFIABLE%20MGL-PAX:GLOSSARY-TERM "codifiable"
 
+[b8d3]: #MGL-PAX:@POSSIBLY-LINKABLE%20MGL-PAX:GLOSSARY-TERM "possibly linkable"
+
 [b93c]: https://metaspec.dev/t_string.html "STRING (MGL-PAX:CLHS CLASS)"
 
 [ba62]: dref-manual.md#FUNCTION%20MGL-PAX:LOCATIVE "FUNCTION MGL-PAX:LOCATIVE"
@@ -6439,6 +6505,8 @@ they are presented.
 [c479]: dref-manual.md#CONDITION%20MGL-PAX:LOCATIVE "CONDITION MGL-PAX:LOCATIVE"
 
 [c4a3]: https://metaspec.dev/f_sin.html "COS (MGL-PAX:CLHS FUNCTION)"
+
+[c4ae]: #OR%20MGL-PAX:LOCATIVE "OR MGL-PAX:LOCATIVE"
 
 [c4ce]: #MGL-PAX:@EXTENSION-API%20MGL-PAX:SECTION "Writing Extensions"
 

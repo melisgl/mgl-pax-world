@@ -97,8 +97,7 @@ forward declarations. Autoload takes care of these issues: you can
 factor out code that isn't always necessary into some
 sub-asdf-system along with its dependencies. This removes the
 pressure to drop dependencies just to keep deployments lean and
-spares some users the long wait of compiling
-`ironclad`.
+spares some users the long wait of compiling [`ironclad`][3282].
 
 More abstractly, libraries often choose to limit dependencies,
 even if it means sacrificing features or duplicating code, to
@@ -804,6 +803,8 @@ to be circular. The rules for loading are as follows.
 [2415]: pax-manual.md "PAX Manual"
 
 [27c6]: https://metaspec.dev/chap-26.html#gl_compile_time "\"compile time\" (MGL-PAX:CLHS MGL-PAX:GLOSSARY-TERM)"
+
+[3282]: https://github.com/sharplispers/ironclad "\"ironclad\" (MGL-PAX:URL \"https://github.com/sharplispers/ironclad\")"
 
 [38fe]: #AUTOLOAD:@CLASSES%20MGL-PAX:SECTION "Classes"
 
