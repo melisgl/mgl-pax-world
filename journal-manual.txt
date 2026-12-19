@@ -1135,7 +1135,7 @@ pprint-journal-stream and journal-log-decorator.
     Controls whether to decorate the trace with the internal run-time.
     See make-log-decorator.
 
-- [variable] *trace-journal* #<pprint-journal :new 1>
+- [variable] *trace-journal* #<pprint-journal :new>
 
     The journal where jtrace writes log-events. By default, it is a
     pprint-journal that sets up a synonym-stream to *trace-output* and
