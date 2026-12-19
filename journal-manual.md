@@ -1499,7 +1499,7 @@ achieved by [`setf`][a138]ing [`pprint-journal-prettifier`][853d],
 <a id="x-28JOURNAL-3A-2ATRACE-JOURNAL-2A-20VARIABLE-29"></a>
 <a id="JOURNAL:*TRACE-JOURNAL*%20VARIABLE"></a>
 
-- \[variable\] **\*trace-journal\*** *#\<pprint-journal :new>*
+- \[variable\] **\*trace-journal\*** *#\<pprint-journal :new 1>*
 
     The [`journal`][5082] where [`jtrace`][18be] writes [`log-event`][51ce]s. By default, it is a
     [`pprint-journal`][9150] that sets up a [`synonym-stream`][1033] to [`*trace-output*`][2243] and
