@@ -697,7 +697,7 @@ official version at <https://www.sbcl.org/> but with heavy linking
 internally, to the HyperSpec, and to the source code on
 [GitHub](https://github.com/sbcl/sbcl).
 
-The output is for SBCL version `2.6.11.402-057ee50`, generated *2026-12-20 11:52:43*. See
+The output is for SBCL version `2.6.11.404-9f22cfe`, generated *2026-12-20 13:57:08*. See
 <https://fixnum.com> for this document in other formats.
 
 This manual is part of the SBCL software system. See the
@@ -10828,7 +10828,7 @@ functions
 <a id="x-28SB-UNICODE-3ALOWERCASE-20FUNCTION-29"></a>
 <a id="SB-UNICODE:LOWERCASE%20FUNCTION"></a>
 
-- \[function\] **sb-unicode:lowercase** *string \&key locale (start 0) end*
+- \[function\] **sb-unicode:lowercase** *string \&key locale*
 
     Return the full lowercase of `string` according to the Unicode standard.
     The result is not guaranteed to have the same length as the input.
