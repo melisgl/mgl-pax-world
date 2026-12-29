@@ -753,26 +753,26 @@ Now let's examine the most important pieces.
 
         - Docstrings are arbitrary strings in Markdown format.
 
-        - References are [`xref`][1538]s given in the form `(name locative)`.
-          For example, `(foo function)` refers to the function `foo`, `(@bar
-          section)` says that `@bar` is a subsection of this
-          one. `(baz (method (t t t)))` refers to the default method of the
-          three argument generic function `baz`. `(foo function)` is
-          equivalent to `(foo (function))`. See the DRef [Introduction][ad80]
-          for more.
+        - References are [`xref`][1538]s given in the form `(name
+          locative)`. For example, `(foo function)` refers to the
+          function `foo`, `(@bar section)` says that `@bar` is a
+          subsection of this one. `(baz (method (t t t)))` refers to the
+          default method of the three argument generic function
+          `baz`. `(foo function)` is equivalent to `(foo (function))`.
+          See the DRef [Introduction][ad80] for more.
 
-            The same name may occur in multiple references, typically with
-            different [locative][7ac8]s, but this is not required.
+            The same name may occur in multiple references, typically
+            with different [locative][7ac8]s, but this is not required.
 
-            The references are not [`locate`][8f19]d until documentation is generated,
-            so they may refer to things yet to be defined.
+            The references are not [`locate`][8f19]d until documentation is
+            generated, so they may refer to things yet to be defined.
 
-        - Splices consist of two elements: the `:splice` keyword followed by a
-          form that evaluates to a list of docstrings and references as
-          described above. The returned list is spliced in the spirit of
-          `,@` into the `entries` list. The spliced form is evaluated every
-          time [`section-entries`][d850] is accessed (e.g. when
-          [Generating Documentation][2c93]) Example:
+        - Splices consist of two elements: the `:splice` keyword followed
+          by a form that evaluates to a list of docstrings and
+          references as described above. The returned list is spliced in
+          the spirit of `,@` into the `entries` list. The spliced form is
+          evaluated every time [`section-entries`][d850] is accessed (e.g. when
+          [Generating Documentation][2c93]). Example:
 
                 :splice (list (if (find-package "ABC")
                                   (read-from-string "(abc:foo function)")
@@ -895,7 +895,7 @@ Now let's examine the most important pieces.
 
     Define a note, which is like a Lisp comment, but which may have a
     global name and docstring and it may wrap arbitrary code. Named
-    notes can be referred with the [`note`][50a5] locative.
+    notes can be referred to with the [`note`][50a5] locative.
 
     > *Note*: `note` is experimental and, as such, subject to change.
 
@@ -971,7 +971,7 @@ Now let's examine the most important pieces.
       "This is a seriously overdone example."
       (defun 1+* (x)
         ;; This is a specific link to the /HOW-TO-ADD-1 NOTE (the naming
-        ;; convention should prevent multiple definition). Thus, its
+        ;; convention should prevent multiple definitions). Thus, its
         ;; docstring gets auto-included by DOCUMENT.
         "Adds 1 to X. /HOW-TO-ADD-1"
         (if (stringp x)
@@ -1509,7 +1509,7 @@ current buffer at point. If no name is found, then it
 [prompts][ed46].
 
 First, the sexp at point `(slime-sexp-at-point)` or
-`(sly-sexp-at-point)` is taken as a [word][d7b0],from which the [name][88cf] will
+`(sly-sexp-at-point)` is taken as a [word][d7b0], from which the [name][88cf] will
 be [parsed][378f]. Then, candidate locatives are looked for
 before and after the [word][d7b0]. Thus, if a locative is the previous or
 the next expression, then `M-.` will go straight to the definition
@@ -1599,16 +1599,16 @@ In all of the above `name` is a [raw name][f5af], meaning that `print`
 will be recognized as `print` and `pax` as `"PAX"`.
 
 The package in which symbols are read is the Elisp
-`slime-current-package` or `sly-current-package`. In Lisp
-buffers,this is the buffer's package, else it's the package of the
-client repl buffer.
+`slime-current-package` or `sly-current-package`. In Lisp buffers,
+this is the buffer's package, else it's the package of the client
+repl buffer.
 
 <a id="x-28MGL-PAX-3A-40M--2E-COMPLETION-20MGL-PAX-3ASECTION-29"></a>
 <a id="MGL-PAX:@M-.-COMPLETION%20MGL-PAX:SECTION"></a>
 
 #### 7.2.2 `M-.` Completion
 
-When `\\M-.` prompts for the definition to edit, TAB-completion
+When `M-.` prompts for the definition to edit, TAB-completion
 is available in the minibuffer for both names and locatives. To
 reduce clutter, string names are completed only if they are typed
 explicitly with an opening quotation mark, and they are
@@ -1781,7 +1781,7 @@ list][b18e] with keys `:objects`, `:output`, `:uri-fragment`,
   (:objects (, @pax-manual)
    :output "build/tmp/manual.html"
    ;; Links from the extension api page to the manual page will
-   ;; be to ../user/pax-manual#<anchor>, while links going to
+   ;; be to ../user/pax-manual#<anchor>, while links going in
    ;; the opposite direction will be to
    ;; ../dev/pax-extension-api.html#<anchor>.
    :uri-fragment "doc/user/pax-manual.html"
@@ -1790,10 +1790,10 @@ list][b18e] with keys `:objects`, `:output`, `:uri-fragment`,
 ```
 
 Documentation is initially sent to a default stream (the `stream`
-argument of `document`), but output is temporary redirected to `:output`
+argument of `document`), but output is temporarily redirected to `:output`
 for the duration of generating documentation for a docstring or
 [definition][2143] that matches `:objects`, shadowing any existing
-redirection if any. This nesting typically happens when a [`section`][5fac]
+redirection. This nesting typically happens when a [`section`][5fac]
 references another definition and they both have their own page
 specs.
 
@@ -1822,9 +1822,9 @@ In addition, docstrings can be included. The latter can be useful if
       [`ensure-directories-exist`][876d] will be called on the pathname (the
       first element) before it's opened.
 
-    Note that even if `pages` is specified, `stream` acts as a catch
-    all, absorbing the generated documentation for references not
-    claimed by any pages.
+    Note that even if `pages` is specified, `stream` acts as a
+    catch-all, absorbing the generated documentation for references
+    not claimed by any pages.
 
 - **`:header-fn`**, if not `nil`, is a function of a single stream
   argument, which is called just before the first write to the page.
@@ -2167,7 +2167,7 @@ might [take over the client key bindings][8541].
 Note that apropos functionality is also exposed via the
 [PAX Live Home Page][9d50].
 
-More concretely, the PAX versions supports the following extensions:
+More concretely, the PAX version supports the following extensions:
 
 - Definitions with string names. One can search for
   [`asdf:system`s][c097], [`package`s][4dd7] and
@@ -2215,8 +2215,7 @@ The name pattern has the following forms.
 
 - `:print` matches definitions whose names are the string `print`
   or a symbol with [`symbol-name`][0d07] `print`. Vertical bar form as in
-  `:|prInt|` is also also supported and is useful in when
-  `case-sensitive` is true.
+  `:|prInt|` is also supported and is useful when `case-sensitive`.
 
 - `"print"` matches definitions whose names contain `print` as
   a substring.
@@ -2244,7 +2243,7 @@ After the name pattern, `string` may contain a
 - `print (or variable function)` matches all variables and functions
   with `print` in their names.
 
-- `array (or type (not class))` matches [`deftype`][7f9a]s and but not [`class`][1f37]es
+- `array (or type (not class))` matches [`deftype`][7f9a]s but not [`class`][1f37]es
   with the string `array`([`0`][1f99] [`1`][cb94] [`2`][5ef5]) in their names.
 
 - &nbsp;`pax:section` (note the leading space) matches all PAX
@@ -2484,7 +2483,7 @@ definitions, for example
         [Daring Fireball]: http://daringfireball.net/
 
     can be defined anywhere, they wouldn't be resolvable in that
-    case, their use is discouraged. Currently, only reflink
+    case, so their use is discouraged. Currently, only reflink
     definitions within the documentation of the same
     [definition][2143] are guaranteed to be resolvable. This is left
     intentionally vague because the specifics are subject to change.
@@ -2493,7 +2492,7 @@ definitions, for example
     reference links.
 
 Docstrings of definitions that do not have a [`home-section`][fda4] and are
-not PAX constructs themselves (e.g [`section`][5fac], [`glossary-term`][8251], [`note`][e2ae]) are
+not PAX constructs themselves (e.g. [`section`][5fac], [`glossary-term`][8251], [`note`][e2ae]) are
 assumed to have been written with no knowledge of PAX and to conform
 to Markdown only by accident. These docstrings are thus sanitized
 more aggressively.
@@ -2897,8 +2896,8 @@ Markdown reference links (see [Markdown in Docstrings][7bf5]).
 
     When [`document`][432c] encounters a [Reflink][cbc4] that looks
     like a PAX construct but has no matching definition, it signals an
-    `unresolvable-reflink` warning with the [`output-reflink`][ff9c] and
-    `output-label`([`0`][c818] [`1`][65e5]) restarts available.
+    [`unresolvable-reflink`][64be] warning with the
+    [`output-reflink`][ff9c] and [`output-label`][65e5] restart available.
 
     If the warning is not handled, then it is printed to [`*error-output*`][66c6],
     and it behaves as if [`output-label`][65e5] was invoked.
@@ -3115,8 +3114,8 @@ table of contents and navigation links.
     When true, HTML anchors and PDF destinations are generated before
     the headings (e.g. of sections), which allows the table of contents
     to contain links and also code-like references to sections (like
-    `@foo-manual`) to be translated to links with the
-    [`title`][72b4] being the link text.
+    `@foo-manual`) to be translated to links with the [`section-title`][3f19]
+    being the link text.
 
 <a id="x-28MGL-PAX-3A-2ADOCUMENT-MAX-NUMBERING-LEVEL-2A-20VARIABLE-29"></a>
 <a id="MGL-PAX:*DOCUMENT-MAX-NUMBERING-LEVEL*%20VARIABLE"></a>
@@ -3381,8 +3380,8 @@ The following variables control various aspects of links and URLs.
         http://lisp.org/doc?a=1
         http://lisp.org/doc#fragment.
 
-    Note that intra-page links using only `url` fragments (e.g. and
-    explicit HTML links (e.g. `<a href="...">`) in Markdown are not
+    Note that intra-page links using only `url` fragments (e.g. `#a=1`)
+    and explicit HTML links (e.g. `<a href="...">`) in Markdown are not
     affected.
 
 <a id="x-28MGL-PAX-3A-40LOCAL-DEFINITION-20MGL-PAX-3ASECTION-29"></a>
@@ -3403,7 +3402,7 @@ established. Local definitions inform [Codification][f1ab] through
 
 In this example, while the docstring of `foo` is being processed, the
 global definition `(dref 'foo 'function)` is also considered local,
-which suppresses linking `foo` in the `foo`'s docstring back to its
+which suppresses linking `foo` in `foo`'s docstring back to its
 definition. If `foo` has other definitions, [Unspecific Autolink][e2a4]ing to
 those is also suppressed.
 
@@ -3424,7 +3423,7 @@ Let's recap how escaping [Codification][f1ab],
 works.
 
 - One backslash in front of a [word][d7b0] turns codification off. Use this
-  to prevent codification words such as DOCUMENT, which is all
+  to prevent codification of words such as DOCUMENT, which is all
   uppercase hence [codifiable][b89a], and it names an exported symbol hence
   it is [interesting][7445].
 
@@ -3452,8 +3451,8 @@ and [`*document-link-code*`][d9ee].
     [DOCUMENT][dislocated]  => `document`            (CDa)
 
 Note that in the example marked with `*`, the single backslash,
-that would normally turn autolinking off is ignored because it is in
-an explicit link.
+which would normally turn autolinking off, is ignored because it is
+in an explicit link.
 
 <a id="x-28MGL-PAX-3A-40INDEXING-20MGL-PAX-3ASECTION-29"></a>
 <a id="MGL-PAX:@INDEXING%20MGL-PAX:SECTION"></a>
@@ -3988,7 +3987,7 @@ are installed.
   (pax:document "Hello, World!" :stream s :format :pdf))
 ```
 
-To see how the output looks like, visit
+To see what the output looks like, visit
 [pax-manual-v0.4.1.pdf][pax-manual-sample] and
 [dref-manual-v0.4.1.pdf][dref-manual-sample].
 
@@ -4084,7 +4083,7 @@ like this:
 Documentation Generation is supported on ABCL, AllegroCL, CLISP,
 CCL, CMUCL, ECL and SBCL, but their outputs may differ due to the
 lack of some introspective capability. SBCL generates complete
-output. see [`arglist`][e6bd], [`docstring`][affc] and [`source-location`][32da] for
+output. See [`arglist`][e6bd], [`docstring`][affc] and [`source-location`][32da] for
 implementation notes.
 
 In addition, CLISP does not support the ambiguous case of
@@ -4319,7 +4318,7 @@ and the gh-pages site.
 
     - If `asdf-system` is non-`nil`, then `git-root` defaults to the directory
       of the `.asd` file of the system. Similarly, `git-version` defaults
-      current commit id in the checkout at `git-root`.
+      to the current commit id in the checkout at `git-root`.
 
     - If both `git-root` and `git-version` are explicitly provided,
       `asdf-system` has no effect.
@@ -4397,11 +4396,11 @@ For example, this is how PAX registers itself:
 
     Generate HTML documentation for all `docs`. Files are created in
     `dir` (`(asdf:system-relative-pathname :mgl-pax "world/")` by
-    default if `dir` is `nil`). `docs` is a list of entries of the form (`name`
-    [`sections`][5fac] `page-specs`). The default for `docs` is all the sections and
+    default if `dir` is `nil`). `docs` is a list of entries of the form `(name
+    sections page-specs)`. The default for `docs` is all the sections and
     pages registered with [`register-doc-in-pax-world`][f4fd].
 
-    In the absence of `:header-fn` `:footer-fn`, `:output`, every spec in
+    In the absence of `:header-fn`, `:footer-fn` and `:output`, every spec in
     `page-specs` is augmented with HTML headers, footers and output
     location specifications (based on the name of the section).
 
@@ -4650,7 +4649,7 @@ the actual code block contents are not [`string=`][4143].
 
 The `lang` argument of [`cl-transcript`][3bdb] controls the language of the
 output code block when generating documentation. By default, the
-output code block start with
+output code block starts with
 
     ```common-lisp
 
@@ -4741,7 +4740,7 @@ Then, invoke the Elisp function `mgl-pax-retranscribe-region` to get
 Note how the indentation and comments of `(1 2)` were left alone,
 but the output and the first return value got updated.
 
-Also note that when the cursor is in `cl-transcript` code block,
+Also note that when the cursor is in a `cl-transcript` code block,
 `mgl-pax-retranscribe-region` defaults to the whole block when there
 is no active region.
 
@@ -4983,7 +4982,7 @@ The dynamic environment of the transcription is determined by the
     `default-syntax` is `nil`, then the syntax used by the same form in the
     `input` is used or (if that could not be determined) the syntax of the
     previous form. If there was no previous form, then the first syntax
-    if `output-syntaxes` is used.
+    in `output-syntaxes` is used.
 
     To produce a transcript that's executable Lisp code,
     use `:default-syntax` `:commented-1`:
@@ -5025,7 +5024,7 @@ The dynamic environment of the transcription is determined by the
     The default syntaxes used by [`transcribe`][f1f0] for reading and writing
     lines containing output and values of an evaluated form.
 
-    A syntax is a list of of the form `(syntax-id &rest prefixes)` where
+    A syntax is a list of the form `(syntax-id &rest prefixes)` where
     `prefixes` is a list of `(prefix-id prefix-string)` elements. For
     example the syntax `:commented-1` looks like this:
 
@@ -5313,7 +5312,7 @@ considered in the following order.
 
 4. Trimming both of the previous two at the same time.
 
-5. From the result of 4., If a [word][d7b0] ends with what looks like a plural marker (case-insensitive),
+5. From the result of 4., if a [word][d7b0] ends with what looks like a plural marker (case-insensitive),
 then a [name][88cf] is created by removing it. For example, from the word
 `buses` the plural marker `es` is removed to produce the name `bus`.
 The list of plural markers considered is `ses` (e.g. `gasses`),
@@ -5430,7 +5429,7 @@ Parsing deviates from `read` in the following ways.
 
     An object with an unreadable representation is said to print to
     a string equivalent to `s` if its [`prin1`][6384] representation (under [`with-standard-io-syntax`][39df]
-    but in the current package and with [`*print-readably*`][8aca] `nil`) is the same as `s`, where consecutive whitepace characters are
+    but in the current package and with [`*print-readably*`][8aca] `nil`) is the same as `s`, where consecutive whitespace characters are
     replaced with a single space in both strings, and the comparison is case-insensitive.
 
     See the related concept of [stable printed locative][3942], that requires
@@ -5630,12 +5629,12 @@ encoded in an unspecified format internal to `document`.
 
         - If `nil`, then it is not printed.
 
-        - If it is a list, then it is must be a [lambda list][98ff] and
+        - If it is a list, then it must be a [lambda list][98ff] and
           is printed without the outermost parens and with the package
           names removed from the argument names.
 
             [`&aux`][4336] variables, `supplied-p-parameter`s, and `var` in
-            the ([`keyword`][077a] `var`) form of keyword arguments f are considered
+            the ([`keyword`][077a] `var`) form of keyword arguments are considered
             internal and are not printed. If the default value of an
             optional or keyword argument is `nil`, then it is not printed.
             See [Ordinary Lambda List][059c]. Thus,
@@ -6021,6 +6020,8 @@ they are presented.
 [3e20]: https://quotenil.com/untangling-literate-programming.html "untangled LP"
 
 [3e6e]: https://metaspec.dev/chap-22.html#sec_22_3_2_2 "\"22.3.2.2\" (MGL-PAX:CLHS MGL-PAX:SECTION)"
+
+[3f19]: #MGL-PAX:SECTION-TITLE%20%28MGL-PAX:READER%20MGL-PAX:SECTION%29 "MGL-PAX:SECTION-TITLE (MGL-PAX:READER MGL-PAX:SECTION)"
 
 [3f2e]: https://metaspec.dev/f_print-object.html "PRINT-OBJECT (MGL-PAX:CLHS GENERIC-FUNCTION)"
 
